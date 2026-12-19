@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-190,
+				-20
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Fluttershy_Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-273,
+				92
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Fluttershy_Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-241,
+				1
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Fluttershy_Dancy_Dance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-154,
+				28
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Fluttershy_Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-289,
+				37
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Fluttershy_Left",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/survivorfluttershylaments",
+	"position": [
+		-400,
+		150
+	],
+	"healthicon": "fluttershy",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		255,
+		0
+	],
+	"camera_position": [
+		250,
+		-50
+	],
+	"sing_duration": 6.1,
+	"scale": 0.899999999999999
+}

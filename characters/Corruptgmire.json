@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-315,
+				-209
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				-243,
+				-203
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				-94,
+				-318
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				-326,
+				-236
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				-159,
+				-246
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/HalfCorruptedPinkie",
+	"position": [
+		0,
+		135
+	],
+	"healthicon": "peter",
+	"flip_x": false,
+	"healthbar_colors": [
+		243,
+		182,
+		207
+	],
+	"camera_position": [
+		-430,
+		70
+	],
+	"sing_duration": 6.1,
+	"scale": 1.1
+}

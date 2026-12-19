@@ -1,0 +1,153 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				-50,
+				60
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Rainbow Idle",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-69,
+				96
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Rainbow Up",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-50,
+				44
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Rainbow Down",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-8,
+				60
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Rainbow Right",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-91,
+				73
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Rainbow Left",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SurvivorDashLaments",
+	"position": [
+		-100,
+		315
+	],
+	"healthicon": "squad2",
+	"flip_x": true,
+	"healthbar_colors": [
+		158,
+		219,
+		248
+	],
+	"camera_position": [
+		-150,
+		-150
+	],
+	"sing_duration": 6.1,
+	"scale": 1.5
+}

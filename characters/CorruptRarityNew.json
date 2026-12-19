@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-565,
+				-65
+			],
+			"anim": "singDOWN",
+			"fps": 10,
+			"name": "Corrupted Rarity Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-574,
+				-73
+			],
+			"anim": "singUP",
+			"fps": 10,
+			"name": "Corrupted Rarity Up",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-568,
+				-73
+			],
+			"anim": "idle",
+			"fps": 10,
+			"name": "Corrupted Rarity Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-633,
+				-98
+			],
+			"anim": "singRIGHT",
+			"fps": 10,
+			"name": "Corrupted Rarity Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-433,
+				-104
+			],
+			"anim": "singLEFT",
+			"fps": 10,
+			"name": "Corrupted Rarity Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Corrupted Rarity",
+	"position": [
+		-30,
+		-187
+	],
+	"healthicon": "corruptrarity",
+	"flip_x": false,
+	"healthbar_colors": [
+		74,
+		38,
+		122
+	],
+	"camera_position": [
+		400,
+		150
+	],
+	"sing_duration": 6.1,
+	"scale": 0.8
+}

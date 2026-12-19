@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				337,
+				302
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "FS Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				734,
+				390
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "FS Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				544,
+				766
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "FS Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				461,
+				238
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "FS Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				493,
+				392
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "FS Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/loq/FlutterBelleloq",
+	"position": [
+		212,
+		390
+	],
+	"healthicon": "flutterbelleloq",
+	"flip_x": false,
+	"healthbar_colors": [
+		87,
+		69,
+		160
+	],
+	"camera_position": [
+		-200,
+		-300
+	],
+	"sing_duration": 6.1,
+	"scale": 1.36
+}

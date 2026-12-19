@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-50,
+				60
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "-RainbowDash_Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-17,
+				41
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "-RainbowDash_Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-120,
+				14
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "-RainbowDash_DOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				288,
+				204
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "-RainbowDash_Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				5,
+				322
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "-RainbowDash_UP",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/loq/corruptrainbowdash_loq",
+	"position": [
+		-100,
+		245
+	],
+	"healthicon": "corruptdashloq",
+	"flip_x": false,
+	"healthbar_colors": [
+		55,
+		64,
+		170
+	],
+	"camera_position": [
+		40,
+		-120
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

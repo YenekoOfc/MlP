@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-365,
+				17
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "HalfCorrupted Twilight Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-403,
+				29
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "HalfCorrupted Twilight Up",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-406,
+				30
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "HalfCorrupted Twilight Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-423,
+				31
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "HalfCorrupted Twilight Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-365,
+				35
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "HalfCorrupted Twilight Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/HalfCorrupted Twilight",
+	"position": [
+		160,
+		-80
+	],
+	"healthicon": "reach",
+	"flip_x": false,
+	"healthbar_colors": [
+		187,
+		126,
+		204
+	],
+	"camera_position": [
+		-40,
+		-80
+	],
+	"sing_duration": 6.1,
+	"scale": 0.8
+}

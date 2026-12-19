@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-251,
+				-370
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "SurvivorTwilightTeaser Idle"
+		},
+		{
+			"offsets": [
+				-239,
+				-425
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "SurvivorTwilightTeaser Down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-335,
+				-340
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"indices": [],
+			"name": "SurvivorTwilightTeaser Left"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-317,
+				-337
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"indices": [],
+			"name": "SurvivorTwilightTeaser Right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-217,
+				-303
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"indices": [],
+			"name": "SurvivorTwilightTeaser Up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SurvivorTwilightTeaser",
+	"position": [
+		-900,
+		-300
+	],
+	"healthicon": "Twilight",
+	"flip_x": true,
+	"healthbar_colors": [
+		207,
+		157,
+		227
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 2.2
+}

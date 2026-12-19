@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "-RainbowDash_Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				206,
+				-22
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "-RainbowDash_Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				100,
+				-216
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "-RainbowDash_DOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				508,
+				156
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "-RainbowDash_Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				89,
+				371
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "-RainbowDash_UP",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Pibbified_Applejack",
+	"position": [
+		50,
+		205
+	],
+	"healthicon": "ajpibby",
+	"flip_x": false,
+	"healthbar_colors": [
+		238,
+		151,
+		67
+	],
+	"camera_position": [
+		0,
+		-150
+	],
+	"sing_duration": 6.1,
+	"scale": 1.5
+}

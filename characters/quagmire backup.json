@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				135,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Laments Pinkie Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				5,
+				-39
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Laments Pinkie Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				5,
+				52
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Laments Pinkie Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Laments Pinkie Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				38,
+				31
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Laments Pinkie Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				29,
+				482
+			],
+			"anim": "grab",
+			"fps": 24,
+			"name": "Laments Pinkie Grab",
+			"indices": []
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/LamentsPinkie",
+	"position": [
+		-290,
+		-100
+	],
+	"healthicon": "squad",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		255,
+		197
+	],
+	"camera_position": [
+		-370,
+		310
+	],
+	"sing_duration": 6.1,
+	"scale": 0.57
+}

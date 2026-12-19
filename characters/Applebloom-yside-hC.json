@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				207,
+				-100
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "AppleBloom Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				220,
+				-102
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "AppleBloom Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				214,
+				-94
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "AppleBloom Down",
+			"indices": []
+		},
+		{
+			"offsets": [
+				207,
+				-101
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "AppleBloom Right"
+		},
+		{
+			"offsets": [
+				212,
+				-99
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "AppleBloom Left"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/AppleBloom_Uncorrupting",
+	"position": [
+		-170,
+		-380
+	],
+	"healthicon": "squad",
+	"flip_x": true,
+	"healthbar_colors": [
+		245,
+		65,
+		96
+	],
+	"camera_position": [
+		90,
+		-58
+	],
+	"sing_duration": 6.1,
+	"scale": 1.1
+}

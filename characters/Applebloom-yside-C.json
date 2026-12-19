@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "-RainbowDash_Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				108,
+				-51
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "-RainbowDash_DOWN",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				70,
+				228
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "-RainbowDash_UP",
+			"indices": []
+		},
+		{
+			"offsets": [
+				193,
+				-42
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "-RainbowDash_Right"
+		},
+		{
+			"offsets": [
+				-83,
+				134
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "-RainbowDash_Left"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/PibbyApplebloom",
+	"position": [
+		200,
+		200
+	],
+	"healthicon": "squad",
+	"flip_x": true,
+	"healthbar_colors": [
+		245,
+		65,
+		96
+	],
+	"camera_position": [
+		-300,
+		-50
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				-206,
+				170
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "-RainbowDash_Left",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				18,
+				266
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "-RainbowDash_UP",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				58,
+				-38
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "-RainbowDash_Right",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-89,
+				-18
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "-RainbowDash_Idle",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-161,
+				-96
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "-RainbowDash_DOWN",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Pibbified_Rarity",
+	"position": [
+		630,
+		60
+	],
+	"healthicon": "pibbyrarity",
+	"flip_x": true,
+	"healthbar_colors": [
+		245,
+		243,
+		244
+	],
+	"camera_position": [
+		-250,
+		10
+	],
+	"sing_duration": 6.1,
+	"scale": 1.2
+}

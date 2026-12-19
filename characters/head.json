@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				1302,
+				503
+			],
+			"loop": true,
+			"fps": 26,
+			"anim": "idle",
+			"indices": [],
+			"name": "Gold Head Idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1863,
+				686
+			],
+			"anim": "singLEFT",
+			"fps": 29,
+			"name": "Gold Head Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1453,
+				714
+			],
+			"anim": "singRIGHT",
+			"fps": 29,
+			"name": "Gold Head Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1135,
+				845
+			],
+			"anim": "singDOWN",
+			"fps": 29,
+			"name": "Gold Head Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1323,
+				1111
+			],
+			"anim": "singUP",
+			"fps": 29,
+			"name": "Gold Head Up",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Gold Head_Assets",
+	"position": [
+		-280,
+		-250
+	],
+	"healthicon": "AppleEyes",
+	"flip_x": false,
+	"healthbar_colors": [
+		251,
+		186,
+		100
+	],
+	"camera_position": [
+		-1420,
+		-520
+	],
+	"sing_duration": 6.1,
+	"scale": 0.9
+}

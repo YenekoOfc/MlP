@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Apple Sleep Idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				-51
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Apple Sleep Left"
+		},
+		{
+			"offsets": [
+				0,
+				-64
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Apple Sleep Right"
+		},
+		{
+			"offsets": [
+				0,
+				-177
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Apple Sleep Down"
+		},
+		{
+			"offsets": [
+				0,
+				132
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Apple Sleep Up"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				53,
+				94
+			],
+			"anim": "Epic Spawn",
+			"fps": 24,
+			"name": "Apple Sleep Epic Spawn",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Apple Sleep",
+	"position": [
+		-840,
+		-278
+	],
+	"healthicon": "gold",
+	"flip_x": false,
+	"healthbar_colors": [
+		251,
+		186,
+		100
+	],
+	"camera_position": [
+		-300,
+		300
+	],
+	"sing_duration": 6.1,
+	"scale": 1.1
+}

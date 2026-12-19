@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "newfsidle"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "newfsleft"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "newfsdown"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "newfsup"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "newfsright"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/newfs",
+	"position": [
+		-50,
+		60
+	],
+	"healthicon": "fs-og",
+	"flip_x": false,
+	"healthbar_colors": [
+		244,
+		182,
+		209
+	],
+	"camera_position": [
+		-80,
+		-40
+	],
+	"sing_duration": 6.1,
+	"scale": 1.2
+}

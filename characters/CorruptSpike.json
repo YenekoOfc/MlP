@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				321,
+				352
+			],
+			"loop": true,
+			"fps": 13,
+			"anim": "idle",
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				320,
+				352
+			],
+			"loop": false,
+			"fps": 13,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				318,
+				350
+			],
+			"loop": false,
+			"fps": 13,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				332,
+				327
+			],
+			"loop": false,
+			"fps": 13,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				325,
+				352
+			],
+			"loop": false,
+			"fps": 13,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Pibby-Spike",
+	"position": [
+		620,
+		600
+	],
+	"healthicon": "CorrSpike",
+	"flip_x": false,
+	"healthbar_colors": [
+		198,
+		147,
+		201
+	],
+	"camera_position": [
+		-220,
+		-410
+	],
+	"sing_duration": 9.99999999999999,
+	"scale": 1.1
+}

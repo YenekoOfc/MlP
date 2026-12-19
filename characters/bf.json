@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				59,
+				200
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Fluttershy_Dancy_Dance"
+		},
+		{
+			"offsets": [
+				111,
+				240
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Fluttershy_Left"
+		},
+		{
+			"offsets": [
+				-63,
+				231
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Fluttershy_Right"
+		},
+		{
+			"offsets": [
+				48,
+				304
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Fluttershy_Up"
+		},
+		{
+			"offsets": [
+				109,
+				178
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Fluttershy_Down"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/BOYFRIEND",
+	"position": [
+		120,
+		370
+	],
+	"healthicon": "fs",
+	"flip_x": true,
+	"healthbar_colors": [
+		253,
+		246,
+		175
+	],
+	"camera_position": [
+		100,
+		-200
+	],
+	"sing_duration": 6.1,
+	"scale": 1.05
+}

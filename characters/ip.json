@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "DashEXE Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				111,
+				3
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "DashEXE Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				4
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "DashEXE Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-3,
+				107
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "DashEXE Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "DashEXE Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Rainbow Dash EXE",
+	"position": [
+		-600,
+		-300
+	],
+	"healthicon": "dashexe",
+	"flip_x": false,
+	"healthbar_colors": [
+		81,
+		138,
+		157
+	],
+	"camera_position": [
+		193,
+		320
+	],
+	"sing_duration": 6.1,
+	"scale": 0.8
+}
