@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Survivor Rarity Laments.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Survivor Rarity Down0000" x="0" y="0" width="971" height="629" frameX="0" frameY="0" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0001" x="0" y="0" width="971" height="629" frameX="0" frameY="0" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0002" x="971" y="0" width="975" height="616" frameX="0" frameY="-13" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0003" x="971" y="0" width="975" height="616" frameX="0" frameY="-13" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0004" x="1946" y="0" width="964" height="563" frameX="0" frameY="-66" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0005" x="1946" y="0" width="964" height="563" frameX="0" frameY="-66" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0006" x="2910" y="0" width="983" height="608" frameX="0" frameY="-22" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0007" x="2910" y="0" width="983" height="608" frameX="0" frameY="-22" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0008" x="3893" y="0" width="969" height="619" frameX="0" frameY="-12" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0009" x="3893" y="0" width="969" height="619" frameX="0" frameY="-12" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Down0010" x="4862" y="0" width="961" height="620" frameX="0" frameY="-10" frameWidth="983" frameHeight="631"/>
+	<SubTexture name="Survivor Rarity Idle0000" x="5823" y="0" width="830" height="880" frameX="-48" frameY="-4" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0001" x="5823" y="0" width="830" height="880" frameX="-48" frameY="-4" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0002" x="6653" y="0" width="834" height="882" frameX="0" frameY="0" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0003" x="6653" y="0" width="834" height="882" frameX="0" frameY="0" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0004" x="0" y="882" width="798" height="871" frameX="-17" frameY="-17" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0005" x="0" y="882" width="798" height="871" frameX="-17" frameY="-17" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0006" x="798" y="882" width="856" height="871" frameX="-22" frameY="-47" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0007" x="798" y="882" width="856" height="871" frameX="-22" frameY="-47" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0008" x="1654" y="882" width="848" height="879" frameX="-48" frameY="-5" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0009" x="1654" y="882" width="848" height="879" frameX="-48" frameY="-5" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Idle0010" x="2502" y="882" width="841" height="876" frameX="-48" frameY="-8" frameWidth="896" frameHeight="918"/>
+	<SubTexture name="Survivor Rarity Left0000" x="3343" y="882" width="649" height="909" frameX="-41" frameY="-8" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0001" x="3343" y="882" width="649" height="909" frameX="-41" frameY="-8" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0002" x="3992" y="882" width="645" height="917" frameX="-19" frameY="0" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0003" x="3992" y="882" width="645" height="917" frameX="-19" frameY="0" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0004" x="4637" y="882" width="664" height="873" frameX="0" frameY="-44" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0005" x="4637" y="882" width="664" height="873" frameX="0" frameY="-44" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0006" x="5301" y="882" width="660" height="856" frameX="-14" frameY="-61" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0007" x="5301" y="882" width="660" height="856" frameX="-14" frameY="-61" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0008" x="5961" y="882" width="633" height="853" frameX="-72" frameY="-64" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0009" x="5961" y="882" width="633" height="853" frameX="-72" frameY="-64" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Left0010" x="6594" y="882" width="623" height="852" frameX="-86" frameY="-65" frameWidth="709" frameHeight="917"/>
+	<SubTexture name="Survivor Rarity Right0000" x="0" y="1799" width="1061" height="1055" frameX="-35" frameY="-5" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0001" x="0" y="1799" width="1061" height="1055" frameX="-35" frameY="-5" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0002" x="1061" y="1799" width="1089" height="1060" frameX="-42" frameY="0" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0003" x="1061" y="1799" width="1089" height="1060" frameX="-42" frameY="0" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0004" x="2150" y="1799" width="1018" height="969" frameX="-78" frameY="-90" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0005" x="2150" y="1799" width="1018" height="969" frameX="-78" frameY="-90" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0006" x="3168" y="1799" width="1042" height="882" frameX="-23" frameY="-176" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0007" x="3168" y="1799" width="1042" height="882" frameX="-23" frameY="-176" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0008" x="4210" y="1799" width="1049" height="845" frameX="0" frameY="-213" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0009" x="4210" y="1799" width="1049" height="845" frameX="0" frameY="-213" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Right0010" x="5259" y="1799" width="1035" height="814" frameX="-5" frameY="-244" frameWidth="1131" frameHeight="1060"/>
+	<SubTexture name="Survivor Rarity Up0000" x="6294" y="1799" width="698" height="931" frameX="-33" frameY="-16" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0001" x="6294" y="1799" width="698" height="931" frameX="-33" frameY="-16" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0002" x="6992" y="1799" width="718" height="939" frameX="-13" frameY="-9" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0003" x="6992" y="1799" width="718" height="939" frameX="-13" frameY="-9" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0004" x="0" y="2859" width="731" height="944" frameX="0" frameY="-3" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0005" x="0" y="2859" width="731" height="944" frameX="0" frameY="-3" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0006" x="731" y="2859" width="728" height="947" frameX="-2" frameY="0" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0007" x="731" y="2859" width="728" height="947" frameX="-2" frameY="0" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0008" x="1459" y="2859" width="683" height="922" frameX="-47" frameY="-24" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0009" x="1459" y="2859" width="683" height="922" frameX="-47" frameY="-24" frameWidth="732" frameHeight="948"/>
+	<SubTexture name="Survivor Rarity Up0010" x="2142" y="2859" width="671" height="908" frameX="-61" frameY="-37" frameWidth="732" frameHeight="948"/>
+</TextureAtlas>

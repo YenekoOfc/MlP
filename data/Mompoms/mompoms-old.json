@@ -1,0 +1,8032 @@
+{
+	"song": {
+		"player1": "Fluttershy",
+		"gfVersion": "gf",
+		"notes": [
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						15000,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						15000,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						15000,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						15351.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						15703.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						15937.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						16640.625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						16289.0625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						16289.0625,
+						3,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						16875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						17109.375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						17343.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						17343.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						17578.125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						17812.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						18046.875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						18281.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						18281.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						18515.625,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						18750,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						19101.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						19453.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						19687.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						20039.0625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						20039.0625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						20390.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						20625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						20625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						20859.375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						21093.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						21093.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						21328.125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						21562.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						21562.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						21796.875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						22031.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						22031.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						22265.625,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						22500,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						22851.5625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						23203.125,
+						2,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						23203.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						23203.125,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						24375,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						24726.5625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						25078.125,
+						1,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						25078.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						25078.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						26250,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						26601.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						26953.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						26953.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						26953.125,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						28125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						28125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						28476.5625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						28593.75,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						28593.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						28828.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						30000,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						30000,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						30000,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						30351.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						30703.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						30937.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						31289.0625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						31289.0625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						31640.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						31875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						32109.375,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						32343.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						32343.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						32578.125,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						32812.5,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						33046.875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						33281.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						33281.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						33515.625,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						33750,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						34101.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						34453.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						34687.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						35039.0625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						35039.0625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						35390.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						35625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						35625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						35859.375,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						36093.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						36093.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						36328.125,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						36562.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						36562.5,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						36796.875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						37031.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						37031.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						37265.625,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						37500,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						37851.5625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						38203.125,
+						2,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						38203.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						38203.125,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						39375,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						39726.5625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						40078.125,
+						1,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						40078.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						40078.125,
+						3,
+						1054.6875,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						41250,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						41601.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						41953.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						41953.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						41953.125,
+						3,
+						1054.6875,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						43125,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						43125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						43476.5625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						43593.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						43593.75,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						43828.125,
+						3,
+						1054.6875,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						45000,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						45000,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						45000,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						45351.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						45703.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						45937.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						46171.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						46406.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						46406.25,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						46640.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						46875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						46875,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						47226.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						47578.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						47812.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						48046.875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						48046.875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						48281.25,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						48281.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						48515.625,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						48750,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						48750,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						49101.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						49453.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						49687.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						49921.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						50156.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						50156.25,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						50390.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						50625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						50625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						50976.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						51328.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						51562.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						51796.875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						51796.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						52031.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						52031.25,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						52265.625,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						52500,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						52851.5625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						53203.125,
+						2,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						53203.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						53203.125,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						54375,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						54726.5625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						55078.125,
+						1,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						55078.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						55078.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						56250,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						56601.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						56953.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						56953.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						56953.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						58125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						58125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						58476.5625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						58593.75,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						58593.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						58828.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						60000,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						60000,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						60000,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						60351.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						60703.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						60937.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						61171.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						61406.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						61406.25,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						61640.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						61875,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						61875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						62226.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						62578.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						62812.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						63046.875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						63046.875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						63281.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						63281.25,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						63515.625,
+						0,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						63750,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						63750,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						64101.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						64453.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						64687.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						64921.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						65156.25,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						65156.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						65390.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						65625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						65625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						65976.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						66328.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						66562.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						66796.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						66796.875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						67031.25,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						67031.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						67265.625,
+						0,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						67500,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						67851.5625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						68203.125,
+						2,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						68203.125,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						68203.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						67500,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						67851.5625,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						68203.125,
+						6,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						68203.125,
+						4,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						68203.125,
+						5,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						69375,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						69726.5625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						70078.125,
+						5,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						70078.125,
+						4,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						70078.125,
+						7,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						69375,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						69726.5625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						70078.125,
+						3,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						70078.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						70078.125,
+						1,
+						1054.6875,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						71250,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						71601.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						71953.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						71953.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						71953.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						71953.125,
+						7,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						71953.125,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						71953.125,
+						4,
+						1054.6875,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						73125,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						73125,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						73125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						73125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						73476.5625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						73476.5625,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						73593.75,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						73593.75,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						73828.125,
+						7,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						73593.75,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						73593.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						73828.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						75000,
+						1,
+						1757.8125,
+						"FluttersHaven"
+					],
+					[
+						75000,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						75000,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						76992.1875,
+						3,
+						1640.625,
+						"FluttersHaven"
+					],
+					[
+						76875,
+						2,
+						1757.8125,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						78750,
+						0,
+						1757.8125,
+						"FluttersHaven"
+					],
+					[
+						78750,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						80742.1875,
+						2,
+						1640.625,
+						"FluttersHaven"
+					],
+					[
+						80625,
+						1,
+						1757.8125,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						82500,
+						3,
+						1757.8125,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						84375,
+						2,
+						1757.8125,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						86250,
+						0,
+						1757.8125,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						88125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						88183.59375,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						88242.1875,
+						3,
+						1640.625,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						90000,
+						1,
+						1757.8125,
+						"CleveLandNotes"
+					],
+					[
+						90000,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						90000,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						91992.1875,
+						3,
+						1640.625,
+						"CleveLandNotes"
+					],
+					[
+						91875,
+						2,
+						1757.8125,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						93750,
+						0,
+						1757.8125,
+						"CleveLandNotes"
+					],
+					[
+						93750,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						95742.1875,
+						2,
+						1640.625,
+						"CleveLandNotes"
+					],
+					[
+						95625,
+						1,
+						1757.8125,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						97500,
+						3,
+						1757.8125,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						99375,
+						2,
+						1757.8125,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						101250,
+						0,
+						1757.8125,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						103125,
+						1,
+						1757.8125,
+						"CleveLandNotes"
+					],
+					[
+						103125,
+						3,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						105000,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						105000,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						105351.5625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						105703.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						105937.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						105937.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						106171.875,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						106406.25,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						106406.25,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						106640.625,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						106875,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						106875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						107226.5625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						107343.75,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						107343.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						107460.9375,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						107578.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						107812.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						107812.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						108046.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						108281.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						108281.25,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						108515.625,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						108750,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						108750,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						109101.5625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						109218.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						109218.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						109335.9375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						109453.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						109687.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						109687.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						109921.875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						110390.625,
+						1,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						110156.25,
+						2,
+						351.5625,
+						"FluttersHaven"
+					],
+					[
+						110156.25,
+						3,
+						351.5625,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						110625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						110859.375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						110976.5625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						111093.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						111093.75,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						111328.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						111562.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						111679.6875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						111796.875,
+						3,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						111796.875,
+						0,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						112031.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						112031.25,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						112148.4375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						112265.625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						112382.8125,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						112500,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						112734.375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						112968.75,
+						2,
+						351.5625,
+						"FluttersHaven"
+					],
+					[
+						113203.125,
+						1,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						113437.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						113437.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						113671.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						113906.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						113906.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						114140.625,
+						3,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						114375,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						114609.375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						114843.75,
+						2,
+						351.5625,
+						"FluttersHaven"
+					],
+					[
+						115078.125,
+						1,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						115312.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						115312.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						115546.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						115781.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						115781.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						116015.625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						116132.8125,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						116250,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						116484.375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						116718.75,
+						2,
+						351.5625,
+						"FluttersHaven"
+					],
+					[
+						116953.125,
+						1,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						117187.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						117187.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						117421.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						117656.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						117656.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						117890.625,
+						3,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						118125,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						118359.375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						118593.75,
+						2,
+						351.5625,
+						"FluttersHaven"
+					],
+					[
+						118828.125,
+						1,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						119062.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						119062.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						119296.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						119531.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						119531.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						119765.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						120000,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						120000,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						120351.5625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						120703.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						120937.5,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						120937.5,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						121171.875,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						121406.25,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						121406.25,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						121640.625,
+						0,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						121875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						121875,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						122226.5625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						122343.75,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						122343.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						122460.9375,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						122578.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						122812.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						122812.5,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						123046.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						123281.25,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						123281.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						123515.625,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						123750,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						123750,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						124101.5625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						124218.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						124218.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						124335.9375,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						124453.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						124687.5,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						124687.5,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						124921.875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						125390.625,
+						1,
+						117.1875,
+						"CleveLandNotes"
+					],
+					[
+						125156.25,
+						2,
+						351.5625,
+						"CleveLandNotes"
+					],
+					[
+						125156.25,
+						3,
+						351.5625,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						125625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						125859.375,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						125976.5625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						126093.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						126093.75,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						126328.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						126562.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						126679.6875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						126796.875,
+						3,
+						117.1875,
+						"CleveLandNotes"
+					],
+					[
+						126796.875,
+						0,
+						117.1875,
+						"CleveLandNotes"
+					],
+					[
+						127031.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						127031.25,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						127148.4375,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						127265.625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						127382.8125,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						127500,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						127734.375,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						128437.5,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						128437.5,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						128671.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						128203.125,
+						1,
+						117.1875,
+						"CleveLandNotes"
+					],
+					[
+						127968.75,
+						2,
+						351.5625,
+						"CleveLandNotes"
+					],
+					[
+						128906.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						128906.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						129140.625,
+						3,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						129375,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						129609.375,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						130312.5,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						130312.5,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						130546.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						130078.125,
+						1,
+						117.1875,
+						"CleveLandNotes"
+					],
+					[
+						129843.75,
+						2,
+						351.5625,
+						"CleveLandNotes"
+					],
+					[
+						130781.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						130781.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						131015.625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						131132.8125,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						131250,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						131484.375,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						132187.5,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						132187.5,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						132421.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						131953.125,
+						1,
+						117.1875,
+						"CleveLandNotes"
+					],
+					[
+						131718.75,
+						2,
+						351.5625,
+						"CleveLandNotes"
+					],
+					[
+						132656.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						132656.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						132890.625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						132890.625,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						132773.4375,
+						6,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						133125,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						133359.375,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						134062.5,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						134062.5,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						134296.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						133828.125,
+						1,
+						117.1875,
+						"CleveLandNotes"
+					],
+					[
+						133593.75,
+						2,
+						351.5625,
+						"CleveLandNotes"
+					],
+					[
+						134531.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						134531.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						134765.625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						133125,
+						4,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						133593.75,
+						6,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						133828.125,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						134179.6875,
+						5,
+						117.1875,
+						"FluttersHaven"
+					],
+					[
+						133945.3125,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						134414.0625,
+						6,
+						351.5625,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						135000,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135000,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135000,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135351.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135703.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135937.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						136289.0625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						136289.0625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						136640.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						136875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						137109.375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						137343.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						137343.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						137578.125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						137812.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						138046.875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						138281.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						138281.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						138515.625,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						138750,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						139101.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						139453.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						139687.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						140039.0625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						140039.0625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						140390.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						140625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						140625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						140859.375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141093.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141093.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141328.125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141562.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141562.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141796.875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142031.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142031.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142265.625,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						142500,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142851.5625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143203.125,
+						2,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						143203.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						143203.125,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						144375,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144726.5625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						145078.125,
+						1,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						145078.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						145078.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						146250,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146601.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146953.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						146953.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						146953.125,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						148125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148476.5625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148593.75,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148593.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148828.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						150000,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						150000,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						150000,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						150351.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						150703.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						150937.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						151289.0625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						151289.0625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						151640.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						151875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						152109.375,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						152343.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						152343.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						152578.125,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						152812.5,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						153046.875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						153281.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						153281.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						153515.625,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						153750,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						154101.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						154453.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						154687.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						155039.0625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						155039.0625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						155390.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						155625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						155625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						155859.375,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						156093.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						156093.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						156328.125,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						156562.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						156562.5,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						156796.875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						157031.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						157031.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						157265.625,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						157500,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						157851.5625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						158203.125,
+						2,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						158203.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						158203.125,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						159375,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						159726.5625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						160078.125,
+						3,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						160078.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						160078.125,
+						1,
+						1054.6875,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						161250,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						161601.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						161953.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						161953.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						161953.125,
+						3,
+						1054.6875,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						163125,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						163125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						163476.5625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						163593.75,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						163593.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						163828.125,
+						3,
+						1054.6875,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						165000,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						165000,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						165000,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						165351.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						165703.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						165937.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						166171.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						166406.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						166406.25,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						166640.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						166875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						166875,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						167226.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						167578.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						167812.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						168046.875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						168046.875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						168281.25,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						168281.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						168515.625,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						168750,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						168750,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169101.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169453.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169687.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169921.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170156.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170156.25,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170390.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						170625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170976.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171328.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171562.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171796.875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171796.875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172031.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172031.25,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172265.625,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						172500,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172851.5625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						173203.125,
+						2,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						173203.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						173203.125,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						174375,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						174726.5625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						175078.125,
+						1,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						175078.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						175078.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						176250,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						176601.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						176953.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						176953.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						176953.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						178125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						178125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						178476.5625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						178593.75,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						178593.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						178828.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						180000,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						180000,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						180000,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						180351.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						180703.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						180937.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						181640.625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						181171.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						181406.25,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						181406.25,
+						0,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						181875,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						182226.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						182578.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						182812.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						181875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						183046.875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						183046.875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						183281.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						183281.25,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						183515.625,
+						0,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						183750,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						183750,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						184101.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						184453.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						184687.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						184921.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						185156.25,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						185156.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						185390.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						185625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						185625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						185976.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						186328.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						186562.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						186796.875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						186796.875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						187031.25,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						187031.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						187265.625,
+						0,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						187500,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						187851.5625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						188203.125,
+						2,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						188203.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						188203.125,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						187500,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						187851.5625,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						188203.125,
+						6,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						188203.125,
+						7,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						188203.125,
+						4,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						189375,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						189726.5625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						190078.125,
+						3,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						190078.125,
+						0,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						190078.125,
+						1,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						189375,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						189726.5625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						190078.125,
+						5,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						190078.125,
+						4,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						190078.125,
+						7,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						191250,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						191601.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						191953.125,
+						0,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						191953.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					],
+					[
+						191953.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						191953.125,
+						4,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						191953.125,
+						7,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						191953.125,
+						6,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						193125,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						193125,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						193476.5625,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						193593.75,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						193593.75,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						193828.125,
+						7,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						193125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						193125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						193476.5625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						193593.75,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						193593.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						193828.125,
+						3,
+						1054.6875,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						195000,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						195000,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						195000,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						195234.375,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						195468.75,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						195703.125,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						196054.6875,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						196406.25,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						196406.25,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						196640.625,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						195000,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						195000,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						195000,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						195234.375,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						195468.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						195468.75,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						195703.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						196054.6875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						196406.25,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						196406.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						196640.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						196875,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						196875,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						197109.375,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						197343.75,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						197343.75,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						197578.125,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						197812.5,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						198046.875,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						198281.25,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						198281.25,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						198515.625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						196875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						196875,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						197109.375,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						197343.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						197343.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						197578.125,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						197812.5,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						198046.875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						198281.25,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						198281.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						198515.625,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						198750,
+						5,
+						585.9375,
+						"FluttersHaven"
+					],
+					[
+						198750,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						199453.125,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						199687.5,
+						7,
+						585.9375,
+						"FluttersHaven"
+					],
+					[
+						199687.5,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						200390.625,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						198750,
+						1,
+						585.9375,
+						"CleveLandNotes"
+					],
+					[
+						198750,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						199453.125,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						199687.5,
+						3,
+						585.9375,
+						"CleveLandNotes"
+					],
+					[
+						199687.5,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						200390.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						200625,
+						6,
+						585.9375,
+						"FluttersHaven"
+					],
+					[
+						200625,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						201328.125,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						201562.5,
+						4,
+						585.9375,
+						"FluttersHaven"
+					],
+					[
+						201562.5,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						202265.625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						200625,
+						2,
+						585.9375,
+						"CleveLandNotes"
+					],
+					[
+						200625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						201328.125,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						201562.5,
+						0,
+						585.9375,
+						"CleveLandNotes"
+					],
+					[
+						201562.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						202265.625,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						202500,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						202500,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						202734.375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						202968.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						202968.75,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						203203.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						203554.6875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						203906.25,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						203906.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						204140.625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						202500,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						202500,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						202734.375,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						202968.75,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						203203.125,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						203554.6875,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						203906.25,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						203906.25,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						204140.625,
+						5,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						204375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						204375,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						204609.375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						204843.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						204843.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						205078.125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						205312.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						205546.875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						205781.25,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						205781.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						206015.625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						204375,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						204375,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						204609.375,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						204843.75,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						204843.75,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						205078.125,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						205312.5,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						205546.875,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						205781.25,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						205781.25,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						206015.625,
+						6,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						206250,
+						1,
+						585.9375,
+						"FluttersHaven"
+					],
+					[
+						206250,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						206953.125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						207187.5,
+						3,
+						585.9375,
+						"FluttersHaven"
+					],
+					[
+						207187.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						207890.625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						206250,
+						5,
+						585.9375,
+						"CleveLandNotes"
+					],
+					[
+						206250,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						206953.125,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						207187.5,
+						7,
+						585.9375,
+						"CleveLandNotes"
+					],
+					[
+						207187.5,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						207890.625,
+						5,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						208125,
+						2,
+						585.9375,
+						"FluttersHaven"
+					],
+					[
+						208125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						208828.125,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						209062.5,
+						0,
+						585.9375,
+						"FluttersHaven"
+					],
+					[
+						209062.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						209765.625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						208125,
+						6,
+						585.9375,
+						"CleveLandNotes"
+					],
+					[
+						208125,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						208828.125,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						209062.5,
+						4,
+						585.9375,
+						"CleveLandNotes"
+					],
+					[
+						209062.5,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						209765.625,
+						6,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						210000,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						210000,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						210351.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						210703.125,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						211054.6875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						211406.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						210000,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						210000,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						210351.5625,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						210351.5625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						210703.125,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						211406.25,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						211406.25,
+						4,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						211875,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						211875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						212226.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						212578.125,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						212929.6875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						213281.25,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						211875,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						211875,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						212226.5625,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						212226.5625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						212578.125,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						213281.25,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						213281.25,
+						4,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						213750,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						213750,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						214101.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						214453.125,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						214804.6875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						215156.25,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						213750,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						213750,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						214101.5625,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						214101.5625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						214453.125,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						215156.25,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						215156.25,
+						4,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						215625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						215625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						215859.375,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						215976.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						216093.75,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						216328.125,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						216562.5,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						216796.875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						217031.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						217265.625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						215625,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						215625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						215976.5625,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						215976.5625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						216328.125,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						217031.25,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						217031.25,
+						4,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						217500,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						217500,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						217851.5625,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						217851.5625,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						218203.125,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						218906.25,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						218906.25,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						217500,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						217500,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						217851.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						218203.125,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						218554.6875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						218906.25,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						219375,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						219375,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						219726.5625,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						219726.5625,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						220078.125,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						220781.25,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						220781.25,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						219375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						219375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						219726.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						220078.125,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						220429.6875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						220781.25,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						221250,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						221250,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						221601.5625,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						221601.5625,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						221953.125,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						222656.25,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						222656.25,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						221250,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						221250,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						221601.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						221953.125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						222304.6875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						222656.25,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						223125,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						223125,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						223476.5625,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						223476.5625,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						223828.125,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						224531.25,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						224531.25,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						223125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						223125,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						223359.375,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						223476.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						223593.75,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						223828.125,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						224062.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						224296.875,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						224531.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						224765.625,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						225000,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						225000,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						225000,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						225351.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						225703.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						225937.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						226289.0625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						226289.0625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						226640.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						226875,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						227109.375,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						227343.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						227343.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						227578.125,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						227812.5,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						228046.875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						228281.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						228281.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						228515.625,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						228750,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						229101.5625,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						229453.125,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						229687.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						230039.0625,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						230039.0625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						230390.625,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						230625,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						230625,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						230859.375,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						231093.75,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						231093.75,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						231328.125,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						231562.5,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						231562.5,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						231796.875,
+						3,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						232031.25,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						232031.25,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						232265.625,
+						2,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						232500,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						232851.5625,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						233203.125,
+						6,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						233203.125,
+						4,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						233203.125,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						232500,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						232500,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						232500,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						232851.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						233203.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						233437.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						233789.0625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						233789.0625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						234140.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						234375,
+						7,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						234726.5625,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						235078.125,
+						7,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						235078.125,
+						4,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						235078.125,
+						5,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						234375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						234609.375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						234843.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						234843.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						235078.125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						235312.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						235546.875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						235781.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						235781.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						236015.625,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						236250,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						236601.5625,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						236953.125,
+						4,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						236953.125,
+						7,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						236953.125,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						236250,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						236601.5625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						236953.125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						237187.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						237539.0625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						237539.0625,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						237890.625,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						238125,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						238125,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						238476.5625,
+						4,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						238593.75,
+						5,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						238593.75,
+						6,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						238828.125,
+						7,
+						1054.6875,
+						"CleveLandNotes"
+					],
+					[
+						238125,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						238125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						238359.375,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						238593.75,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						238593.75,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						238828.125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						239062.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						239062.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						239296.875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						239531.25,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						239531.25,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						239765.625,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						240000,
+						0,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						240000,
+						1,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						240000,
+						2,
+						1757.8125,
+						"CleveLandNotes"
+					],
+					[
+						240000,
+						6,
+						1757.8125,
+						"FluttersHaven"
+					],
+					[
+						240000,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						240000,
+						4,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						241875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						241992.1875,
+						2,
+						0,
+						"CleveLandNotes"
+					],
+					[
+						242109.375,
+						2,
+						117.1875,
+						"CleveLandNotes"
+					],
+					[
+						243046.875,
+						3,
+						351.5625,
+						"CleveLandNotes"
+					],
+					[
+						243398.4375,
+						1,
+						0,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 128,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 128
+			},
+			{
+				"gfSection": false,
+				"altAnim": false,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"bpm": 128,
+				"sectionBeats": 4,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"gfSection": false,
+				"altAnim": false,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"bpm": 128,
+				"sectionBeats": 4,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"gfSection": false,
+				"altAnim": false,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"bpm": 128,
+				"sectionBeats": 4,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"gfSection": false,
+				"altAnim": false,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"bpm": 128,
+				"sectionBeats": 4,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"gfSection": false,
+				"altAnim": false,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"bpm": 128,
+				"sectionBeats": 4,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"gfSection": false,
+				"altAnim": false,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"bpm": 128,
+				"sectionBeats": 4,
+				"changeBPM": false,
+				"mustHitSection": true
+			}
+		],
+		"events": [],
+		"player2": "newfs",
+		"splashSkin": "noteSplashes",
+		"song": "Mompoms",
+		"needsVoices": true,
+		"arrowSkin": "",
+		"stage": "Mompoms",
+		"validScore": true,
+		"bpm": 128,
+		"speed": 3
+	}
+}

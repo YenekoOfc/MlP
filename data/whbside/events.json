@@ -1,0 +1,56 @@
+{
+	"song": {
+		"events": [
+			[
+				104000,
+				[
+					[
+						"Bopping HUD",
+						"0.5",
+						""
+					],
+					[
+						"Change Scroll Speed",
+						"1.05",
+						""
+					]
+				]
+			],
+			[
+				142400,
+				[
+					[
+						"Bopping HUD",
+						"1",
+						""
+					],
+					[
+						"Change Scroll Speed",
+						"1.10",
+						""
+					]
+				]
+			],
+			[
+				168000,
+				[
+					[
+						"Bopping HUD",
+						"",
+						""
+					]
+				]
+			],
+			[
+				173300,
+				[
+					[
+						"Change Scroll Speed",
+						"0.8",
+						""
+					]
+				]
+			]
+		]
+	}
+}

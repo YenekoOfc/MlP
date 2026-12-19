@@ -1,0 +1,12024 @@
+{
+	"song": {
+		"player1": "QuagmireFV",
+		"player2": "CorruptClevelanddark",
+		"events": [
+			[
+				48333.3333333333,
+				[
+					[
+						"Change Scroll Speed",
+						"1.05",
+						""
+					]
+				]
+			],
+			[
+				128333.333333333,
+				[
+					[
+						"Change Scroll Speed",
+						"1.10",
+						""
+					],
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				128958.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				129583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				130208.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				130833.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				131250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				131666.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				132291.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				132916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				133541.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				134166.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				134583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				135000,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				135625,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				136250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				136875,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				137500,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				137916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				138333.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				139062.5,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				139583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				140208.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				140833.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				141250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				141666.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				142291.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				142916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				143541.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				144166.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				144583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				145625,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				146250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				146875,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				147500,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				147916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				148333.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				148958.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				149583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				150208.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				150833.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				151250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				152291.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				152916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				153541.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				154166.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				155000,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				155625,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				156250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				156875,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				157500,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				157916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				158437.5,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				159062.5,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				159583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				160208.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				160833.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				161250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				161666.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				162291.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				162916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				163541.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				164166.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				164583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				165000,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				165625,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				166250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				166875,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				167500,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				167916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				168333.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				168958.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				169583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				170208.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				170833.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				171250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				171666.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				172291.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				172916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				173541.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				174166.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				174583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				175000,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				175625,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				176250,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				176875,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				177500,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				177916.666666667,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				178333.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				178958.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				179583.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			],
+			[
+				180208.333333333,
+				[
+					[
+						"Add Camera Zoom",
+						"0.2",
+						"0.0"
+					]
+				]
+			]
+		],
+		"notes": [
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						1250,
+						3,
+						312.5,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						2083.33333333333,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						1666.66666666667,
+						2,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						2291.66666666667,
+						3,
+						625,
+						"AppleBloomNotes"
+					],
+					[
+						3125,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						3333.33333333333,
+						0,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						3750,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						3958.33333333333,
+						1,
+						625,
+						"AppleBloomNotes"
+					],
+					[
+						4791.66666666667,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						5833.33333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						6041.66666666667,
+						2,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						5000,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						5208.33333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						5416.66666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						5625,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						6458.33333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						7500,
+						2,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						7916.66666666667,
+						1,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						6666.66666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						6979.16666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						7291.66666666667,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						9166.66666666667,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						8333.33333333333,
+						3,
+						520.833333333333,
+						"AppleBloomNotes"
+					],
+					[
+						9375,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						9687.5,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						9791.66666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						9895.83333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						8750,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						8958.33333333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						9062.5,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						9583.33333333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						9791.66666666667,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						10000,
+						3,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						10833.3333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						11041.6666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						11250,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						11458.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						10208.3333333333,
+						4,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						10625,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						10729.1666666667,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						11041.6666666667,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						10833.3333333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						11250,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						11458.3333333333,
+						7,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						12708.3333333333,
+						1,
+						208.333333333333,
+						"AppleBloomNotes"
+					],
+					[
+						13020.8333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						13125,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						11666.6666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						11875,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						11979.1666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						12291.6666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						12500,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						13229.1666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						11666.6666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						11875,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						11979.1666666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						12291.6666666667,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						12395.8333333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						12500,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						12708.3333333333,
+						5,
+						416.666666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						13333.3333333333,
+						0,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						13958.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						14166.6666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						14375,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						14583.3333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						14791.6666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						13541.6666666667,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						13958.3333333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						14062.5,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						14166.6666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						14375,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						14583.3333333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						14791.6666666667,
+						4,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 1,
+				"altAnim": false,
+				"mustHitSection": false,
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						15000,
+						1,
+						312.5,
+						"FluttersHaven"
+					]
+				],
+				"gfSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 1,
+				"altAnim": false,
+				"mustHitSection": true,
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						15416.6666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						15625,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						15729.1666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"gfSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 1,
+				"altAnim": false,
+				"mustHitSection": false,
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						16041.6666666667,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						15833.3333333333,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"gfSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						16250,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						17291.6666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						17395.8333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						16458.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						16458.3333333333,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						16562.5,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						16875,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						17500,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						17708.3333333333,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						16666.6666666667,
+						4,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						17500,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						17708.3333333333,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						18125,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						17916.6666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						18333.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						18541.6666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						18645.8333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						18958.3333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						19062.5,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						18125,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						18333.3333333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						18541.6666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						18645.8333333333,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						19166.6666666667,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						19375,
+						1,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						17916.6666666667,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						18958.3333333333,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						19166.6666666667,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						19375,
+						5,
+						312.5,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						20625,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						20729.1666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						20833.3333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						21041.6666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						19895.8333333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						20625,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						20833.3333333333,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						21041.6666666667,
+						5,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						20208.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						19791.6666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						20000,
+						4,
+						312.5,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						21875,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						22291.6666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						21250,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						21458.3333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						21666.6666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						21979.1666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						22083.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						22500,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						22708.3333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						22812.5,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						21250,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						21458.3333333333,
+						4,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						22916.6666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						24375,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						23125,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						23333.3333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						23541.6666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						23750,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						23958.3333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						24166.6666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						24791.6666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						25000,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						25208.3333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						24583.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						24687.5,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						25416.6666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						25625,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						25833.3333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						26041.6666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						26250,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						26875,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						27291.6666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						26458.3333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						26666.6666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						27083.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						27500,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						27708.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						28125,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						27916.6666666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						28020.8333333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						28333.3333333333,
+						7,
+						416.666666666667,
+						"AppleBloomNotes"
+					],
+					[
+						28333.3333333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						28541.6666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						28645.8333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						28750,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						28958.3333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						29166.6666666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						29375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						29479.1666666667,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						29583.3333333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						29791.6666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						30000,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						30208.3333333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						30416.6666666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						30625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						30833.3333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						31041.6666666667,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						31250,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						31354.1666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						31458.3333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						31666.6666666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						31875,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						32083.3333333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						32291.6666666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						32500,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						32708.3333333333,
+						3,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						32916.6666666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						33125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						33333.3333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						33541.6666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						33750,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						33958.3333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						34166.6666666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						34375,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						35625,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						35000,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						35208.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						35312.5,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						35416.6666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						35833.3333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						35937.5,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						36041.6666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						36145.8333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						34583.3333333333,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						34687.5,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						34791.6666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						35000,
+						7,
+						416.666666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						37500,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						37812.5,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						36250,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						36458.3333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						36666.6666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						36875,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						37083.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						37291.6666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						37708.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						38125,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						37916.6666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						38333.3333333333,
+						2,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						38750,
+						3,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						39166.6666666667,
+						0,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						38541.6666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						38958.3333333333,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						39375,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						39583.3333333333,
+						1,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						40833.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						40000,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						40208.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						40312.5,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						40416.6666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						40625,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						41041.6666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						41250,
+						5,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						41666.6666666667,
+						7,
+						833.333333333333,
+						"AppleBloomNotes"
+					],
+					[
+						41666.6666666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						41875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						41979.1666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						42083.3333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						42291.6666666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						42500,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						42708.3333333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						42604.1666666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						42812.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						41458.3333333333,
+						6,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						42916.6666666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						43125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						43333.3333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						43541.6666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						43750,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						43958.3333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						44166.6666666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						44375,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						44479.1666666667,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						44583.3333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						44791.6666666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						45000,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						45416.6666666667,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						45833.3333333333,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						45208.3333333333,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						45625,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						46041.6666666667,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						46250,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						46666.6666666666,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						46875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						46979.1666666666,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						47083.3333333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						47291.6666666666,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						47500,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						47708.3333333333,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						48541.6666666666,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						48645.8333333333,
+						1,
+						0,
+						"JoeNotes"
+					],
+					[
+						49062.5,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						49479.1666666666,
+						0,
+						0,
+						"JoeNotes"
+					],
+					[
+						47916.6666666666,
+						5,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						48333.3333333333,
+						7,
+						729.166666666667,
+						"FluttersHaven"
+					],
+					[
+						49270.8333333333,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						49375,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						49166.6666666666,
+						1,
+						0,
+						"JoeNotes"
+					],
+					[
+						48333.3333333333,
+						0,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						48750,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						48958.3333333333,
+						0,
+						0,
+						"JoeNotes"
+					],
+					[
+						48125,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						49791.6666666666,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						50000,
+						1,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						50208.3333333333,
+						0,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						50416.6666666666,
+						3,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						50833.3333333333,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						50937.5,
+						1,
+						0,
+						"JoeNotes"
+					],
+					[
+						51041.6666666666,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						51145.8333333333,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						49583.3333333333,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						49895.8333333333,
+						2,
+						0,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						51250,
+						0,
+						0,
+						"JoeNotes"
+					],
+					[
+						51354.1666666666,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						51458.3333333333,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						52083.3333333333,
+						3,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						52291.6666666666,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						52500,
+						1,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						51666.6666666666,
+						2,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						51562.5,
+						1,
+						0,
+						"JoeNotes"
+					],
+					[
+						52708.3333333333,
+						0,
+						104.166666666667,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						52916.6666666666,
+						3,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						53333.3333333333,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						53541.6666666666,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						53750,
+						3,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						54375,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						54166.6666666666,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						53958.3333333333,
+						0,
+						312.5,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						54791.6666666666,
+						6,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						54583.3333333333,
+						7,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						55000,
+						4,
+						833.333333333333,
+						"JoeNotes"
+					],
+					[
+						55000,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						55208.3333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						55312.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						56041.6666666666,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						56145.8333333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						55625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						55729.1666666666,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						55833.3333333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						55937.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						55416.6666666666,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						56562.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						56250,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						56458.3333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						56666.6666666666,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						56875,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						57083.3333333333,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						57500,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						57604.1666666666,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						57708.3333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						57812.5,
+						0,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						58229.1666666666,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						58958.3333333333,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						58750,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						59166.6666666666,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						58125,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						58020.8333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						57916.6666666666,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						58333.3333333333,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						59375,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						59583.3333333333,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						60000,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						60208.3333333333,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						60416.6666666666,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						60625,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						60833.3333333333,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						61041.6666666666,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						61666.6666666666,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						62083.3333333333,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						62500,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						61250,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						61458.3333333333,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						61666.6666666666,
+						0,
+						937.5,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						62916.6666666666,
+						2,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						63125,
+						2,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						63333.3333333333,
+						0,
+						312.5,
+						"SweetieBellNotes"
+					],
+					[
+						63750,
+						3,
+						312.5,
+						"SweetieBellNotes"
+					],
+					[
+						64166.6666666666,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						64375,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						66041.6666666666,
+						1,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						66145.8333333333,
+						3,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						64583.3333333333,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						64791.6666666666,
+						0,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						65000,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						65208.3333333333,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						65416.6666666666,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						65625,
+						0,
+						104.166666666667,
+						"SweetieBellNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						66458.3333333333,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						66666.6666666666,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						66875,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						67083.3333333333,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						67291.6666666666,
+						0,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						67708.3333333333,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						67500,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						66250,
+						0,
+						104.166666666667,
+						"SweetieBellNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						69166.6666666666,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						67916.6666666666,
+						6,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						68125,
+						5,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						68333.3333333333,
+						7,
+						937.5,
+						"SweetieBellNotes"
+					],
+					[
+						68333.3333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						68750,
+						0,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						69583.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						69791.6666666666,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						70000,
+						0,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						71041.6666666666,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						70416.6666666666,
+						3,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						70833.3333333333,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						72291.6666666666,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						72083.3333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						71666.6666666666,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						71250,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						71458.3333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						71875,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						71979.1666666666,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						72708.3333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						72812.5,
+						3,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						73125,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						72916.6666666666,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						73333.3333333333,
+						1,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						73541.6666666666,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						73437.5,
+						3,
+						208.333333333333,
+						"AppleBloomNotes"
+					],
+					[
+						73750,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						73958.3333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						74375,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						74166.6666666666,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						76041.6666666666,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						76145.8333333333,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						75000,
+						3,
+						833.333333333333,
+						"AppleBloomNotes"
+					],
+					[
+						74583.3333333333,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						74791.6666666666,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						75208.3333333333,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						75416.6666666666,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						75625,
+						0,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						75833.3333333333,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						76979.1666666667,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						77500,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						77708.3333333333,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						76250,
+						0,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						76458.3333333333,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						76875,
+						1,
+						0,
+						"JoeNotes"
+					],
+					[
+						77083.3333333333,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						77291.6666666667,
+						0,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						77812.5,
+						0,
+						0,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						78750,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						79166.6666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						77916.6666666667,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						78125,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						78229.1666666667,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						78333.3333333333,
+						0,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						78958.3333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						79375,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						79479.1666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						78541.6666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						80208.3333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						80416.6666666667,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						81041.6666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						79583.3333333333,
+						2,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						79791.6666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						80312.5,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						80625,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						80833.3333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						81145.8333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						81458.3333333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						81562.5,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						81250,
+						6,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						81875,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						82083.3333333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						82291.6666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						82500,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						82708.3333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						82812.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						81666.6666666667,
+						7,
+						1041.66666666667,
+						"AppleBloomNotes"
+					],
+					[
+						81875,
+						5,
+						937.5,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						82916.6666666667,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						83541.6666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						83645.8333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						83750,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						83958.3333333333,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						83125,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						84166.6666666667,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						84375,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						84479.1666666667,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						84895.8333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						85208.3333333333,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						85416.6666666667,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						85625,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						85833.3333333333,
+						0,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						86041.6666666667,
+						3,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						86145.8333333333,
+						1,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						84583.3333333333,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						84791.6666666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						85000,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						86250,
+						0,
+						312.5,
+						"SweetieBellNotes"
+					],
+					[
+						86875,
+						1,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						86979.1666666667,
+						3,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						87083.3333333333,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						87291.6666666667,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						87500,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						87708.3333333333,
+						0,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						87812.5,
+						2,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						86458.3333333333,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						88333.3333333334,
+						3,
+						0,
+						"shotgun"
+					],
+					[
+						88958.3333333334,
+						1,
+						0,
+						"shotgun"
+					],
+					[
+						88541.6666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						88333.3333333334,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						88645.8333333334,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						88750,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						88958.3333333334,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						89166.6666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						89375,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						87916.6666666667,
+						4,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						88020.8333333334,
+						5,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						88229.1666666667,
+						4,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						88125,
+						7,
+						0,
+						"SweetieBellNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						89687.5,
+						1,
+						0,
+						"shotgun"
+					],
+					[
+						89895.8333333334,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						89687.5,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						89791.6666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						90833.3333333334,
+						3,
+						0,
+						"shotgun"
+					],
+					[
+						89583.3333333334,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						90000,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						90208.3333333334,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						90312.5,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						90416.6666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						90625,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						90833.3333333334,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						91041.6666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						90312.5,
+						2,
+						0,
+						"shotgun"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						91562.5,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						91666.6666666667,
+						3,
+						0,
+						"shotgun"
+					],
+					[
+						92291.6666666667,
+						1,
+						0,
+						"shotgun"
+					],
+					[
+						91458.3333333334,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						91875,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						91979.1666666667,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						92083.3333333334,
+						1,
+						0,
+						"JoeNotes"
+					],
+					[
+						92291.6666666667,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						92500,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						92708.3333333334,
+						0,
+						0,
+						"JoeNotes"
+					],
+					[
+						91250,
+						1,
+						0,
+						"shotgun"
+					],
+					[
+						91250,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						91666.6666666667,
+						0,
+						0,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						93020.8333333334,
+						1,
+						0,
+						"shotgun"
+					],
+					[
+						93020.8333333334,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						94166.6666666667,
+						2,
+						0,
+						"shotgun"
+					],
+					[
+						92916.6666666667,
+						1,
+						0,
+						"JoeNotes"
+					],
+					[
+						93125,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						93229.1666666667,
+						0,
+						0,
+						"JoeNotes"
+					],
+					[
+						93333.3333333334,
+						1,
+						0,
+						"JoeNotes"
+					],
+					[
+						93541.6666666667,
+						3,
+						0,
+						"JoeNotes"
+					],
+					[
+						93645.8333333334,
+						0,
+						0,
+						"JoeNotes"
+					],
+					[
+						93750,
+						2,
+						0,
+						"JoeNotes"
+					],
+					[
+						93958.3333333334,
+						1,
+						0,
+						"JoeNotes"
+					],
+					[
+						94166.6666666667,
+						3,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						94375,
+						0,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						93541.6666666667,
+						2,
+						0,
+						"shotgun"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						95416.6666666667,
+						5,
+						0,
+						"shotgun"
+					],
+					[
+						94583.3333333334,
+						6,
+						416.666666666667,
+						"JoeNotes"
+					],
+					[
+						95000,
+						4,
+						0,
+						"shotgun"
+					],
+					[
+						95208.3333333334,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						95312.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						95416.6666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						94791.6666666667,
+						7,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						96041.6666666667,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						95833.3333333334,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						95625,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						95000,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						96458.3333333334,
+						4,
+						0,
+						"shotgun"
+					],
+					[
+						96458.3333333334,
+						7,
+						0,
+						"shotgun"
+					],
+					[
+						97395.8333333334,
+						5,
+						0,
+						"shotgun"
+					],
+					[
+						97395.8333333334,
+						6,
+						0,
+						"shotgun"
+					],
+					[
+						96250,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						96354.1666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						96458.3333333334,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						96562.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						96666.6666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						96875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						96979.1666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						97500,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						97708.3333333334,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						97291.6666666667,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						97083.3333333334,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						98125,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						98645.8333333334,
+						0,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						98541.6666666667,
+						3,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						98333.3333333334,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						98750,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						98958.3333333334,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						99166.6666666667,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						99375,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						97916.6666666667,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						98229.1666666667,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						99687.5000000001,
+						4,
+						0,
+						"shotgun"
+					],
+					[
+						99687.5000000001,
+						7,
+						0,
+						"shotgun"
+					],
+					[
+						99583.3333333334,
+						1,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						99895.8333333334,
+						3,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						99687.5000000001,
+						2,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						100208.333333333,
+						0,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						100312.5,
+						1,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						100000,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						99791.6666666667,
+						0,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						100416.666666667,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						100625,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						100833.333333333,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						101041.666666667,
+						0,
+						104.166666666667,
+						"SweetieBellNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						101250,
+						4,
+						0,
+						"shotgun"
+					],
+					[
+						101250,
+						1,
+						312.5,
+						"SweetieBellNotes"
+					],
+					[
+						101354.166666667,
+						3,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						102500,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						101666.666666667,
+						2,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						101458.333333333,
+						0,
+						104.166666666667,
+						"SweetieBellNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						102916.666666667,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						104166.666666667,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						103333.333333333,
+						1,
+						416.666666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						104583.333333333,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						105833.333333333,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						105000,
+						2,
+						416.666666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						106250,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						107500,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						106666.666666667,
+						2,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						106666.666666667,
+						6,
+						416.666666666667,
+						"CleveLandNotes"
+					],
+					[
+						107500,
+						7,
+						312.5,
+						"CleveLandNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						107916.666666667,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						109166.666666667,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						108333.333333333,
+						2,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						107916.666666667,
+						5,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						108333.333333333,
+						6,
+						416.666666666667,
+						"CleveLandNotes"
+					],
+					[
+						109166.666666667,
+						5,
+						312.5,
+						"CleveLandNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						109583.333333333,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						110000,
+						0,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						110833.333333333,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						110000,
+						6,
+						416.666666666667,
+						"CleveLandNotes"
+					],
+					[
+						109583.333333333,
+						4,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						110833.333333333,
+						5,
+						312.5,
+						"CleveLandNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						111250,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						111666.666666667,
+						3,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						112500,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						111250,
+						6,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						112500,
+						6,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						111666.666666667,
+						7,
+						416.666666666667,
+						"CleveLandNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						112916.666666667,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						113333.333333333,
+						3,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						114166.666666667,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						112916.666666667,
+						4,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						113333.333333333,
+						6,
+						416.666666666667,
+						"CleveLandNotes"
+					],
+					[
+						114166.666666667,
+						7,
+						312.5,
+						"CleveLandNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						114583.333333333,
+						1,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						114583.333333333,
+						5,
+						416.666666666667,
+						"CleveLandNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						129166.666666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						129270.833333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						129375,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						129479.166666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						128333.333333333,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						128541.666666667,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						128750,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						128958.333333333,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						129583.333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						129687.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						129791.666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						129895.833333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130000,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130104.166666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130208.333333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130416.666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130520.833333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130312.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130625,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130729.166666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130833.333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						130937.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						131041.666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						131145.833333333,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						132604.166666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						132812.5,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						132291.666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						132500,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						132708.333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						131250,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						131354.166666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						131458.333333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						131562.5,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						131666.666666667,
+						7,
+						729.166666666667,
+						"FluttersHaven"
+					],
+					[
+						131666.666666667,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						131875,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						132083.333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						132916.666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133333.333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133020.833333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133125,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133229.166666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133437.5,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133541.666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133645.833333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133750,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133854.166666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						133958.333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						134062.5,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						134166.666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						134270.833333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						134375,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						134479.166666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						134687.5,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						134583.333333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						134791.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						134895.833333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						135000,
+						7,
+						833.333333333333,
+						"AppleBloomNotes"
+					],
+					[
+						135000,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135104.166666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135208.333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135312.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135416.666666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135520.833333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135625,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135729.166666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135833.333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						135937.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						136041.666666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						136145.833333333,
+						1,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						136354.166666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						136458.333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						136562.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						136250,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						136666.666666667,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						136875,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						137083.333333333,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						137291.666666667,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						137500,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						137604.166666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						137708.333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						137812.5,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						138750,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						138541.666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						138333.333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						138437.5,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						138645.833333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						138854.166666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						138958.333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						139062.5,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						139166.666666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						139270.833333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						139375,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						139479.166666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						137916.666666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						138020.833333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						138125,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						138229.166666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						138333.333333333,
+						5,
+						729.166666666667,
+						"FluttersHaven"
+					],
+					[
+						139270.833333333,
+						4,
+						625,
+						"FluttersHaven"
+					],
+					[
+						139375,
+						5,
+						520.833333333333,
+						"FluttersHaven"
+					],
+					[
+						139166.666666667,
+						7,
+						729.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						141145.833333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						141041.666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						140937.5,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						140416.666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						139687.5,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						139583.333333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						139791.666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						139895.833333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						140000,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						140208.333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						140625,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						140833.333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						140208.333333333,
+						5,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						140416.666666667,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						140625,
+						4,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						140833.333333333,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						141041.666666667,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						139791.666666667,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						140000,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						141250,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						141354.166666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						141458.333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						141562.5,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						141250,
+						5,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						141458.333333333,
+						4,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						141666.666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141770.833333333,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141979.166666667,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142187.5,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142083.333333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141875,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142291.666666667,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142395.833333333,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142500,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142708.333333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142604.166666667,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						142812.5,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						141666.666666667,
+						2,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						142083.333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						142708.333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						142812.5,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						142291.666666667,
+						0,
+						208.333333333333,
+						"AppleBloomNotes"
+					],
+					[
+						141666.666666667,
+						0,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						142187.5,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						141979.166666667,
+						3,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						142291.666666667,
+						1,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						142708.333333333,
+						0,
+						312.5,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						142916.666666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143020.833333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143125,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143229.166666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143333.333333333,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143541.666666667,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143437.5,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143854.166666667,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143750,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143645.833333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144062.5,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143958.333333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143854.166666667,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144479.166666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144375,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144270.833333333,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144166.666666667,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						143541.666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						143645.833333333,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						144375,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						144479.166666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						143854.166666667,
+						0,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						143020.833333333,
+						3,
+						312.5,
+						"AppleBloomNotes"
+					],
+					[
+						143125,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						143333.333333333,
+						0,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						143645.833333333,
+						3,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						143958.333333333,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						144166.666666667,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						144375,
+						0,
+						312.5,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						144583.333333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144687.5,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144895.833333333,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144791.666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						145312.5,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						145729.166666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						144583.333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						145625,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						145729.166666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						145833.333333333,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						146041.666666667,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						146145.833333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						145000,
+						0,
+						416.666666666667,
+						"AppleBloomNotes"
+					],
+					[
+						144791.666666667,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						145000,
+						3,
+						416.666666666667,
+						"JoeNotes"
+					],
+					[
+						144895.833333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						144791.666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						145625,
+						0,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						146041.666666667,
+						3,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						145208.333333333,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						145416.666666667,
+						5,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						145416.666666667,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						145625,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						145833.333333333,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						145937.5,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146145.833333333,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146041.666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						145208.333333333,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						145312.5,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						145416.666666667,
+						4,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						145416.666666667,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						146250,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146562.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146458.333333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146354.166666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146979.166666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146875,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146770.833333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146666.666666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						147083.333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						147187.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						147291.666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						147395.833333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						147604.166666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						147500,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						147708.333333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						147812.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						146250,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						147291.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						147395.833333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						147500,
+						7,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						147812.5,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						146354.166666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						146458.333333333,
+						7,
+						208.333333333333,
+						"AppleBloomNotes"
+					],
+					[
+						146458.333333333,
+						6,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						146666.666666667,
+						5,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						146979.166666667,
+						4,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						147291.666666667,
+						7,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						147500,
+						6,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						147708.333333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						147812.5,
+						5,
+						208.333333333333,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						148750,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						148854.166666667,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						148958.333333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						149062.5,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						149166.666666667,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						149270.833333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						149375,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						149479.166666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						147916.666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148020.833333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148125,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						147916.666666667,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						148020.833333333,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						148125,
+						6,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						148333.333333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						148541.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						148437.5,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						148645.833333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						148125,
+						4,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						148333.333333333,
+						2,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						148645.833333333,
+						1,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						148958.333333333,
+						0,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						149270.833333333,
+						3,
+						416.666666666667,
+						"SweetieBellNotes"
+					],
+					[
+						148229.166666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148333.333333333,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						148750,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148854.166666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						148958.333333333,
+						1,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						149375,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						149479.166666667,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						150416.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						149583.333333333,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						149687.5,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						149791.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						149895.833333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150000,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150104.166666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150208.333333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150312.5,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150520.833333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150625,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150729.166666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150833.333333333,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150937.5,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						151041.666666667,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						151145.833333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						150000,
+						0,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						149791.666666667,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						150312.5,
+						2,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						150625,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						150833.333333333,
+						0,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						151145.833333333,
+						3,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						151041.666666667,
+						2,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						150208.333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						150312.5,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						149687.5,
+						0,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						150520.833333333,
+						2,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						150625,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						151041.666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						151145.833333333,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						151458.333333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						151979.166666667,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						151250,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						151354.166666667,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						151562.5,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						152500,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						152604.166666667,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						152708.333333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						152812.5,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						151875,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						152083.333333333,
+						5,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						152083.333333333,
+						6,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						152291.666666667,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						152395.833333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						151250,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						151458.333333333,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						152291.666666667,
+						1,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						151666.666666667,
+						0,
+						520.833333333333,
+						"SweetieBellNotes"
+					],
+					[
+						152604.166666667,
+						3,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						152708.333333333,
+						2,
+						312.5,
+						"SweetieBellNotes"
+					],
+					[
+						151250,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						151666.666666667,
+						3,
+						520.833333333333,
+						"FluttersHaven"
+					],
+					[
+						151458.333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						151562.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						152291.666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						152395.833333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						152500,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						152708.333333333,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						153541.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153958.333333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						154479.166666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						152916.666666667,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153020.833333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153125,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153229.166666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153333.333333333,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153437.5,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153645.833333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153750,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153854.166666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						154062.5,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						154166.666666667,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						154270.833333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						154375,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						153125,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						153333.333333333,
+						0,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						153645.833333333,
+						3,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						153958.333333333,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						154166.666666667,
+						0,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						154375,
+						1,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						154479.166666667,
+						2,
+						0,
+						"SweetieBellNotes"
+					],
+					[
+						152916.666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						153020.833333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						153125,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						153958.333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						154062.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						154166.666666667,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						154375,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"sectionBeats": 4,
+				"altAnim": false,
+				"mustHitSection": false,
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						154791.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						154583.333333333,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						154687.5,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						154895.833333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						154583.333333333,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						154791.666666667,
+						2,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						154583.333333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						154687.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						154791.666666667,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"gfSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 4,
+				"altAnim": false,
+				"mustHitSection": true,
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						156875,
+						3,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						157083.333333333,
+						0,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						157291.666666667,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						157500,
+						1,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						157708.333333333,
+						3,
+						104.166666666667,
+						"JoeNotes"
+					]
+				],
+				"gfSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 4,
+				"altAnim": false,
+				"mustHitSection": true,
+				"sectionNotes": [
+					[
+						158125,
+						0,
+						625,
+						"JoeNotes"
+					],
+					[
+						158333.333333333,
+						1,
+						416.666666666667,
+						"JoeNotes"
+					],
+					[
+						157916.666666667,
+						2,
+						104.166666666667,
+						"JoeNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						160208.333333333,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						160416.666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						160625,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						160833.333333333,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						161041.666666667,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						161458.333333333,
+						3,
+						625,
+						"AppleBloomNotes"
+					],
+					[
+						161250,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						163541.666666667,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						163750,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						163958.333333333,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						164166.666666667,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						164375,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						165000,
+						0,
+						729.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						165833.333333333,
+						1,
+						729.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						165000,
+						3,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						165833.333333333,
+						2,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						164583.333333333,
+						5,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						164791.666666667,
+						4,
+						625,
+						"FluttersHaven"
+					],
+					[
+						165000,
+						6,
+						520.833333333333,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						166875,
+						6,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						167083.333333333,
+						5,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						167291.666666667,
+						7,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						167500,
+						5,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						167708.333333333,
+						4,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						166666.666666667,
+						3,
+						729.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						167500,
+						2,
+						729.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						166666.666666667,
+						0,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						167500,
+						1,
+						729.166666666667,
+						"JoeNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						167916.666666667,
+						6,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						168333.333333333,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						168541.666666667,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						168958.333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						169375,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						169166.666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						168333.333333333,
+						2,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						168750,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						169166.666666667,
+						0,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						168125,
+						7,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						168333.333333333,
+						6,
+						312.5,
+						"SweetieBellNotes"
+					],
+					[
+						168750,
+						5,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						168958.333333333,
+						4,
+						625,
+						"SweetieBellNotes"
+					],
+					[
+						168333.333333333,
+						5,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						168541.666666667,
+						4,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						168750,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						168958.333333333,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						169166.666666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169270.833333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169375,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169479.166666667,
+						6,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						170104.166666667,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170208.333333333,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170312.5,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170000,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170416.666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170520.833333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170625,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170729.166666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170937.5,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170000,
+						1,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						169583.333333333,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						169791.666666667,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						170833.333333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						171041.666666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						171145.833333333,
+						1,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						170833.333333333,
+						3,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						169791.666666667,
+						5,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						170000,
+						7,
+						312.5,
+						"SweetieBellNotes"
+					],
+					[
+						170416.666666667,
+						6,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						170625,
+						4,
+						625,
+						"SweetieBellNotes"
+					],
+					[
+						169583.333333333,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169687.5,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169791.666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						169895.833333333,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170000,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170104.166666667,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170208.333333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170312.5,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170416.666666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170520.833333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170625,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170729.166666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170833.333333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						170937.5,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171041.666666667,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171145.833333333,
+						5,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						171666.666666667,
+						0,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						172291.666666667,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						172708.333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						171250,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						171875,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						172083.333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						171354.166666667,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						171458.333333333,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						171666.666666667,
+						2,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						172500,
+						0,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						172500,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						171458.333333333,
+						5,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						171666.666666667,
+						7,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						171875,
+						4,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						172083.333333333,
+						6,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						172291.666666667,
+						5,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						172500,
+						7,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						172708.333333333,
+						4,
+						312.5,
+						"SweetieBellNotes"
+					],
+					[
+						171250,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171354.166666667,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171458.333333333,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171562.5,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171666.666666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171770.833333333,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171875,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						171979.166666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172083.333333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172187.5,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172291.666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172395.833333333,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172500,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172604.166666667,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172708.333333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						172812.5,
+						5,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						173125,
+						1,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						172916.666666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						173333.333333333,
+						3,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						173541.666666667,
+						2,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						174166.666666667,
+						1,
+						208.333333333333,
+						"AppleBloomNotes"
+					],
+					[
+						173020.833333333,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						173750,
+						3,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						173854.166666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						173958.333333333,
+						0,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						173333.333333333,
+						1,
+						729.166666666667,
+						"JoeNotes"
+					],
+					[
+						174479.166666667,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						174062.5,
+						2,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						174166.666666667,
+						3,
+						625,
+						"JoeNotes"
+					],
+					[
+						173125,
+						5,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						173645.833333333,
+						7,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						173333.333333333,
+						6,
+						208.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						173958.333333333,
+						5,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						174375,
+						6,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						174166.666666667,
+						4,
+						312.5,
+						"SweetieBellNotes"
+					],
+					[
+						172916.666666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						173020.833333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						173125,
+						4,
+						0,
+						"FluttersHaven"
+					],
+					[
+						173229.166666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						173333.333333333,
+						5,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						173541.666666667,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						173750,
+						6,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						173958.333333333,
+						4,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						174166.666666667,
+						5,
+						0,
+						"FluttersHaven"
+					],
+					[
+						174270.833333333,
+						7,
+						0,
+						"FluttersHaven"
+					],
+					[
+						174479.166666667,
+						6,
+						0,
+						"FluttersHaven"
+					],
+					[
+						174375,
+						4,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						174583.333333333,
+						4,
+						208.333333333333,
+						"AppleBloomNotes"
+					],
+					[
+						174895.833333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						175000,
+						7,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						175208.333333333,
+						5,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						175416.666666667,
+						4,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						175625,
+						6,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						175833.333333333,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176041.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176145.833333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						174895.833333333,
+						5,
+						0,
+						"JoeNotes"
+					],
+					[
+						175000,
+						4,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						175416.666666667,
+						6,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						175625,
+						5,
+						520.833333333333,
+						"JoeNotes"
+					],
+					[
+						175937.5,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						174583.333333333,
+						3,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						174791.666666667,
+						1,
+						104.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						175000,
+						0,
+						729.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						175833.333333333,
+						2,
+						729.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						174583.333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						174687.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						174791.666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						174895.833333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						175000,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						175208.333333333,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						175416.666666667,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						175625,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						175833.333333333,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						176041.666666667,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"sectionNotes": [
+					[
+						176458.333333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176562.5,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176666.666666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176770.833333333,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						177083.333333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						177395.833333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						177604.166666667,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						177708.333333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						177812.5,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176458.333333333,
+						7,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						176666.666666667,
+						6,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						177500,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						177083.333333333,
+						5,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						177291.666666667,
+						4,
+						520.833333333333,
+						"JoeNotes"
+					],
+					[
+						177187.5,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						177291.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176875,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176979.166666667,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176250,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176354.166666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						176666.666666667,
+						3,
+						729.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						177500,
+						1,
+						729.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						176250,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						176458.333333333,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						176666.666666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						176770.833333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						176875,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						176979.166666667,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						177083.333333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						177187.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						177291.666666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						177395.833333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						177500,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						177604.166666667,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						177708.333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						177812.5,
+						3,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						177916.666666667,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178020.833333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178333.333333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178437.5,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178541.666666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178750,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179166.666666667,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179270.833333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179375,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179479.166666667,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178125,
+						6,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						178333.333333333,
+						5,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						178541.666666667,
+						4,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						178750,
+						7,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						178958.333333333,
+						5,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						179166.666666667,
+						6,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						178125,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178229.166666667,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178645.833333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178854.166666667,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						178958.333333333,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179062.5,
+						7,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179375,
+						4,
+						312.5,
+						"JoeNotes"
+					],
+					[
+						178333.333333333,
+						2,
+						729.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						179166.666666667,
+						3,
+						729.166666666667,
+						"SweetieBellNotes"
+					],
+					[
+						177916.666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						178020.833333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						178125,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						178333.333333333,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						178541.666666667,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						178750,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						178958.333333333,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						179166.666666667,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						179375,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						180000,
+						5,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						180625,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						180729.166666667,
+						6,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						179583.333333333,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179687.5,
+						6,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179791.666666667,
+						5,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179895.833333333,
+						4,
+						0,
+						"AppleBloomNotes"
+					],
+					[
+						179791.666666667,
+						7,
+						104.166666666667,
+						"JoeNotes"
+					],
+					[
+						180000,
+						6,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						180312.5,
+						4,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						180625,
+						5,
+						208.333333333333,
+						"JoeNotes"
+					],
+					[
+						180208.333333333,
+						7,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						180416.666666667,
+						6,
+						104.166666666667,
+						"AppleBloomNotes"
+					],
+					[
+						180000,
+						0,
+						833.333333333333,
+						"SweetieBellNotes"
+					],
+					[
+						179583.333333333,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						179687.5,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						179791.666666667,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						180000,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						180208.333333333,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						180625,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						180729.166666667,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						180416.666666667,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						180520.833333333,
+						2,
+						0,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						181666.666666667,
+						3,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						181979.166666667,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						182500,
+						0,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						181875,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						182083.333333333,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						182291.666666667,
+						2,
+						312.5,
+						"PinkieNotes"
+					],
+					[
+						182708.333333333,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						182395.833333333,
+						3,
+						208.333333333333,
+						"PinkieNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						184375,
+						2,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						183645.833333333,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						182916.666666667,
+						3,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						183125,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						183750,
+						2,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						183958.333333333,
+						1,
+						312.5,
+						"PinkieNotes"
+					],
+					[
+						184166.666666667,
+						3,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						184062.5,
+						0,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						183541.666666667,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						183333.333333333,
+						0,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						183333.333333333,
+						2,
+						0,
+						"shotgun2"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						184791.666666667,
+						2,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						185000,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						185104.166666667,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						185208.333333333,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						185312.5,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						185416.666666667,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						185520.833333333,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						185625,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						185729.166666667,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						185833.333333333,
+						2,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						186041.666666667,
+						0,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						184791.666666667,
+						0,
+						0,
+						"shotgun2"
+					],
+					[
+						185833.333333333,
+						3,
+						0,
+						"shotgun2"
+					],
+					[
+						184583.333333333,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionNotes": [
+					[
+						187500,
+						0,
+						312.5,
+						"PinkieNotes"
+					],
+					[
+						186666.666666666,
+						2,
+						0,
+						"shotgun2"
+					],
+					[
+						186979.166666666,
+						2,
+						0,
+						"shotgun2"
+					],
+					[
+						187500,
+						1,
+						0,
+						"shotgun2"
+					],
+					[
+						186666.666666666,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						186875,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						186979.166666666,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						187187.5,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						187291.666666666,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						187395.833333333,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						186250,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						186458.333333333,
+						3,
+						104.166666666667,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						187916.666666666,
+						5,
+						312.5,
+						"PinkieNotes"
+					],
+					[
+						187916.666666666,
+						7,
+						0,
+						"shotgun2"
+					],
+					[
+						188333.333333333,
+						4,
+						0,
+						"shotgun2"
+					],
+					[
+						188645.833333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						188333.333333333,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						188541.666666666,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						188750,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						188958.333333333,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						189062.5,
+						3,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						189166.666666666,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						189375,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						188333.333333333,
+						6,
+						833.333333333333,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						189583.333333333,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						189791.666666666,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						190312.5,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						190416.666666666,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						190000,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						190208.333333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						191041.666666666,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						190625,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						190729.166666666,
+						0,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						190833.333333333,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						191458.333333333,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						191770.833333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						191666.666666666,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						191875,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						191979.166666666,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						192083.333333333,
+						0,
+						0,
+						"FluttersHaven"
+					],
+					[
+						192291.666666666,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						192187.5,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						192395.833333333,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						192500,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						192708.333333333,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						191250,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						191666.666666666,
+						6,
+						0,
+						"shotgun2"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"sectionNotes": [
+					[
+						193333.333333333,
+						5,
+						0,
+						"shotgun2"
+					],
+					[
+						192916.666666666,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						193125,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						193333.333333333,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						193541.666666666,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						193645.833333333,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						194166.666666666,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						193854.166666666,
+						1,
+						0,
+						"FluttersHaven"
+					],
+					[
+						193958.333333333,
+						3,
+						0,
+						"FluttersHaven"
+					],
+					[
+						194062.5,
+						2,
+						0,
+						"FluttersHaven"
+					],
+					[
+						194375,
+						6,
+						104.166666666667,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						195000,
+						2,
+						0,
+						"shotgun2"
+					],
+					[
+						194583.333333333,
+						5,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						195000,
+						7,
+						729.166666666667,
+						"FluttersHaven"
+					],
+					[
+						194583.333333333,
+						0,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						194791.666666666,
+						3,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						195000,
+						1,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						195312.5,
+						3,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						196041.666666666,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						195625,
+						2,
+						312.5,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						196666.666666666,
+						1,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						196666.666666666,
+						0,
+						0,
+						"shotgun2"
+					],
+					[
+						196458.333333333,
+						2,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						196250,
+						3,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						196979.166666666,
+						0,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						197291.666666666,
+						2,
+						312.5,
+						"PinkieNotes"
+					],
+					[
+						197708.333333333,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						197916.666666666,
+						0,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						198125,
+						2,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						198333.333333333,
+						3,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						198645.833333333,
+						1,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						198958.333333333,
+						0,
+						312.5,
+						"PinkieNotes"
+					],
+					[
+						199375,
+						2,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						198645.833333333,
+						2,
+						0,
+						"shotgun2"
+					],
+					[
+						198958.333333333,
+						3,
+						0,
+						"shotgun2"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						199583.333333333,
+						3,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						199791.666666666,
+						0,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						200000,
+						1,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						200208.333333333,
+						2,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						200416.666666666,
+						3,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						200625,
+						2,
+						104.166666666667,
+						"PinkieNotes"
+					],
+					[
+						200833.333333333,
+						1,
+						312.5,
+						"PinkieNotes"
+					],
+					[
+						200833.333333333,
+						0,
+						0,
+						"shotgun2"
+					],
+					[
+						201041.666666666,
+						7,
+						104.166666666667,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						201666.666666666,
+						1,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						201979.166666666,
+						3,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						202708.333333333,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						201250,
+						6,
+						312.5,
+						"PinkieNotes"
+					],
+					[
+						201666.666666666,
+						7,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						201979.166666666,
+						5,
+						625,
+						"PinkieNotes"
+					],
+					[
+						202083.333333333,
+						6,
+						520.833333333333,
+						"PinkieNotes"
+					],
+					[
+						201979.166666666,
+						4,
+						0,
+						"shotgun2"
+					],
+					[
+						201250,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						201458.333333333,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						202291.666666666,
+						2,
+						312.5,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						203333.333333333,
+						5,
+						0,
+						"shotgun2"
+					],
+					[
+						203645.833333333,
+						7,
+						520.833333333333,
+						"PinkieNotes"
+					],
+					[
+						202916.666666666,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						203125,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						203333.333333333,
+						2,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						204375,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						203645.833333333,
+						1,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						203958.333333333,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						203333.333333333,
+						6,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						203750,
+						5,
+						416.666666666667,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						205000,
+						4,
+						0,
+						"shotgun2"
+					],
+					[
+						204583.333333333,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						204791.666666666,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						205625,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						206041.666666666,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						205000,
+						3,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						205312.5,
+						0,
+						208.333333333333,
+						"FluttersHaven"
+					],
+					[
+						205000,
+						6,
+						729.166666666667,
+						"PinkieNotes"
+					],
+					[
+						205833.333333333,
+						5,
+						729.166666666667,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						206666.666666666,
+						6,
+						729.166666666667,
+						"PinkieNotes"
+					],
+					[
+						206666.666666666,
+						7,
+						0,
+						"shotgun2"
+					],
+					[
+						207500,
+						7,
+						208.333333333333,
+						"PinkieNotes"
+					],
+					[
+						206250,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						206458.333333333,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						206666.666666666,
+						2,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						206875,
+						1,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						207083.333333333,
+						3,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						207291.666666666,
+						0,
+						104.166666666667,
+						"FluttersHaven"
+					],
+					[
+						207500,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						207812.5,
+						6,
+						208.333333333333,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						208125,
+						7,
+						0,
+						"shotgun2"
+					],
+					[
+						207916.666666666,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						209166.666666666,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						208333.333333333,
+						3,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						208125,
+						4,
+						1041.66666666667,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						210000,
+						1,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						209583.333333333,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						210833.333333333,
+						3,
+						312.5,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						211250,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						211666.666666666,
+						1,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						212500,
+						0,
+						312.5,
+						"FluttersHaven"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						212916.666666666,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						213333.333333333,
+						2,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						214166.666666666,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						213333.333333333,
+						6,
+						416.666666666667,
+						"CleveLandNotes"
+					],
+					[
+						214166.666666666,
+						5,
+						312.5,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						214583.333333333,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						215833.333333333,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						215000,
+						0,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						214583.333333333,
+						4,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						215833.333333333,
+						5,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						215000,
+						6,
+						416.666666666667,
+						"CleveLandNotes"
+					]
+				],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 150,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						216250,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						216666.666666666,
+						3,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						217500,
+						2,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						216250,
+						4,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						216666.666666666,
+						6,
+						416.666666666667,
+						"CleveLandNotes"
+					],
+					[
+						217500,
+						5,
+						312.5,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						217916.666666666,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						218333.333333333,
+						2,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						219166.666666666,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						217916.666666666,
+						4,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						218333.333333333,
+						6,
+						416.666666666667,
+						"CleveLandNotes"
+					],
+					[
+						219166.666666666,
+						5,
+						312.5,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						219583.333333333,
+						0,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						220000,
+						2,
+						416.666666666667,
+						"FluttersHaven"
+					],
+					[
+						220833.333333333,
+						1,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						219583.333333333,
+						4,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						220000,
+						6,
+						416.666666666667,
+						"CleveLandNotes"
+					],
+					[
+						220833.333333333,
+						5,
+						312.5,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [
+					[
+						221250,
+						3,
+						312.5,
+						"FluttersHaven"
+					],
+					[
+						221250,
+						7,
+						312.5,
+						"CleveLandNotes"
+					],
+					[
+						221666.666666666,
+						4,
+						1770.83333333333,
+						"CleveLandNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 144,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 144
+			},
+			{
+				"gfSection": false,
+				"altAnim": false,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"bpm": 144,
+				"sectionBeats": 4,
+				"changeBPM": false,
+				"mustHitSection": true
+			}
+		],
+		"gfVersion": "JoeFv",
+		"player3": null,
+		"splashSkin": "noteSplashes",
+		"song": "sbohvip",
+		"stage": "clam",
+		"validScore": true,
+		"arrowSkin": "",
+		"needsVoices": true,
+		"speed": 3,
+		"bpm": 144
+	}
+}

@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LamentsApplejack.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Survivor Applejack Down0000" x="0" y="0" width="1036" height="489" frameX="-20" frameY="-26" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0001" x="0" y="0" width="1036" height="489" frameX="-20" frameY="-26" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0002" x="1036" y="0" width="1046" height="479" frameX="-10" frameY="-38" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0003" x="1036" y="0" width="1046" height="479" frameX="-10" frameY="-38" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0004" x="2082" y="0" width="1065" height="486" frameX="0" frameY="-33" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0005" x="2082" y="0" width="1065" height="486" frameX="0" frameY="-33" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0006" x="3147" y="0" width="1067" height="504" frameX="-11" frameY="-12" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0007" x="3147" y="0" width="1067" height="504" frameX="-11" frameY="-12" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0008" x="4214" y="0" width="1037" height="518" frameX="-19" frameY="-2" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0009" x="4214" y="0" width="1037" height="518" frameX="-19" frameY="-2" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Down0010" x="5251" y="0" width="1036" height="519" frameX="-20" frameY="0" frameWidth="1078" frameHeight="520"/>
+	<SubTexture name="Survivor Applejack Idle0000" x="6287" y="0" width="816" height="837" frameX="0" frameY="-1" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0001" x="6287" y="0" width="816" height="837" frameX="0" frameY="-1" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0002" x="7103" y="0" width="834" height="802" frameX="-3" frameY="-35" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0003" x="7103" y="0" width="834" height="802" frameX="-3" frameY="-35" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0004" x="0" y="837" width="825" height="807" frameX="-17" frameY="-30" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0005" x="0" y="837" width="825" height="807" frameX="-17" frameY="-30" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0006" x="825" y="837" width="808" height="831" frameX="-16" frameY="-7" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0007" x="825" y="837" width="808" height="831" frameX="-16" frameY="-7" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0008" x="1633" y="837" width="783" height="837" frameX="-20" frameY="-2" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0009" x="1633" y="837" width="783" height="837" frameX="-20" frameY="-2" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Idle0010" x="2416" y="837" width="774" height="838" frameX="-22" frameY="0" frameWidth="842" frameHeight="839"/>
+	<SubTexture name="Survivor Applejack Left0000" x="3190" y="837" width="729" height="876" frameX="-2" frameY="-4" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0001" x="3190" y="837" width="729" height="876" frameX="-2" frameY="-4" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0002" x="3919" y="837" width="720" height="859" frameX="0" frameY="-21" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0003" x="3919" y="837" width="720" height="859" frameX="0" frameY="-21" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0004" x="4639" y="837" width="696" height="864" frameX="-36" frameY="-16" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0005" x="4639" y="837" width="696" height="864" frameX="-36" frameY="-16" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0006" x="5335" y="837" width="701" height="873" frameX="-52" frameY="-7" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0007" x="5335" y="837" width="701" height="873" frameX="-52" frameY="-7" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0008" x="6036" y="837" width="696" height="878" frameX="-78" frameY="-2" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0009" x="6036" y="837" width="696" height="878" frameX="-78" frameY="-2" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Left0010" x="6732" y="837" width="702" height="880" frameX="-75" frameY="0" frameWidth="777" frameHeight="880"/>
+	<SubTexture name="Survivor Applejack Right0000" x="0" y="1717" width="1017" height="945" frameX="-29" frameY="0" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0001" x="0" y="1717" width="1017" height="945" frameX="-29" frameY="0" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0002" x="1017" y="1717" width="1027" height="937" frameX="-28" frameY="-8" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0003" x="1017" y="1717" width="1027" height="937" frameX="-28" frameY="-8" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0004" x="2044" y="1717" width="1001" height="900" frameX="-32" frameY="-45" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0005" x="2044" y="1717" width="1001" height="900" frameX="-32" frameY="-45" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0006" x="3045" y="1717" width="1002" height="903" frameX="0" frameY="-42" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0007" x="3045" y="1717" width="1002" height="903" frameX="0" frameY="-42" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0008" x="4047" y="1717" width="979" height="900" frameX="-19" frameY="-45" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0009" x="4047" y="1717" width="979" height="900" frameX="-19" frameY="-45" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Right0010" x="5026" y="1717" width="977" height="899" frameX="-21" frameY="-46" frameWidth="1055" frameHeight="945"/>
+	<SubTexture name="Survivor Applejack Up0000" x="6003" y="1717" width="774" height="1000" frameX="-14" frameY="-28" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0001" x="6003" y="1717" width="774" height="1000" frameX="-14" frameY="-28" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0002" x="6777" y="1717" width="788" height="1027" frameX="0" frameY="0" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0003" x="6777" y="1717" width="788" height="1027" frameX="0" frameY="0" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0004" x="0" y="2744" width="779" height="973" frameX="-22" frameY="-54" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0005" x="0" y="2744" width="779" height="973" frameX="-22" frameY="-54" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0006" x="779" y="2744" width="782" height="925" frameX="-28" frameY="-101" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0007" x="779" y="2744" width="782" height="925" frameX="-28" frameY="-101" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0008" x="1561" y="2744" width="769" height="929" frameX="-36" frameY="-97" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0009" x="1561" y="2744" width="769" height="929" frameX="-36" frameY="-97" frameWidth="810" frameHeight="1028"/>
+	<SubTexture name="Survivor Applejack Up0010" x="2330" y="2744" width="761" height="930" frameX="-39" frameY="-96" frameWidth="810" frameHeight="1028"/>
+</TextureAtlas>

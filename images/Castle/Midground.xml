@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="MidGround.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="MidGround instance0000" x="0" y="652" width="1476" height="652" frameX="2" frameY="2" frameWidth="1472" frameHeight="648"/>
+	<SubTexture name="MidGround instance0001" x="1476" y="1304" width="1476" height="652" frameX="2" frameY="2" frameWidth="1472" frameHeight="648"/>
+	<SubTexture name="MidGround instance0002" x="1476" y="652" width="1476" height="652" frameX="2" frameY="2" frameWidth="1472" frameHeight="648"/>
+	<SubTexture name="MidGround instance0003" x="1476" y="0" width="1476" height="652" frameX="2" frameY="2" frameWidth="1472" frameHeight="648"/>
+	<SubTexture name="MidGround instance0004" x="0" y="0" width="1476" height="652" frameX="2" frameY="2" frameWidth="1472" frameHeight="648"/>
+	<SubTexture name="MidGround instance0005" x="0" y="1956" width="1476" height="652" frameX="2" frameY="2" frameWidth="1472" frameHeight="648"/>
+	<SubTexture name="MidGround instance0006" x="0" y="1304" width="1476" height="652" frameX="2" frameY="2" frameWidth="1472" frameHeight="648"/>
+	<SubTexture name="MidGround instance0007" x="1476" y="1956" width="1476" height="652" frameX="2" frameY="2" frameWidth="1472" frameHeight="648"/>
+</TextureAtlas>

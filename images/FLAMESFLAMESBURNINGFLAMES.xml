@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="FLAMESFLAMESBURNINGFLAMES.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Twiggie Boppin0000" x="0" y="0" width="3438" height="735" frameX="-19" frameY="-131" frameWidth="3476" frameHeight="895"/>
+	<SubTexture name="Twiggie Boppin0001" x="0" y="735" width="3476" height="782" frameX="0" frameY="-113" frameWidth="3476" frameHeight="895"/>
+	<SubTexture name="Twiggie Boppin0002" x="0" y="1517" width="3238" height="833" frameX="-119" frameY="-50" frameWidth="3476" frameHeight="895"/>
+	<SubTexture name="Twiggie Boppin0003" x="0" y="2350" width="3072" height="881" frameX="-202" frameY="0" frameWidth="3476" frameHeight="895"/>
+	<SubTexture name="Twiggie Boppin0004" x="0" y="3231" width="3094" height="865" frameX="-191" frameY="-13" frameWidth="3476" frameHeight="895"/>
+</TextureAtlas>

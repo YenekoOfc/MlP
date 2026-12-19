@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="AppleBloom_Survivor.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="AppleBloom Down0000" x="0" y="0" width="352" height="288" pivotX="16.65" pivotY="-1.15" frameX="0" frameY="-6" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0001" x="0" y="0" width="352" height="288" frameX="0" frameY="-6" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0002" x="352" y="0" width="325" height="291" frameX="-24" frameY="-3" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0003" x="352" y="0" width="325" height="291" frameX="-24" frameY="-3" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0004" x="677" y="0" width="329" height="292" frameX="-20" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0005" x="677" y="0" width="329" height="292" frameX="-20" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0006" x="1006" y="0" width="333" height="292" frameX="-16" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0007" x="1006" y="0" width="333" height="292" frameX="-16" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0008" x="1339" y="0" width="333" height="292" frameX="-16" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0009" x="1339" y="0" width="333" height="292" frameX="-16" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0010" x="1339" y="0" width="333" height="292" frameX="-16" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0011" x="1339" y="0" width="333" height="292" frameX="-16" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0012" x="1339" y="0" width="333" height="292" frameX="-16" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0013" x="1339" y="0" width="333" height="292" frameX="-16" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Down0014" x="1339" y="0" width="333" height="292" frameX="-16" frameY="0" frameWidth="352" frameHeight="294"/>
+	<SubTexture name="AppleBloom Idle0000" x="1672" y="0" width="237" height="329" pivotX="24.45" pivotY="3.8" frameX="-2" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0001" x="1672" y="0" width="237" height="329" frameX="-2" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0002" x="0" y="329" width="245" height="332" frameX="0" frameY="0" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0003" x="0" y="329" width="245" height="332" frameX="0" frameY="0" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0004" x="245" y="329" width="238" height="331" frameX="-10" frameY="-1" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0005" x="245" y="329" width="238" height="331" frameX="-10" frameY="-1" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0006" x="483" y="329" width="227" height="330" frameX="-23" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0007" x="483" y="329" width="227" height="330" frameX="-23" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0008" x="710" y="329" width="226" height="330" frameX="-24" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0009" x="710" y="329" width="226" height="330" frameX="-24" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0010" x="936" y="329" width="226" height="330" frameX="-24" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0011" x="936" y="329" width="226" height="330" frameX="-24" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0012" x="936" y="329" width="226" height="330" frameX="-24" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0013" x="936" y="329" width="226" height="330" frameX="-24" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Idle0014" x="936" y="329" width="226" height="330" frameX="-24" frameY="-3" frameWidth="250" frameHeight="333"/>
+	<SubTexture name="AppleBloom Left0000" x="1162" y="329" width="279" height="325" pivotX="-1.15" pivotY="8.9" frameX="-6" frameY="0" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0001" x="1162" y="329" width="279" height="325" frameX="-6" frameY="0" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0002" x="1441" y="329" width="267" height="325" frameX="-15" frameY="0" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0003" x="1441" y="329" width="267" height="325" frameX="-15" frameY="0" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0004" x="1708" y="329" width="270" height="317" frameX="-1" frameY="-8" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0005" x="1708" y="329" width="270" height="317" frameX="-1" frameY="-8" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0006" x="0" y="661" width="272" height="318" frameX="0" frameY="-7" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0007" x="0" y="661" width="272" height="318" frameX="0" frameY="-7" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0008" x="272" y="661" width="272" height="318" frameX="0" frameY="-7" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0009" x="272" y="661" width="272" height="318" frameX="0" frameY="-7" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0010" x="272" y="661" width="272" height="318" frameX="0" frameY="-7" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0011" x="272" y="661" width="272" height="318" frameX="0" frameY="-7" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0012" x="272" y="661" width="272" height="318" frameX="0" frameY="-7" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0013" x="272" y="661" width="272" height="318" frameX="0" frameY="-7" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Left0014" x="272" y="661" width="272" height="318" frameX="0" frameY="-7" frameWidth="285" frameHeight="325"/>
+	<SubTexture name="AppleBloom Right0000" x="544" y="661" width="231" height="380" pivotX="4.6" pivotY="5.65" frameX="-7" frameY="0" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0001" x="544" y="661" width="231" height="380" frameX="-7" frameY="0" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0002" x="775" y="661" width="218" height="379" frameX="-18" frameY="-1" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0003" x="775" y="661" width="218" height="379" frameX="-18" frameY="-1" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0004" x="993" y="661" width="223" height="375" frameX="-2" frameY="-5" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0005" x="993" y="661" width="223" height="375" frameX="-2" frameY="-5" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0006" x="1216" y="661" width="228" height="376" frameX="0" frameY="-4" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0007" x="1216" y="661" width="228" height="376" frameX="0" frameY="-4" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0008" x="1444" y="661" width="227" height="376" frameX="-1" frameY="-4" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0009" x="1444" y="661" width="227" height="376" frameX="-1" frameY="-4" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0010" x="1444" y="661" width="227" height="376" frameX="-1" frameY="-4" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0011" x="1444" y="661" width="227" height="376" frameX="-1" frameY="-4" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0012" x="1444" y="661" width="227" height="376" frameX="-1" frameY="-4" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0013" x="1444" y="661" width="227" height="376" frameX="-1" frameY="-4" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Right0014" x="1444" y="661" width="227" height="376" frameX="-1" frameY="-4" frameWidth="238" frameHeight="380"/>
+	<SubTexture name="AppleBloom Up0000" x="1671" y="661" width="232" height="359" pivotX="8.8" pivotY="11.5" frameX="0" frameY="0" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0001" x="1671" y="661" width="232" height="359" frameX="0" frameY="0" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0002" x="0" y="1041" width="223" height="351" frameX="-15" frameY="-8" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0003" x="0" y="1041" width="223" height="351" frameX="-15" frameY="-8" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0004" x="223" y="1041" width="218" height="348" frameX="-8" frameY="-11" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0005" x="223" y="1041" width="218" height="348" frameX="-8" frameY="-11" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0006" x="441" y="1041" width="219" height="350" frameX="-7" frameY="-9" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0007" x="441" y="1041" width="219" height="350" frameX="-7" frameY="-9" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0008" x="660" y="1041" width="219" height="351" frameX="-7" frameY="-8" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0009" x="660" y="1041" width="219" height="351" frameX="-7" frameY="-8" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0010" x="660" y="1041" width="219" height="351" frameX="-7" frameY="-8" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0011" x="660" y="1041" width="219" height="351" frameX="-7" frameY="-8" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0012" x="660" y="1041" width="219" height="351" frameX="-7" frameY="-8" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0013" x="660" y="1041" width="219" height="351" frameX="-7" frameY="-8" frameWidth="238" frameHeight="359"/>
+	<SubTexture name="AppleBloom Up0014" x="660" y="1041" width="219" height="351" frameX="-7" frameY="-8" frameWidth="238" frameHeight="359"/>
+</TextureAtlas>

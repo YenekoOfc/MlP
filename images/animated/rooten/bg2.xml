@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bg2.png">
+<SubTexture name="bg2 idle0000" x="0" y="0" width="1596" height="846" frameX="0" frameY="0" frameWidth="1596" frameHeight="846" />
+<SubTexture name="bg2 idle0001" x="1596" y="0" width="1596" height="846" frameX="0" frameY="0" frameWidth="1596" frameHeight="846" />
+<SubTexture name="bg2 idle0002" x="0" y="846" width="1596" height="846" frameX="0" frameY="0" frameWidth="1596" frameHeight="846" />
+<SubTexture name="bg2 idle0003" x="1596" y="846" width="1596" height="846" frameX="0" frameY="0" frameWidth="1596" frameHeight="846" />
+</TextureAtlas>

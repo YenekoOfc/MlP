@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="LamentsTwilight.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Corrupted Twilight Down0000" x="0" y="0" width="1108" height="740" frameX="-10" frameY="-9" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0001" x="0" y="0" width="1108" height="740" frameX="-10" frameY="-9" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0002" x="1108" y="0" width="1115" height="780" frameX="-3" frameY="-11" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0003" x="1108" y="0" width="1115" height="780" frameX="-3" frameY="-11" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0004" x="2223" y="0" width="1118" height="838" frameX="0" frameY="0" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0005" x="2223" y="0" width="1118" height="838" frameX="0" frameY="0" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0006" x="3341" y="0" width="1119" height="804" frameX="-1" frameY="-4" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0007" x="3341" y="0" width="1119" height="804" frameX="-1" frameY="-4" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0008" x="4460" y="0" width="1110" height="744" frameX="-8" frameY="-8" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0009" x="4460" y="0" width="1110" height="744" frameX="-8" frameY="-8" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Down0010" x="5570" y="0" width="1108" height="733" frameX="-10" frameY="-19" frameWidth="1120" frameHeight="838"/>
+	<SubTexture name="Corrupted Twilight Idle0000" x="6678" y="0" width="972" height="911" frameX="-36" frameY="-4" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0001" x="6678" y="0" width="972" height="911" frameX="-36" frameY="-4" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0002" x="0" y="911" width="975" height="918" frameX="-33" frameY="-29" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0003" x="0" y="911" width="975" height="918" frameX="-33" frameY="-29" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0004" x="975" y="911" width="1007" height="913" frameX="-1" frameY="-64" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0005" x="975" y="911" width="1007" height="913" frameX="-1" frameY="-64" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0006" x="1982" y="911" width="1023" height="919" frameX="0" frameY="-57" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0007" x="1982" y="911" width="1023" height="919" frameX="0" frameY="-57" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0008" x="3005" y="911" width="982" height="912" frameX="-30" frameY="-12" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0009" x="3005" y="911" width="982" height="912" frameX="-30" frameY="-12" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Idle0010" x="3987" y="911" width="972" height="915" frameX="-36" frameY="0" frameWidth="1023" frameHeight="977"/>
+	<SubTexture name="Corrupted Twilight Left0000" x="4959" y="911" width="1521" height="951" frameX="-28" frameY="-8" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0001" x="4959" y="911" width="1521" height="951" frameX="-28" frameY="-8" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0002" x="6480" y="911" width="1594" height="959" frameX="0" frameY="0" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0003" x="6480" y="911" width="1594" height="959" frameX="0" frameY="0" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0004" x="0" y="1870" width="1466" height="940" frameX="-161" frameY="-19" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0005" x="0" y="1870" width="1466" height="940" frameX="-161" frameY="-19" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0006" x="1466" y="1870" width="1475" height="928" frameX="-217" frameY="-31" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0007" x="1466" y="1870" width="1475" height="928" frameX="-217" frameY="-31" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0008" x="2941" y="1870" width="1451" height="952" frameX="-177" frameY="-30" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0009" x="2941" y="1870" width="1451" height="952" frameX="-177" frameY="-30" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Left0010" x="4392" y="1870" width="1472" height="928" frameX="-156" frameY="-31" frameWidth="1692" frameHeight="982"/>
+	<SubTexture name="Corrupted Twilight Right0000" x="5864" y="1870" width="1189" height="950" frameX="-46" frameY="-2" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0001" x="5864" y="1870" width="1189" height="950" frameX="-46" frameY="-2" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0002" x="0" y="2822" width="1179" height="952" frameX="-73" frameY="0" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0003" x="0" y="2822" width="1179" height="952" frameX="-73" frameY="0" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0004" x="1179" y="2822" width="1203" height="940" frameX="-27" frameY="-12" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0005" x="1179" y="2822" width="1203" height="940" frameX="-27" frameY="-12" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0006" x="2382" y="2822" width="1192" height="917" frameX="-6" frameY="-35" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0007" x="2382" y="2822" width="1192" height="917" frameX="-6" frameY="-35" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0008" x="3574" y="2822" width="1170" height="905" frameX="0" frameY="-47" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0009" x="3574" y="2822" width="1170" height="905" frameX="0" frameY="-47" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Right0010" x="4744" y="2822" width="1157" height="903" frameX="-9" frameY="-49" frameWidth="1252" frameHeight="952"/>
+	<SubTexture name="Corrupted Twilight Up0000" x="5901" y="2822" width="982" height="1175" frameX="-21" frameY="-48" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0001" x="5901" y="2822" width="982" height="1175" frameX="-21" frameY="-48" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0002" x="6883" y="2822" width="983" height="1224" frameX="-10" frameY="0" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0003" x="6883" y="2822" width="983" height="1224" frameX="-10" frameY="0" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0004" x="0" y="4046" width="1002" height="1146" frameX="-13" frameY="-71" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0005" x="0" y="4046" width="1002" height="1146" frameX="-13" frameY="-71" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0006" x="1002" y="4046" width="1053" height="1049" frameX="0" frameY="-166" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0007" x="1002" y="4046" width="1053" height="1049" frameX="0" frameY="-166" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0008" x="2055" y="4046" width="1009" height="1075" frameX="-36" frameY="-143" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0009" x="2055" y="4046" width="1009" height="1075" frameX="-36" frameY="-143" frameWidth="1053" frameHeight="1224"/>
+	<SubTexture name="Corrupted Twilight Up0010" x="3064" y="4046" width="981" height="1087" frameX="-48" frameY="-133" frameWidth="1053" frameHeight="1224"/>
+</TextureAtlas>

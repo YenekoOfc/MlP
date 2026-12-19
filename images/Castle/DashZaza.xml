@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="DashZaza.png">
+<SubTexture name="Dash Spazzy0000" x="0" y="792" width="754" height="741" frameX="-51" frameY="-180" frameWidth="919" frameHeight="943" />
+<SubTexture name="Dash Spazzy0001" x="1407" y="0" width="752" height="749" frameX="-51" frameY="-172" frameWidth="919" frameHeight="943" />
+<SubTexture name="Dash Spazzy0002" x="2159" y="0" width="792" height="737" frameX="-33" frameY="-184" frameWidth="919" frameHeight="943" />
+<SubTexture name="Dash Spazzy0003" x="754" y="792" width="744" height="738" frameX="-52" frameY="-183" frameWidth="919" frameHeight="943" />
+<SubTexture name="Dash Spazzy0004" x="0" y="0" width="689" height="792" frameX="-102" frameY="-129" frameWidth="919" frameHeight="943" />
+<SubTexture name="Dash Spazzy0005" x="689" y="0" width="718" height="786" frameX="-90" frameY="-135" frameWidth="919" frameHeight="943" />
+</TextureAtlas>

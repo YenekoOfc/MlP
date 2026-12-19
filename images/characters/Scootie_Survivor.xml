@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Scootie_Survivor.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Scoot Down0000" x="0" y="0" width="315" height="249" pivotX="0.3" pivotY="7.9" frameX="-9" frameY="0" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0001" x="0" y="0" width="315" height="249" frameX="-9" frameY="0" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0002" x="315" y="0" width="315" height="239" frameX="-5" frameY="-10" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0003" x="315" y="0" width="315" height="239" frameX="-5" frameY="-10" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0004" x="630" y="0" width="312" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0005" x="630" y="0" width="312" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0006" x="942" y="0" width="311" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0007" x="942" y="0" width="311" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0008" x="1253" y="0" width="312" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0009" x="1253" y="0" width="312" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0010" x="1253" y="0" width="312" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0011" x="1253" y="0" width="312" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0012" x="1253" y="0" width="312" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0013" x="1253" y="0" width="312" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Down0014" x="1253" y="0" width="312" height="242" frameX="0" frameY="-7" frameWidth="324" frameHeight="249"/>
+	<SubTexture name="Scoot Idle0000" x="1565" y="0" width="306" height="306" pivotX="9.15" pivotY="1.9" frameX="-9" frameY="0" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0001" x="1565" y="0" width="306" height="306" frameX="-9" frameY="0" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0002" x="0" y="306" width="316" height="300" frameX="0" frameY="-6" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0003" x="0" y="306" width="316" height="300" frameX="0" frameY="-6" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0004" x="316" y="306" width="306" height="303" frameX="-5" frameY="-3" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0005" x="316" y="306" width="306" height="303" frameX="-5" frameY="-3" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0006" x="622" y="306" width="300" height="305" frameX="-8" frameY="-1" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0007" x="622" y="306" width="300" height="305" frameX="-8" frameY="-1" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0008" x="922" y="306" width="298" height="305" frameX="-9" frameY="-1" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0009" x="922" y="306" width="298" height="305" frameX="-9" frameY="-1" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0010" x="1220" y="306" width="298" height="305" frameX="-9" frameY="-1" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0011" x="1220" y="306" width="298" height="305" frameX="-9" frameY="-1" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0012" x="1220" y="306" width="298" height="305" frameX="-9" frameY="-1" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0013" x="1220" y="306" width="298" height="305" frameX="-9" frameY="-1" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Idle0014" x="1220" y="306" width="298" height="305" frameX="-9" frameY="-1" frameWidth="316" frameHeight="306"/>
+	<SubTexture name="Scoot Left0000" x="1518" y="306" width="365" height="277" pivotX="7.3" pivotY="9.05" frameX="0" frameY="-7" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0001" x="1518" y="306" width="365" height="277" frameX="0" frameY="-7" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0002" x="0" y="611" width="369" height="284" frameX="-4" frameY="0" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0003" x="0" y="611" width="369" height="284" frameX="-4" frameY="0" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0004" x="369" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0005" x="369" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0006" x="737" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0007" x="737" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0008" x="1105" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0009" x="1105" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0010" x="1473" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0011" x="1473" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0012" x="1473" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0013" x="1473" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Left0014" x="1473" y="611" width="368" height="275" frameX="-7" frameY="-9" frameWidth="375" frameHeight="284"/>
+	<SubTexture name="Scoot Right0000" x="0" y="895" width="327" height="314" pivotX="0.35" pivotY="4.1" frameX="-1" frameY="0" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0001" x="0" y="895" width="327" height="314" frameX="-1" frameY="0" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0002" x="327" y="895" width="317" height="306" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0003" x="327" y="895" width="317" height="306" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0004" x="644" y="895" width="306" height="302" frameX="0" frameY="-5" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0005" x="644" y="895" width="306" height="302" frameX="0" frameY="-5" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0006" x="950" y="895" width="305" height="304" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0007" x="950" y="895" width="305" height="304" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0008" x="1255" y="895" width="305" height="304" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0009" x="1255" y="895" width="305" height="304" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0010" x="1255" y="895" width="305" height="304" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0011" x="1255" y="895" width="305" height="304" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0012" x="1255" y="895" width="305" height="304" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0013" x="1255" y="895" width="305" height="304" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Right0014" x="1255" y="895" width="305" height="304" frameX="0" frameY="-3" frameWidth="328" frameHeight="314"/>
+	<SubTexture name="Scoot Up0000" x="1560" y="895" width="291" height="334" pivotX="1.55" pivotY="27.1" frameX="0" frameY="-26" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0001" x="1560" y="895" width="291" height="334" frameX="0" frameY="-26" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0002" x="0" y="1229" width="283" height="358" frameX="-6" frameY="0" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0003" x="0" y="1229" width="283" height="358" frameX="-6" frameY="0" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0004" x="283" y="1229" width="285" height="333" frameX="-1" frameY="-22" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0005" x="283" y="1229" width="285" height="333" frameX="-1" frameY="-22" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0006" x="568" y="1229" width="284" height="327" frameX="-1" frameY="-27" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0007" x="568" y="1229" width="284" height="327" frameX="-1" frameY="-27" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0008" x="852" y="1229" width="284" height="327" frameX="-1" frameY="-27" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0009" x="852" y="1229" width="284" height="327" frameX="-1" frameY="-27" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0010" x="852" y="1229" width="284" height="327" frameX="-1" frameY="-27" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0011" x="852" y="1229" width="284" height="327" frameX="-1" frameY="-27" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0012" x="852" y="1229" width="284" height="327" frameX="-1" frameY="-27" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0013" x="852" y="1229" width="284" height="327" frameX="-1" frameY="-27" frameWidth="291" frameHeight="360"/>
+	<SubTexture name="Scoot Up0014" x="852" y="1229" width="284" height="327" frameX="-1" frameY="-27" frameWidth="291" frameHeight="360"/>
+</TextureAtlas>

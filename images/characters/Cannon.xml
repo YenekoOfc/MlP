@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Cannon.png">
+<SubTexture name="Cannon Idle0000" x="0" y="0" width="746" height="537" frameX="-851" frameY="-494" frameWidth="1920" frameHeight="1080" />
+</TextureAtlas>

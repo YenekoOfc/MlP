@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bgeffect.png"><SubTexture name="bgeffect idle0000" x="1655" y="0" width="828" height="845" frameX="0" frameY="-2" frameWidth="3192" frameHeight="847" />
+<SubTexture name="bgeffect idle0001" x="0" y="0" width="828" height="847" frameX="0" frameY="0" frameWidth="3192" frameHeight="847" />
+<SubTexture name="bgeffect idle0002" x="0" y="847" width="828" height="845" frameX="0" frameY="-2" frameWidth="3192" frameHeight="847" />
+<SubTexture name="bgeffect idle0003" x="828" y="0" width="828" height="847" frameX="0" frameY="0" frameWidth="3192" frameHeight="847" />
+<SubTexture name="bgeffect idle0004" x="1655" y="0" width="828" height="845" frameX="0" frameY="-2" frameWidth="3192" frameHeight="847" />
+<SubTexture name="bgeffect idle0005" x="0" y="0" width="828" height="847" frameX="0" frameY="0" frameWidth="3192" frameHeight="847" />
+<SubTexture name="bgeffect idle0006" x="0" y="847" width="828" height="845" frameX="0" frameY="-2" frameWidth="3192" frameHeight="847" />
+<SubTexture name="bgeffect idle0007" x="828" y="0" width="828" height="847" frameX="0" frameY="0" frameWidth="3192" frameHeight="847" />
+</TextureAtlas>

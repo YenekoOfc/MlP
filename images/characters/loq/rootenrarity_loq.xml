@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="stewierooten.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="stewierooten down0000" x="0" y="0" width="456" height="436" pivotX="-367" pivotY="241.05" frameX="0" frameY="-20" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0001" x="0" y="0" width="456" height="436" frameX="0" frameY="-20" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0002" x="456" y="0" width="431" height="451" frameX="-19" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0003" x="456" y="0" width="431" height="451" frameX="-19" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0004" x="887" y="0" width="417" height="456" frameX="-28" frameY="0" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0005" x="887" y="0" width="417" height="456" frameX="-28" frameY="0" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0006" x="1304" y="0" width="422" height="451" frameX="-22" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0007" x="1304" y="0" width="422" height="451" frameX="-22" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0008" x="1726" y="0" width="423" height="451" frameX="-21" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0009" x="1726" y="0" width="423" height="451" frameX="-21" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0010" x="1726" y="0" width="423" height="451" frameX="-21" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0011" x="1726" y="0" width="423" height="451" frameX="-21" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0012" x="1726" y="0" width="423" height="451" frameX="-21" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten down0013" x="1726" y="0" width="423" height="451" frameX="-21" frameY="-5" frameWidth="456" frameHeight="456"/>
+	<SubTexture name="stewierooten idle0000" x="2149" y="0" width="397" height="501" pivotX="-682.8" pivotY="-254.55" frameX="-18" frameY="0" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0001" x="2149" y="0" width="397" height="501" frameX="-18" frameY="0" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0002" x="2546" y="0" width="409" height="486" frameX="-1" frameY="-15" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0003" x="2546" y="0" width="409" height="486" frameX="-1" frameY="-15" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0004" x="2955" y="0" width="413" height="490" frameX="0" frameY="-11" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0005" x="2955" y="0" width="413" height="490" frameX="0" frameY="-11" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0006" x="3368" y="0" width="399" height="489" frameX="-20" frameY="-12" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0007" x="3368" y="0" width="399" height="489" frameX="-20" frameY="-12" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0008" x="0" y="501" width="397" height="488" frameX="-23" frameY="-13" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0009" x="0" y="501" width="397" height="488" frameX="-23" frameY="-13" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0010" x="397" y="501" width="397" height="489" frameX="-23" frameY="-12" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0011" x="397" y="501" width="397" height="489" frameX="-23" frameY="-12" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0012" x="397" y="501" width="397" height="489" frameX="-23" frameY="-12" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten idle0013" x="397" y="501" width="397" height="489" frameX="-23" frameY="-12" frameWidth="420" frameHeight="501"/>
+	<SubTexture name="stewierooten left0000" x="794" y="501" width="453" height="534" pivotX="-505" pivotY="22.85" frameX="0" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0001" x="794" y="501" width="453" height="534" frameX="0" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0002" x="1247" y="501" width="474" height="526" frameX="-5" frameY="-8" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0003" x="1247" y="501" width="474" height="526" frameX="-5" frameY="-8" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0004" x="1721" y="501" width="475" height="534" frameX="-17" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0005" x="1721" y="501" width="475" height="534" frameX="-17" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0006" x="2196" y="501" width="474" height="534" frameX="-16" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0007" x="2196" y="501" width="474" height="534" frameX="-16" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0008" x="2670" y="501" width="474" height="534" frameX="-16" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0009" x="2670" y="501" width="474" height="534" frameX="-16" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0010" x="2670" y="501" width="474" height="534" frameX="-16" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0011" x="2670" y="501" width="474" height="534" frameX="-16" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0012" x="2670" y="501" width="474" height="534" frameX="-16" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten left0013" x="2670" y="501" width="474" height="534" frameX="-16" frameY="0" frameWidth="492" frameHeight="534"/>
+	<SubTexture name="stewierooten right0000" x="3144" y="501" width="390" height="495" pivotX="-487.55" pivotY="170.95" frameX="0" frameY="0" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0001" x="3144" y="501" width="390" height="495" frameX="0" frameY="0" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0002" x="3534" y="501" width="389" height="469" frameX="-2" frameY="-26" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0003" x="3534" y="501" width="389" height="469" frameX="-2" frameY="-26" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0004" x="0" y="1035" width="395" height="491" frameX="-3" frameY="-4" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0005" x="0" y="1035" width="395" height="491" frameX="-3" frameY="-4" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0006" x="395" y="1035" width="384" height="483" frameX="-11" frameY="-12" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0007" x="395" y="1035" width="384" height="483" frameX="-11" frameY="-12" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0008" x="779" y="1035" width="382" height="482" frameX="-13" frameY="-13" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0009" x="779" y="1035" width="382" height="482" frameX="-13" frameY="-13" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0010" x="779" y="1035" width="382" height="482" frameX="-13" frameY="-13" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0011" x="779" y="1035" width="382" height="482" frameX="-13" frameY="-13" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0012" x="779" y="1035" width="382" height="482" frameX="-13" frameY="-13" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten right0013" x="779" y="1035" width="382" height="482" frameX="-13" frameY="-13" frameWidth="398" frameHeight="495"/>
+	<SubTexture name="stewierooten up0000" x="1161" y="1035" width="335" height="568" pivotX="-406.05" pivotY="47.95" frameX="-32" frameY="0" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0001" x="1161" y="1035" width="335" height="568" frameX="-32" frameY="0" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0002" x="1496" y="1035" width="365" height="557" frameX="-14" frameY="-11" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0003" x="1496" y="1035" width="365" height="557" frameX="-14" frameY="-11" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0004" x="1861" y="1035" width="391" height="560" frameX="0" frameY="-8" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0005" x="1861" y="1035" width="391" height="560" frameX="0" frameY="-8" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0006" x="2252" y="1035" width="387" height="557" frameX="0" frameY="-11" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0007" x="2252" y="1035" width="387" height="557" frameX="0" frameY="-11" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0008" x="2639" y="1035" width="387" height="557" frameX="0" frameY="-11" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0009" x="2639" y="1035" width="387" height="557" frameX="0" frameY="-11" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0010" x="2639" y="1035" width="387" height="557" frameX="0" frameY="-11" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0011" x="2639" y="1035" width="387" height="557" frameX="0" frameY="-11" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0012" x="3026" y="1035" width="387" height="557" frameX="0" frameY="-11" frameWidth="391" frameHeight="568"/>
+	<SubTexture name="stewierooten up0013" x="3026" y="1035" width="387" height="557" frameX="0" frameY="-11" frameWidth="391" frameHeight="568"/>
+</TextureAtlas>

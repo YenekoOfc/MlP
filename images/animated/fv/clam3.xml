@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="clam3.png">
+<SubTexture name="clam3 Anim0000" x="0" y="0" width="850" height="475" frameX="0" frameY="0" frameWidth="850" frameHeight="475" />
+<SubTexture name="clam3 Anim0001" x="850" y="0" width="850" height="475" frameX="0" frameY="0" frameWidth="850" frameHeight="475" />
+<SubTexture name="clam3 Anim0002" x="0" y="475" width="850" height="475" frameX="0" frameY="0" frameWidth="850" frameHeight="475" />
+<SubTexture name="clam3 Anim0003" x="850" y="475" width="850" height="475" frameX="0" frameY="0" frameWidth="850" frameHeight="475" />
+<SubTexture name="clam3 Anim0004" x="0" y="950" width="850" height="475" frameX="0" frameY="0" frameWidth="850" frameHeight="475" />
+<SubTexture name="clam3 Anim0005" x="850" y="950" width="850" height="475" frameX="0" frameY="0" frameWidth="850" frameHeight="475" />
+<SubTexture name="clam3 Anim0006" x="1700" y="0" width="850" height="475" frameX="0" frameY="0" frameWidth="850" frameHeight="475" />
+<SubTexture name="clam3 Anim0007" x="1700" y="475" width="850" height="475" frameX="0" frameY="0" frameWidth="850" frameHeight="475" />
+</TextureAtlas>

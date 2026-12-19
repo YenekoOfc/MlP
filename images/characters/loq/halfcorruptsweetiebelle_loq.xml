@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SweetieBell_Uncorrupting.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Sweetie Down0000" x="0" y="0" width="388" height="251" pivotX="-0.05" pivotY="2.95" frameX="0" frameY="-8" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0001" x="0" y="0" width="388" height="251" frameX="0" frameY="-8" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0002" x="388" y="0" width="384" height="253" frameX="-1" frameY="-6" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0003" x="388" y="0" width="384" height="253" frameX="-1" frameY="-6" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0004" x="772" y="0" width="381" height="260" frameX="-1" frameY="0" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0005" x="772" y="0" width="381" height="260" frameX="-1" frameY="0" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0006" x="1153" y="0" width="383" height="259" frameX="-1" frameY="-1" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0007" x="1153" y="0" width="383" height="259" frameX="-1" frameY="-1" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0008" x="1153" y="0" width="383" height="259" frameX="-1" frameY="-1" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0009" x="1153" y="0" width="383" height="259" frameX="-1" frameY="-1" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0010" x="1153" y="0" width="383" height="259" frameX="-1" frameY="-1" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0011" x="1153" y="0" width="383" height="259" frameX="-1" frameY="-1" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0012" x="1153" y="0" width="383" height="259" frameX="-1" frameY="-1" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0013" x="1153" y="0" width="383" height="259" frameX="-1" frameY="-1" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Down0014" x="1153" y="0" width="383" height="259" frameX="-1" frameY="-1" frameWidth="388" frameHeight="260"/>
+	<SubTexture name="Sweetie Idle0000" x="1536" y="0" width="349" height="245" pivotX="2.5" pivotY="0.75"/>
+	<SubTexture name="Sweetie Idle0001" x="1536" y="0" width="349" height="245"/>
+	<SubTexture name="Sweetie Idle0002" x="0" y="260" width="337" height="245" frameX="-1" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0003" x="0" y="260" width="337" height="245" frameX="-1" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0004" x="337" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0005" x="337" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0006" x="671" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0007" x="671" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0008" x="671" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0009" x="671" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0010" x="671" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0011" x="671" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0012" x="671" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0013" x="671" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Idle0014" x="671" y="260" width="334" height="245" frameX="-2" frameY="0" frameWidth="349" frameHeight="245"/>
+	<SubTexture name="Sweetie Left0000" x="1005" y="260" width="241" height="300" pivotX="5.65" pivotY="0.25" frameX="0" frameY="-6" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0001" x="1005" y="260" width="241" height="300" frameX="0" frameY="-6" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0002" x="1246" y="260" width="245" height="303" frameX="-3" frameY="-3" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0003" x="1246" y="260" width="245" height="303" frameX="-3" frameY="-3" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0004" x="1491" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0005" x="1491" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0006" x="1739" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0007" x="1739" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0008" x="1739" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0009" x="1739" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0010" x="1739" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0011" x="1739" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0012" x="1739" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0013" x="1739" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Left0014" x="1739" y="260" width="248" height="306" frameX="-5" frameY="0" frameWidth="253" frameHeight="306"/>
+	<SubTexture name="Sweetie Right0000" x="0" y="566" width="374" height="296" pivotX="0.2" pivotY="0" frameX="-2" frameY="-8" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0001" x="0" y="566" width="374" height="296" frameX="-2" frameY="-8" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0002" x="374" y="566" width="369" height="300" frameX="-1" frameY="-4" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0003" x="374" y="566" width="369" height="300" frameX="-1" frameY="-4" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0004" x="743" y="566" width="360" height="304" frameX="0" frameY="0" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0005" x="743" y="566" width="360" height="304" frameX="0" frameY="0" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0006" x="1103" y="566" width="360" height="303" frameX="0" frameY="-1" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0007" x="1103" y="566" width="360" height="303" frameX="0" frameY="-1" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0008" x="1463" y="566" width="360" height="302" frameX="0" frameY="-2" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0009" x="1463" y="566" width="360" height="302" frameX="0" frameY="-2" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0010" x="1463" y="566" width="360" height="302" frameX="0" frameY="-2" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0011" x="1463" y="566" width="360" height="302" frameX="0" frameY="-2" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0012" x="1463" y="566" width="360" height="302" frameX="0" frameY="-2" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0013" x="1463" y="566" width="360" height="302" frameX="0" frameY="-2" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Right0014" x="1463" y="566" width="360" height="302" frameX="0" frameY="-2" frameWidth="376" frameHeight="304"/>
+	<SubTexture name="Sweetie Up0000" x="0" y="870" width="269" height="319" pivotX="0" pivotY="10.45" frameX="-11" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0001" x="0" y="870" width="269" height="319" frameX="-11" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0002" x="269" y="870" width="288" height="318" frameX="-2" frameY="0" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0003" x="269" y="870" width="288" height="318" frameX="-2" frameY="0" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0004" x="557" y="870" width="297" height="309" frameX="0" frameY="-8" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0005" x="557" y="870" width="297" height="309" frameX="0" frameY="-8" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0006" x="854" y="870" width="296" height="307" frameX="0" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0007" x="854" y="870" width="296" height="307" frameX="0" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0008" x="1150" y="870" width="296" height="307" frameX="0" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0009" x="1150" y="870" width="296" height="307" frameX="0" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0010" x="1150" y="870" width="296" height="307" frameX="0" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0011" x="1150" y="870" width="296" height="307" frameX="0" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0012" x="1150" y="870" width="296" height="307" frameX="0" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0013" x="1150" y="870" width="296" height="307" frameX="0" frameY="-10" frameWidth="297" frameHeight="329"/>
+	<SubTexture name="Sweetie Up0014" x="1150" y="870" width="296" height="307" frameX="0" frameY="-10" frameWidth="297" frameHeight="329"/>
+</TextureAtlas>

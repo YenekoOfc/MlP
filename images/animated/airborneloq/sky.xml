@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="sky.png">
+<SubTexture name="sky anim0000" x="0" y="0" width="2968" height="1317" frameX="0" frameY="0" frameWidth="2968" frameHeight="1317" />
+</TextureAtlas>

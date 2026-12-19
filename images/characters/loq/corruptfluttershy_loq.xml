@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Corrupted_Fluttershy.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="-Flutters_Idle0000" x="0" y="0" width="570" height="471" pivotX="19.6" pivotY="0.25" frameX="-7" frameY="-13" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0001" x="0" y="0" width="570" height="471" frameX="-7" frameY="-13" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0002" x="570" y="0" width="578" height="471" frameX="0" frameY="-8" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0003" x="570" y="0" width="578" height="471" frameX="0" frameY="-8" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0004" x="1148" y="0" width="564" height="473" frameX="-10" frameY="-1" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0005" x="1148" y="0" width="564" height="473" frameX="-10" frameY="-1" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0006" x="1712" y="0" width="548" height="473" frameX="-18" frameY="0" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0007" x="1712" y="0" width="548" height="473" frameX="-18" frameY="0" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0008" x="2260" y="0" width="552" height="473" frameX="-19" frameY="0" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0009" x="2260" y="0" width="552" height="473" frameX="-19" frameY="0" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0010" x="2812" y="0" width="554" height="473" frameX="-19" frameY="0" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0011" x="2812" y="0" width="554" height="473" frameX="-19" frameY="0" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0012" x="2812" y="0" width="554" height="473" frameX="-19" frameY="0" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Idle0013" x="2812" y="0" width="554" height="473" frameX="-19" frameY="0" frameWidth="578" frameHeight="484"/>
+	<SubTexture name="-Flutters_Left0000" x="3366" y="0" width="578" height="507" pivotX="14.9" pivotY="2.7" frameX="0" frameY="-5" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0001" x="3366" y="0" width="578" height="507" frameX="0" frameY="-5" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0002" x="0" y="507" width="573" height="512" frameX="-4" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0003" x="0" y="507" width="573" height="512" frameX="-4" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0004" x="573" y="507" width="557" height="510" frameX="-14" frameY="-2" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0005" x="573" y="507" width="557" height="510" frameX="-14" frameY="-2" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0006" x="1130" y="507" width="553" height="512" frameX="-14" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0007" x="1130" y="507" width="553" height="512" frameX="-14" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0008" x="1683" y="507" width="558" height="512" frameX="-14" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0009" x="1683" y="507" width="558" height="512" frameX="-14" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0010" x="2241" y="507" width="559" height="512" frameX="-14" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0011" x="2241" y="507" width="559" height="512" frameX="-14" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0012" x="2241" y="507" width="559" height="512" frameX="-14" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0013" x="2241" y="507" width="559" height="512" frameX="-14" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Left0014" x="2241" y="507" width="559" height="512" frameX="-14" frameY="0" frameWidth="578" frameHeight="512"/>
+	<SubTexture name="-Flutters_Right0000" x="2800" y="507" width="697" height="458" pivotX="35.4" pivotY="10.55"/>
+	<SubTexture name="-Flutters_Right0001" x="2800" y="507" width="697" height="458"/>
+	<SubTexture name="-Flutters_Right0002" x="0" y="1019" width="669" height="451" frameX="-20" frameY="-7" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0003" x="0" y="1019" width="669" height="451" frameX="-20" frameY="-7" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0004" x="669" y="1019" width="628" height="448" frameX="-35" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0005" x="669" y="1019" width="628" height="448" frameX="-35" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0006" x="1297" y="1019" width="631" height="448" frameX="-34" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0007" x="1297" y="1019" width="631" height="448" frameX="-34" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0008" x="1928" y="1019" width="631" height="448" frameX="-34" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0009" x="1928" y="1019" width="631" height="448" frameX="-34" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0010" x="1928" y="1019" width="631" height="448" frameX="-34" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0011" x="1928" y="1019" width="631" height="448" frameX="-34" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0012" x="1928" y="1019" width="631" height="448" frameX="-34" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0013" x="1928" y="1019" width="631" height="448" frameX="-34" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_Right0014" x="1928" y="1019" width="631" height="448" frameX="-34" frameY="-10" frameWidth="697" frameHeight="458"/>
+	<SubTexture name="-Flutters_UP0000" x="2559" y="1019" width="526" height="517" pivotX="0" pivotY="11.3" frameX="-1" frameY="-1" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0001" x="2559" y="1019" width="526" height="517" frameX="-1" frameY="-1" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0002" x="3085" y="1019" width="519" height="517" frameX="-1" frameY="0" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0003" x="3085" y="1019" width="519" height="517" frameX="-1" frameY="0" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0004" x="0" y="1536" width="535" height="505" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0005" x="0" y="1536" width="535" height="505" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0006" x="535" y="1536" width="538" height="508" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0007" x="535" y="1536" width="538" height="508" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0008" x="1073" y="1536" width="539" height="508" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0009" x="1073" y="1536" width="539" height="508" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0010" x="1073" y="1536" width="539" height="508" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0011" x="1073" y="1536" width="539" height="508" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0012" x="1073" y="1536" width="539" height="508" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0013" x="1073" y="1536" width="539" height="508" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Flutters_UP0014" x="1073" y="1536" width="539" height="508" frameX="0" frameY="-11" frameWidth="539" frameHeight="519"/>
+	<SubTexture name="-Fluttershy_Down0000" x="1612" y="1536" width="543" height="316" pivotX="14.4" pivotY="0" frameX="0" frameY="-18" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0001" x="1612" y="1536" width="543" height="316" frameX="0" frameY="-18" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0002" x="2155" y="1536" width="529" height="328" frameX="-9" frameY="-8" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0003" x="2155" y="1536" width="529" height="328" frameX="-9" frameY="-8" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0004" x="2684" y="1536" width="523" height="337" frameX="-14" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0005" x="2684" y="1536" width="523" height="337" frameX="-14" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0006" x="3207" y="1536" width="524" height="337" frameX="-13" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0007" x="3207" y="1536" width="524" height="337" frameX="-13" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0008" x="0" y="2044" width="523" height="337" frameX="-14" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0009" x="0" y="2044" width="523" height="337" frameX="-14" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0010" x="3207" y="1536" width="524" height="337" frameX="-13" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0011" x="3207" y="1536" width="524" height="337" frameX="-13" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0012" x="0" y="2044" width="523" height="337" frameX="-14" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0013" x="0" y="2044" width="523" height="337" frameX="-14" frameY="0" frameWidth="543" frameHeight="337"/>
+	<SubTexture name="-Fluttershy_Down0014" x="3207" y="1536" width="524" height="337" frameX="-13" frameY="0" frameWidth="543" frameHeight="337"/>
+</TextureAtlas>

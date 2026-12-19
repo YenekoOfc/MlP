@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Worried_TwilightSparkleRM.png">
+	<!-- Created with Adobe Animate version 21.0.0.35450 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Twilight Down0000" x="0" y="0" width="414" height="379" pivotX="178.35" pivotY="182.35" frameX="-5" frameY="0" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0001" x="0" y="0" width="414" height="379" frameX="-5" frameY="0" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0002" x="414" y="0" width="413" height="364" frameX="0" frameY="-15" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0003" x="414" y="0" width="413" height="364" frameX="0" frameY="-15" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0004" x="827" y="0" width="400" height="375" frameX="-9" frameY="-5" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0005" x="827" y="0" width="400" height="375" frameX="-9" frameY="-5" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0006" x="1227" y="0" width="395" height="377" frameX="-12" frameY="-3" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0007" x="1227" y="0" width="395" height="377" frameX="-12" frameY="-3" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0008" x="1622" y="0" width="395" height="377" frameX="-12" frameY="-3" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0009" x="1622" y="0" width="395" height="377" frameX="-12" frameY="-3" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0010" x="1622" y="0" width="395" height="377" frameX="-12" frameY="-3" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0011" x="1622" y="0" width="395" height="377" frameX="-12" frameY="-3" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0012" x="1622" y="0" width="395" height="377" frameX="-12" frameY="-3" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0013" x="1622" y="0" width="395" height="377" frameX="-12" frameY="-3" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Down0014" x="1622" y="0" width="395" height="377" frameX="-12" frameY="-3" frameWidth="419" frameHeight="380"/>
+	<SubTexture name="Twilight Idle0000" x="2017" y="0" width="347" height="381" pivotX="164.35" pivotY="190.95" frameX="-6" frameY="-7" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0001" x="2017" y="0" width="347" height="381" frameX="-6" frameY="-7" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0002" x="2364" y="0" width="353" height="369" frameX="0" frameY="-19" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0003" x="2364" y="0" width="353" height="369" frameX="0" frameY="-19" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0004" x="2717" y="0" width="360" height="375" frameX="-8" frameY="-13" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0005" x="2717" y="0" width="360" height="375" frameX="-8" frameY="-13" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0006" x="3077" y="0" width="362" height="386" frameX="-13" frameY="-2" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0007" x="3077" y="0" width="362" height="386" frameX="-13" frameY="-2" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0008" x="3439" y="0" width="362" height="388" frameX="-14" frameY="0" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0009" x="3439" y="0" width="362" height="388" frameX="-14" frameY="0" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0010" x="0" y="388" width="361" height="388" frameX="-15" frameY="0" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0011" x="0" y="388" width="361" height="388" frameX="-15" frameY="0" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0012" x="0" y="388" width="361" height="388" frameX="-15" frameY="0" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0013" x="0" y="388" width="361" height="388" frameX="-15" frameY="0" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Idle0014" x="0" y="388" width="361" height="388" frameX="-15" frameY="0" frameWidth="376" frameHeight="388"/>
+	<SubTexture name="Twilight Left0000" x="361" y="388" width="364" height="405" pivotX="187.5" pivotY="207.1" frameX="0" frameY="0" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0001" x="361" y="388" width="364" height="405" frameX="0" frameY="0" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0002" x="725" y="388" width="363" height="402" frameX="-1" frameY="-3" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0003" x="725" y="388" width="363" height="402" frameX="-1" frameY="-3" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0004" x="1088" y="388" width="361" height="396" frameX="-6" frameY="-9" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0005" x="1088" y="388" width="361" height="396" frameX="-6" frameY="-9" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0006" x="1449" y="388" width="362" height="397" frameX="-6" frameY="-8" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0007" x="1449" y="388" width="362" height="397" frameX="-6" frameY="-8" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0008" x="1811" y="388" width="362" height="397" frameX="-6" frameY="-8" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0009" x="1811" y="388" width="362" height="397" frameX="-6" frameY="-8" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0010" x="1811" y="388" width="362" height="397" frameX="-6" frameY="-8" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0011" x="1811" y="388" width="362" height="397" frameX="-6" frameY="-8" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Left0012" x="1811" y="388" width="362" height="397" frameX="-6" frameY="-8" frameWidth="368" frameHeight="405"/>
+	<SubTexture name="Twilight Right0000" x="2173" y="388" width="349" height="379" pivotX="134" pivotY="184.75" frameX="-18" frameY="-3" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0001" x="2173" y="388" width="349" height="379" frameX="-18" frameY="-3" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0002" x="2522" y="388" width="360" height="382" frameX="-9" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0003" x="2522" y="388" width="360" height="382" frameX="-9" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0004" x="2882" y="388" width="365" height="382" frameX="-2" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0005" x="2882" y="388" width="365" height="382" frameX="-2" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0006" x="3247" y="388" width="367" height="381" frameX="0" frameY="-1" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0007" x="3247" y="388" width="367" height="381" frameX="0" frameY="-1" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0008" x="3614" y="388" width="365" height="382" frameX="-1" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0009" x="3614" y="388" width="365" height="382" frameX="-1" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0010" x="0" y="793" width="365" height="382" frameX="-1" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0011" x="0" y="793" width="365" height="382" frameX="-1" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0012" x="0" y="793" width="365" height="382" frameX="-1" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0013" x="0" y="793" width="365" height="382" frameX="-1" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight Right0014" x="0" y="793" width="365" height="382" frameX="-1" frameY="0" frameWidth="369" frameHeight="382"/>
+	<SubTexture name="Twilight UP0000" x="365" y="793" width="321" height="430" pivotX="143.25" pivotY="232.8" frameX="-18" frameY="0" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0001" x="365" y="793" width="321" height="430" frameX="-18" frameY="0" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0002" x="686" y="793" width="336" height="421" frameX="-8" frameY="-9" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0003" x="686" y="793" width="336" height="421" frameX="-8" frameY="-9" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0004" x="1022" y="793" width="352" height="408" frameX="0" frameY="-21" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0005" x="1022" y="793" width="352" height="408" frameX="0" frameY="-21" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0006" x="1374" y="793" width="347" height="411" frameX="-1" frameY="-18" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0007" x="1374" y="793" width="347" height="411" frameX="-1" frameY="-18" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0008" x="1721" y="793" width="347" height="411" frameX="-1" frameY="-18" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0009" x="1721" y="793" width="347" height="411" frameX="-1" frameY="-18" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0010" x="2068" y="793" width="347" height="411" frameX="-1" frameY="-18" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0011" x="2068" y="793" width="347" height="411" frameX="-1" frameY="-18" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0012" x="2068" y="793" width="347" height="411" frameX="-1" frameY="-18" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0013" x="2068" y="793" width="347" height="411" frameX="-1" frameY="-18" frameWidth="352" frameHeight="430"/>
+	<SubTexture name="Twilight UP0014" x="2068" y="793" width="347" height="411" frameX="-1" frameY="-18" frameWidth="352" frameHeight="430"/>
+</TextureAtlas>

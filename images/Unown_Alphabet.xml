@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="Unown Aphabet.png">
+<SubTexture name="A0000" x="0" y="0" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="B0000" x="338" y="0" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="C0000" x="676" y="0" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="D0000" x="0" y="341" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="E0000" x="338" y="341" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="F0000" x="676" y="341" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="G0000" x="1014" y="0" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="H0000" x="1014" y="341" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="I0000" x="0" y="682" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="J0000" x="338" y="682" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="K0000" x="676" y="682" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="L0000" x="1014" y="682" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="M0000" x="1352" y="0" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="N0000" x="1352" y="341" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="O0000" x="1352" y="682" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="P0000" x="0" y="1023" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="Q0000" x="338" y="1023" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="R0000" x="676" y="1023" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="S0000" x="1014" y="1023" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="T0000" x="1352" y="1023" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="U0000" x="1690" y="0" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="V0000" x="1690" y="341" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="W0000" x="1690" y="682" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="X0000" x="1690" y="1023" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="Y0000" x="0" y="1364" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="Z0000" x="338" y="1364" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="?0000" x="676" y="1364" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+<SubTexture name="!0000" x="1014" y="1364" width="338" height="341" frameX="-8" frameY="-8" frameWidth="350" frameHeight="360" />
+</TextureAtlas>

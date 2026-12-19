@@ -1,0 +1,11496 @@
+{
+	"song": {
+		"player1": "quagmire",
+		"gfVersion": "Joegfspot",
+		"notes": [
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						14347.8260869565,
+						3,
+						130.434782608696
+					],
+					[
+						13043.4782608696,
+						2,
+						391.304347826087
+					],
+					[
+						12521.7391304348,
+						1,
+						391.304347826087
+					],
+					[
+						13565.2173913043,
+						0,
+						391.304347826087
+					],
+					[
+						14086.9565217391,
+						2,
+						130.434782608696
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						14608.6956521739,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						14739.1304347826,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						15130.4347826087,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						15260.8695652174,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						15652.1739130435,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						16043.4782608696,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						16173.9130434783,
+						6,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						16304.347826087,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						16434.7826086957,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						16565.2173913043,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						16173.9130434783,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						16304.347826087,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						16565.2173913043,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						16434.7826086957,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						15782.6086956522,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						15913.0434782609,
+						3,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						17869.5652173913,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						18130.4347826087,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						18260.8695652174,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						18652.1739130435,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						18521.7391304348,
+						6,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						18391.3043478261,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						18652.1739130435,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						18521.7391304348,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						18391.3043478261,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						18260.8695652174,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						18130.4347826087,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						17869.5652173913,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						16695.652173913,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						17086.9565217391,
+						0,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						17478.2608695652,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						16695.652173913,
+						3,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						17086.9565217391,
+						1,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						17478.2608695652,
+						0,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						17739.1304347826,
+						6,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						18000,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						17739.1304347826,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						18000,
+						3,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						20086.9565217391,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						20217.3913043478,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						20347.8260869565,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						20478.2608695652,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						20608.6956521739,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						20086.9565217391,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						20217.3913043478,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						20347.8260869565,
+						6,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						20478.2608695652,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						18782.6086956522,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						19173.9130434783,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						19565.2173913044,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						19565.2173913044,
+						1,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						19173.9130434783,
+						0,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						18782.6086956522,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						19956.5217391304,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						19956.5217391304,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						20739.1304347826,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						20608.6956521739,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						20739.1304347826,
+						6,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						22043.4782608696,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						22173.9130434783,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						22304.347826087,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						22434.7826086957,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						22434.7826086957,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						22304.347826087,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						22173.9130434783,
+						6,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						22043.4782608696,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						20869.5652173913,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						21260.8695652174,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						21652.1739130435,
+						0,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						20869.5652173913,
+						0,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						21260.8695652174,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						21652.1739130435,
+						1,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						21913.0434782609,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						21913.0434782609,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						22695.652173913,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						22565.2173913044,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						22826.0869565217,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						22565.2173913044,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						22695.652173913,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						22826.0869565217,
+						6,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						24913.0434782609,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						24782.6086956522,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						24652.1739130435,
+						6,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						24521.7391304348,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						24391.3043478261,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						24260.8695652174,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						24391.3043478261,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						24521.7391304348,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						24652.1739130435,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						24782.6086956522,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						24913.0434782609,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						22956.5217391304,
+						0,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						23347.8260869565,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						23739.1304347826,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						23739.1304347826,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						22956.5217391304,
+						1,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						24260.8695652174,
+						6,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						23347.8260869565,
+						3,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						24130.4347826087,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						24130.4347826087,
+						0,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						25043.4782608696,
+						6,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						25434.7826086957,
+						7,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						25826.0869565217,
+						5,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						26217.3913043478,
+						4,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						25043.4782608696,
+						1,
+						130.434782608696
+					],
+					[
+						25434.7826086957,
+						0,
+						130.434782608696
+					],
+					[
+						25826.0869565217,
+						2,
+						130.434782608696
+					],
+					[
+						26217.3913043478,
+						3,
+						0
+					],
+					[
+						26347.8260869565,
+						1,
+						0
+					],
+					[
+						26478.2608695652,
+						2,
+						0
+					],
+					[
+						26608.6956521739,
+						0,
+						130.434782608696
+					],
+					[
+						26869.5652173913,
+						3,
+						130.434782608696
+					],
+					[
+						26608.6956521739,
+						7,
+						0,
+						"RarityNotes"
+					],
+					[
+						26739.1304347826,
+						5,
+						0,
+						"RarityNotes"
+					],
+					[
+						26869.5652173913,
+						6,
+						0,
+						"RarityNotes"
+					],
+					[
+						27000,
+						4,
+						0,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						27130.4347826087,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						27521.7391304348,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						27913.0434782609,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						28826.0869565217,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						28956.5217391304,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						29086.9565217391,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						27130.4347826087,
+						5,
+						130.434782608696
+					],
+					[
+						27521.7391304348,
+						4,
+						130.434782608696
+					],
+					[
+						27913.0434782609,
+						6,
+						130.434782608696
+					],
+					[
+						28565.2173913044,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						29086.9565217391,
+						4,
+						0
+					],
+					[
+						28565.2173913044,
+						6,
+						0
+					],
+					[
+						28695.6521739131,
+						5,
+						0
+					],
+					[
+						28826.0869565217,
+						7,
+						0
+					],
+					[
+						28956.5217391304,
+						6,
+						0
+					],
+					[
+						28304.347826087,
+						7,
+						0
+					],
+					[
+						28434.7826086957,
+						4,
+						0
+					],
+					[
+						28304.347826087,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						28434.7826086957,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						28695.6521739131,
+						0,
+						0,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						29217.3913043478,
+						6,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						29608.6956521739,
+						7,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						30000,
+						5,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						30391.3043478261,
+						4,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						30782.6086956522,
+						7,
+						0,
+						"RarityNotes"
+					],
+					[
+						30913.0434782609,
+						5,
+						0,
+						"RarityNotes"
+					],
+					[
+						31043.4782608696,
+						6,
+						0,
+						"RarityNotes"
+					],
+					[
+						31173.9130434783,
+						4,
+						0,
+						"RarityNotes"
+					],
+					[
+						29217.3913043478,
+						1,
+						130.434782608696
+					],
+					[
+						29608.6956521739,
+						0,
+						130.434782608696
+					],
+					[
+						30000,
+						2,
+						130.434782608696
+					],
+					[
+						30391.3043478261,
+						3,
+						130.434782608696
+					],
+					[
+						30782.6086956522,
+						0,
+						0
+					],
+					[
+						30913.0434782609,
+						2,
+						0
+					],
+					[
+						31043.4782608696,
+						1,
+						0
+					],
+					[
+						31173.9130434783,
+						3,
+						0
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						33260.8695652174,
+						7,
+						0
+					],
+					[
+						32869.5652173913,
+						5,
+						0
+					],
+					[
+						33000,
+						6,
+						0
+					],
+					[
+						33130.4347826087,
+						4,
+						0
+					],
+					[
+						33000,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						33260.8695652174,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						33130.4347826087,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						32869.5652173913,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						31304.347826087,
+						3,
+						260.869565217391,
+						"RarityNotes"
+					],
+					[
+						31695.6521739131,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						31826.0869565218,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						32086.9565217391,
+						2,
+						260.869565217391,
+						"RarityNotes"
+					],
+					[
+						32086.9565217391,
+						5,
+						260.869565217391
+					],
+					[
+						31304.347826087,
+						4,
+						260.869565217391
+					],
+					[
+						31695.6521739131,
+						6,
+						260.869565217391
+					],
+					[
+						32478.2608695652,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						32608.6956521739,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						32478.2608695652,
+						7,
+						0
+					],
+					[
+						32608.6956521739,
+						6,
+						0
+					],
+					[
+						32739.1304347826,
+						4,
+						0
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						33391.3043478261,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						33521.7391304348,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						33652.1739130435,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						33913.0434782609,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						33782.6086956522,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						34043.4782608696,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						34173.9130434783,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						34304.347826087,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						34434.7826086957,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						35086.9565217391,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						35347.8260869565,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						35217.3913043478,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						34956.5217391304,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						34826.0869565218,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						34695.6521739131,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						34500,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						34565.2173913044,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						33456.5217391304,
+						1,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						35478.2608695652,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						35869.5652173913,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						35739.1304347826,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						35608.6956521739,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						36260.8695652174,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						36130.4347826087,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						36000,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						36391.3043478261,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						36521.7391304348,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						36652.1739130435,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						36782.6086956522,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						37173.9130434783,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						37304.347826087,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						37434.7826086957,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						37043.4782608696,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						36913.0434782609,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						35804.347826087,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						37500,
+						3,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						37565.2173913044,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						37695.652173913,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						37956.5217391304,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						38086.9565217391,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						37826.0869565217,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						38217.3913043478,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						38347.8260869565,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						38478.2608695652,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						38608.6956521739,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						38739.1304347826,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						38869.5652173913,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						39000,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						39130.4347826087,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						39260.8695652174,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						39391.3043478261,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						39521.7391304348,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						39586.9565217391,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						37565.2173913044,
+						1,
+						391.304347826087,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						39652.1739130435,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						39913.0434782609,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						39782.6086956522,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						40173.9130434783,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						40043.4782608696,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						40304.347826087,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						40434.7826086957,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						40565.2173913044,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						40695.652173913,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						40956.5217391304,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						40826.0869565217,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						41086.9565217391,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						41217.3913043478,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						41347.8260869565,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						41478.2608695652,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						41608.6956521739,
+						0,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						41739.1304347826,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						42000,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						42130.4347826087,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						42260.8695652174,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						42391.3043478261,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						41869.5652173913,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						42521.7391304348,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						42782.6086956522,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						42652.1739130435,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						42913.0434782609,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						43043.4782608696,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						43173.9130434783,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						43304.347826087,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						43434.7826086956,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						43565.2173913043,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						43695.652173913,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						41739.1304347826,
+						2,
+						391.304347826087,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						43826.0869565217,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						43956.5217391304,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						44086.9565217391,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						44217.3913043478,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						44347.8260869565,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						44478.2608695652,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						44608.6956521739,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						45521.7391304348,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						45130.4347826087,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						45000,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						44739.1304347826,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						44869.5652173913,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						45065.2173913043,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						45260.8695652174,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						45391.3043478261,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						45652.1739130435,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						45782.6086956522,
+						2,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						45913.0434782609,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						46304.347826087,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						46434.7826086956,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						46565.2173913043,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						46043.4782608696,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						46173.9130434783,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						46695.652173913,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						46826.0869565217,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						46956.5217391304,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						47086.9565217391,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						47739.1304347826,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						47673.9130434783,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						47478.2608695652,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						47347.8260869565,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						47217.3913043478,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						47608.6956521739,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						47869.5652173913,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						45913.0434782609,
+						1,
+						391.304347826087,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						48000,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						48130.4347826087,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						49043.4782608696,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						49173.9130434783,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						49434.7826086956,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						49304.347826087,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						49565.2173913043,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						49826.0869565217,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						49108.6956521739,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						48260.8695652174,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						48391.3043478261,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						48521.7391304348,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						48652.1739130435,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						48782.6086956522,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						48913.0434782609,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						49630.4347826087,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						49695.652173913,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						49956.5217391304,
+						0,
+						0,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						50347.8260869565,
+						0,
+						0
+					],
+					[
+						51391.3043478261,
+						1,
+						0
+					],
+					[
+						51521.7391304348,
+						0,
+						0
+					],
+					[
+						50086.9565217391,
+						2,
+						130.434782608696
+					],
+					[
+						50478.2608695652,
+						3,
+						260.869565217391
+					],
+					[
+						50869.5652173913,
+						1,
+						0
+					],
+					[
+						51000,
+						2,
+						0
+					],
+					[
+						51130.4347826087,
+						3,
+						130.434782608696
+					],
+					[
+						51652.1739130435,
+						3,
+						0
+					],
+					[
+						51782.6086956522,
+						2,
+						0
+					],
+					[
+						52043.4782608696,
+						1,
+						0
+					],
+					[
+						51913.0434782609,
+						0,
+						0
+					],
+					[
+						50086.9565217391,
+						5,
+						652.173913043478,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						52695.652173913,
+						0,
+						0
+					],
+					[
+						52826.0869565217,
+						0,
+						0
+					],
+					[
+						52565.2173913043,
+						2,
+						0
+					],
+					[
+						52173.9130434782,
+						3,
+						130.434782608696
+					],
+					[
+						52434.7826086956,
+						1,
+						0
+					],
+					[
+						52956.5217391304,
+						1,
+						0
+					],
+					[
+						53086.9565217391,
+						3,
+						0
+					],
+					[
+						53217.3913043478,
+						0,
+						130.434782608696
+					],
+					[
+						53478.2608695652,
+						2,
+						0
+					],
+					[
+						54000,
+						0,
+						0
+					],
+					[
+						53608.6956521739,
+						1,
+						130.434782608696
+					],
+					[
+						53739.1304347826,
+						3,
+						0
+					],
+					[
+						53869.5652173913,
+						3,
+						0
+					],
+					[
+						54130.4347826087,
+						1,
+						0
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 150
+			},
+			{
+				"sectionNotes": [
+					[
+						55173.9130434782,
+						0,
+						260.869565217391,
+						"ApplejackNotes"
+					],
+					[
+						55565.2173913043,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						55826.0869565217,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						55695.652173913,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						56217.3913043478,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						56086.9565217391,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						54260.8695652174,
+						3,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						54521.7391304348,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						54652.1739130435,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						54782.6086956522,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						54913.0434782609,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						55043.4782608696,
+						2,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						56347.8260869565,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						56478.2608695652,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						56869.5652173913,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						57000,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						56739.1304347826,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						56608.6956521739,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						57130.4347826087,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						57391.3043478261,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						57521.7391304348,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						57652.1739130435,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						57260.8695652174,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						57782.6086956522,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						57913.0434782608,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						58043.4782608695,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						58173.9130434782,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						58304.3478260869,
+						0,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						58434.7826086956,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						58565.2173913043,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						58826.0869565217,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						58695.652173913,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						58956.5217391304,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						59086.9565217391,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						59217.3913043478,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						59347.8260869565,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						59478.2608695652,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						59608.6956521739,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						59739.1304347826,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						60000,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						59869.5652173913,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						60260.8695652174,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						60391.3043478261,
+						0,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						60521.7391304348,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						60652.1739130435,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						60782.6086956522,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						61043.4782608695,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						60913.0434782608,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						61173.9130434782,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						61434.7826086956,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						61565.2173913043,
+						0,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						61304.3478260869,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						61826.0869565217,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						61956.5217391304,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						62086.9565217391,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						62217.3913043478,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						62478.2608695652,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						62347.8260869565,
+						3,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						62608.6956521739,
+						0,
+						1043.47826086957,
+						"PinkieNotes"
+					],
+					[
+						62608.6956521739,
+						1,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						63000,
+						3,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						63391.3043478261,
+						2,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						63913.0434782608,
+						2,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						64434.7826086956,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						66130.4347826087,
+						5,
+						260.869565217391,
+						"ApplejackNotes"
+					],
+					[
+						65739.1304347826,
+						6,
+						260.869565217391,
+						"ApplejackNotes"
+					],
+					[
+						65086.9565217391,
+						7,
+						260.869565217391,
+						"ApplejackNotes"
+					],
+					[
+						64695.652173913,
+						4,
+						260.869565217391,
+						"ApplejackNotes"
+					],
+					[
+						64695.652173913,
+						0,
+						260.869565217391,
+						"PinkieNotes"
+					],
+					[
+						65086.9565217391,
+						3,
+						260.869565217391,
+						"PinkieNotes"
+					],
+					[
+						65478.2608695652,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						65608.6956521739,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						65739.1304347826,
+						2,
+						260.869565217391,
+						"PinkieNotes"
+					],
+					[
+						66130.4347826087,
+						1,
+						260.869565217391,
+						"PinkieNotes"
+					],
+					[
+						64695.652173913,
+						3,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						65086.9565217391,
+						1,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						65478.2608695652,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						65608.6956521739,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						65739.1304347826,
+						1,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						66130.4347826087,
+						0,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						65478.2608695652,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						65608.6956521739,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						66521.7391304348,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						66652.1739130435,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						66521.7391304348,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						66652.1739130435,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						66521.7391304348,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						66652.1739130435,
+						0,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						68608.6956521739,
+						2,
+						0
+					],
+					[
+						68739.1304347826,
+						3,
+						0
+					],
+					[
+						66782.6086956521,
+						6,
+						1956.52173913044,
+						"PinkieNotes"
+					],
+					[
+						67304.3478260869,
+						2,
+						130.434782608696
+					],
+					[
+						67565.2173913043,
+						0,
+						130.434782608696
+					],
+					[
+						67826.0869565217,
+						1,
+						130.434782608696
+					],
+					[
+						68086.9565217391,
+						3,
+						130.434782608696
+					],
+					[
+						68347.8260869565,
+						0,
+						130.434782608696
+					],
+					[
+						66782.6086956521,
+						1,
+						260.869565217391
+					],
+					[
+						67173.9130434782,
+						3,
+						0
+					],
+					[
+						66782.6086956521,
+						2,
+						1956.52173913044,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						70826.0869565217,
+						3,
+						0
+					],
+					[
+						70695.652173913,
+						2,
+						0
+					],
+					[
+						70173.9130434782,
+						3,
+						130.434782608696
+					],
+					[
+						70434.7826086956,
+						1,
+						0
+					],
+					[
+						70565.2173913043,
+						0,
+						0
+					],
+					[
+						68869.5652173913,
+						1,
+						260.869565217391
+					],
+					[
+						69260.8695652174,
+						3,
+						0
+					],
+					[
+						69391.3043478261,
+						2,
+						130.434782608696
+					],
+					[
+						69652.1739130435,
+						0,
+						130.434782608696
+					],
+					[
+						69913.0434782608,
+						1,
+						130.434782608696
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						70956.5217391304,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						71086.9565217391,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						71739.1304347826,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						72000,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						71217.3913043478,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						71347.8260869565,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						72130.4347826087,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						72391.3043478261,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						72521.7391304348,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						72652.1739130435,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						72782.6086956522,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						74347.8260869565,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						74739.1304347826,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						74869.5652173913,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						75000,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						74608.6956521739,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						74478.2608695652,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						73043.4782608696,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						73173.9130434782,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						73826.0869565217,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						74217.3913043478,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						74086.9565217391,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						73304.3478260869,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						73434.7826086956,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						75130.4347826087,
+						0,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						75652.1739130435,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						75913.0434782609,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						76173.9130434783,
+						1,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						76695.652173913,
+						0,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						75130.4347826087,
+						7,
+						391.304347826087
+					],
+					[
+						75652.1739130435,
+						5,
+						130.434782608696
+					],
+					[
+						75913.0434782609,
+						4,
+						130.434782608696
+					],
+					[
+						76173.9130434783,
+						6,
+						913.04347826087
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						77217.3913043478,
+						3,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						77739.1304347826,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						78000,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						78260.8695652174,
+						2,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						77217.3913043478,
+						4,
+						391.304347826087
+					],
+					[
+						77739.1304347826,
+						7,
+						130.434782608696
+					],
+					[
+						78000,
+						6,
+						130.434782608696
+					],
+					[
+						78260.8695652174,
+						5,
+						913.04347826087
+					],
+					[
+						78782.6086956522,
+						3,
+						391.304347826087,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						79304.347826087,
+						6,
+						391.304347826087
+					],
+					[
+						79826.0869565217,
+						5,
+						130.434782608696
+					],
+					[
+						80086.9565217391,
+						4,
+						130.434782608696
+					],
+					[
+						79304.347826087,
+						2,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						79826.0869565217,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						80086.9565217391,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						80347.8260869565,
+						3,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						80869.5652173913,
+						2,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						80347.8260869565,
+						7,
+						913.04347826087
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						81391.3043478261,
+						5,
+						391.304347826087
+					],
+					[
+						81913.0434782609,
+						7,
+						130.434782608696
+					],
+					[
+						82173.9130434783,
+						6,
+						130.434782608696
+					],
+					[
+						82434.7826086957,
+						4,
+						130.434782608696
+					],
+					[
+						82956.5217391304,
+						7,
+						0
+					],
+					[
+						83217.3913043478,
+						4,
+						0
+					],
+					[
+						83086.9565217391,
+						6,
+						0
+					],
+					[
+						83347.8260869565,
+						5,
+						0
+					],
+					[
+						82695.6521739131,
+						5,
+						130.434782608696
+					],
+					[
+						81391.3043478261,
+						1,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						82956.5217391304,
+						1,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						81913.0434782609,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						82173.9130434783,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						82434.7826086957,
+						0,
+						391.304347826087,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						83478.2608695652,
+						0,
+						521.739130434783,
+						"PinkieNotes"
+					],
+					[
+						84130.4347826087,
+						3,
+						1043.47826086957,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						86608.6956521739,
+						1,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						85565.2173913044,
+						2,
+						913.04347826087,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						87652.1739130435,
+						3,
+						1043.47826086957,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						89739.1304347826,
+						2,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						90782.6086956522,
+						0,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						91304.347826087,
+						3,
+						391.304347826087,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						91826.0869565218,
+						1,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						92347.8260869566,
+						2,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						92869.5652173913,
+						0,
+						652.173913043478,
+						"PinkieNotes"
+					],
+					[
+						93652.1739130435,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						95086.9565217392,
+						0,
+						782.608695652174,
+						"PinkieNotes"
+					],
+					[
+						93913.0434782609,
+						1,
+						1043.47826086957,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						96000,
+						2,
+						1043.47826086957,
+						"PinkieNotes"
+					],
+					[
+						97565.2173913044,
+						3,
+						391.304347826087,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						99130.4347826087,
+						0,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						99652.1739130435,
+						2,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						98086.9565217392,
+						1,
+						913.04347826087,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						100695.652173913,
+						3,
+						1043.47826086957,
+						"PinkieNotes"
+					],
+					[
+						100173.913043478,
+						1,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						100695.652173913,
+						7,
+						1043.47826086957,
+						"ApplejackNotes"
+					],
+					[
+						100173.913043478,
+						5,
+						391.304347826087,
+						"ApplejackNotes"
+					],
+					[
+						100695.652173913,
+						0,
+						1043.47826086957,
+						"AppleBloomABNotes"
+					],
+					[
+						100173.913043478,
+						2,
+						391.304347826087,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						102260.869565217,
+						2,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						103304.347826087,
+						0,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						103304.347826087,
+						4,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						102260.869565217,
+						6,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						103304.347826087,
+						3,
+						913.04347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						102260.869565217,
+						1,
+						913.04347826087,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						104347.826086957,
+						1,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						104347.826086957,
+						5,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						104347.826086957,
+						2,
+						913.04347826087,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						106434.782608696,
+						2,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						107478.260869565,
+						0,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						108000,
+						1,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						108000,
+						5,
+						391.304347826087,
+						"ApplejackNotes"
+					],
+					[
+						107478.260869565,
+						4,
+						391.304347826087,
+						"ApplejackNotes"
+					],
+					[
+						106434.782608696,
+						6,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						108000,
+						2,
+						391.304347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						107478.260869565,
+						1,
+						391.304347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						106434.782608696,
+						0,
+						913.04347826087,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						108521.739130435,
+						3,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						109043.47826087,
+						1,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						109565.217391304,
+						0,
+						652.173913043478,
+						"PinkieNotes"
+					],
+					[
+						110347.826086957,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						110347.826086957,
+						7,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						109565.217391304,
+						4,
+						652.173913043478,
+						"ApplejackNotes"
+					],
+					[
+						109043.47826087,
+						5,
+						391.304347826087,
+						"ApplejackNotes"
+					],
+					[
+						108521.739130435,
+						7,
+						391.304347826087,
+						"ApplejackNotes"
+					],
+					[
+						108521.739130435,
+						0,
+						391.304347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						109043.47826087,
+						2,
+						391.304347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						109565.217391304,
+						3,
+						652.173913043478,
+						"AppleBloomABNotes"
+					],
+					[
+						110347.826086957,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						110608.695652174,
+						2,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						111652.173913044,
+						3,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						111652.173913044,
+						7,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						110608.695652174,
+						6,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						110608.695652174,
+						0,
+						913.04347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						111652.173913044,
+						2,
+						913.04347826087,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						112695.652173913,
+						1,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						114130.434782609,
+						2,
+						521.739130434783,
+						"PinkieNotes"
+					],
+					[
+						114130.434782609,
+						6,
+						521.739130434783,
+						"ApplejackNotes"
+					],
+					[
+						112695.652173913,
+						5,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						112695.652173913,
+						3,
+						913.04347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						114130.434782609,
+						1,
+						521.739130434783,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						114782.608695652,
+						0,
+						913.04347826087,
+						"PinkieNotes"
+					],
+					[
+						115826.086956522,
+						1,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						116347.826086957,
+						2,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						116347.826086957,
+						6,
+						391.304347826087,
+						"ApplejackNotes"
+					],
+					[
+						115826.086956522,
+						5,
+						391.304347826087,
+						"ApplejackNotes"
+					],
+					[
+						114782.608695652,
+						4,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						114782.608695652,
+						2,
+						913.04347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						115826.086956522,
+						0,
+						391.304347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						116347.826086957,
+						3,
+						391.304347826087,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						116869.565217391,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						117000,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						117130.434782609,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						117391.304347826,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						117521.739130435,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						117260.869565217,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						117652.173913044,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						117782.608695652,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						117913.043478261,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						118043.47826087,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						118173.913043478,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						118304.347826087,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						118434.782608696,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						118565.217391304,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						118695.652173913,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						118826.086956522,
+						0,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						118956.521739131,
+						1,
+						0
+					],
+					[
+						119086.956521739,
+						0,
+						0
+					],
+					[
+						119217.391304348,
+						2,
+						0
+					],
+					[
+						119347.826086957,
+						3,
+						0
+					],
+					[
+						119478.260869565,
+						2,
+						0
+					],
+					[
+						119608.695652174,
+						3,
+						0
+					],
+					[
+						119739.130434783,
+						1,
+						0
+					],
+					[
+						119869.565217391,
+						0,
+						0
+					],
+					[
+						120130.434782609,
+						3,
+						0
+					],
+					[
+						120000,
+						2,
+						0
+					],
+					[
+						120260.869565217,
+						0,
+						0
+					],
+					[
+						120391.304347826,
+						1,
+						0
+					],
+					[
+						120521.739130435,
+						2,
+						0
+					],
+					[
+						120652.173913044,
+						3,
+						0
+					],
+					[
+						120782.608695652,
+						1,
+						0
+					],
+					[
+						120913.043478261,
+						0,
+						0
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						121043.47826087,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						121173.913043478,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						121304.347826087,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						121695.652173913,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						121565.217391304,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						121434.782608696,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						121826.086956522,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						121956.521739131,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						122347.826086957,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						122478.260869565,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						122869.565217391,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						123000,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						122086.956521739,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						122217.391304348,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						122608.695652174,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						122739.130434783,
+						1,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						123652.173913044,
+						1,
+						0
+					],
+					[
+						123782.608695652,
+						3,
+						0
+					],
+					[
+						123913.043478261,
+						2,
+						0
+					],
+					[
+						124043.47826087,
+						0,
+						0
+					],
+					[
+						123130.434782609,
+						3,
+						0
+					],
+					[
+						123260.869565217,
+						1,
+						0
+					],
+					[
+						123391.304347826,
+						0,
+						0
+					],
+					[
+						123521.739130435,
+						2,
+						0
+					],
+					[
+						124173.913043478,
+						3,
+						0
+					],
+					[
+						124304.347826087,
+						1,
+						0
+					],
+					[
+						124434.782608696,
+						2,
+						0
+					],
+					[
+						124565.217391304,
+						0,
+						0
+					],
+					[
+						124695.652173913,
+						1,
+						0
+					],
+					[
+						124826.086956522,
+						2,
+						0
+					],
+					[
+						124956.521739131,
+						0,
+						0
+					],
+					[
+						125086.956521739,
+						3,
+						0
+					],
+					[
+						123130.434782609,
+						5,
+						1043.47826086957,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						125217.391304348,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						125347.826086957,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						125478.260869565,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						125608.695652174,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						125739.130434783,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						125869.565217391,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						127173.913043478,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						127043.47826087,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						126913.043478261,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						126782.608695652,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						126652.173913044,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						126521.739130435,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						126391.304347826,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						126260.869565218,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						126130.434782609,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						126000,
+						3,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						127304.347826087,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						127434.782608696,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						127565.217391304,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						127826.086956522,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						127695.652173913,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						127956.521739131,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						128086.956521739,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						128217.391304348,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						129130.434782609,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						129260.869565218,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						129000,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						128869.565217391,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						128739.130434783,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						128608.695652174,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						128478.260869565,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						128347.826086957,
+						2,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						129391.304347826,
+						0,
+						0
+					],
+					[
+						129521.739130435,
+						3,
+						0
+					],
+					[
+						129652.173913044,
+						1,
+						0
+					],
+					[
+						129782.608695652,
+						2,
+						0
+					],
+					[
+						129913.043478261,
+						0,
+						0
+					],
+					[
+						130043.47826087,
+						1,
+						0
+					],
+					[
+						130173.913043478,
+						3,
+						0
+					],
+					[
+						130304.347826087,
+						2,
+						0
+					],
+					[
+						130434.782608696,
+						0,
+						0
+					],
+					[
+						130565.217391304,
+						2,
+						0
+					],
+					[
+						130695.652173913,
+						1,
+						0
+					],
+					[
+						130826.086956522,
+						3,
+						0
+					],
+					[
+						130956.521739131,
+						1,
+						0
+					],
+					[
+						131086.956521739,
+						0,
+						0
+					],
+					[
+						131217.391304348,
+						2,
+						0
+					],
+					[
+						131347.826086957,
+						3,
+						0
+					],
+					[
+						129391.304347826,
+						5,
+						1043.47826086957,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						133304.347826087,
+						3,
+						0
+					],
+					[
+						133173.913043478,
+						2,
+						0
+					],
+					[
+						132913.043478261,
+						1,
+						0
+					],
+					[
+						133043.47826087,
+						0,
+						0
+					],
+					[
+						132782.608695652,
+						3,
+						0
+					],
+					[
+						132652.173913044,
+						0,
+						0
+					],
+					[
+						132521.739130435,
+						2,
+						0
+					],
+					[
+						132391.304347826,
+						1,
+						0
+					],
+					[
+						132260.869565217,
+						2,
+						0
+					],
+					[
+						132130.434782609,
+						3,
+						0
+					],
+					[
+						132000,
+						1,
+						0
+					],
+					[
+						131869.565217391,
+						0,
+						0
+					],
+					[
+						131739.130434783,
+						2,
+						0
+					],
+					[
+						131608.695652174,
+						3,
+						0
+					],
+					[
+						131478.260869565,
+						1,
+						0
+					],
+					[
+						133434.782608696,
+						1,
+						0
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						133565.217391304,
+						4,
+						913.04347826087
+					],
+					[
+						134347.826086957,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						134608.695652174,
+						3,
+						391.304347826087,
+						"PinkieNotes"
+					],
+					[
+						135130.434782609,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						135260.869565218,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						133565.217391304,
+						2,
+						260.869565217391,
+						"PinkieNotes"
+					],
+					[
+						133956.521739131,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						134086.956521739,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						135391.304347826,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						134869.565217391,
+						4,
+						130.434782608696
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						135652.173913044,
+						1,
+						260.869565217391,
+						"PinkieNotes"
+					],
+					[
+						136043.47826087,
+						0,
+						260.869565217391,
+						"PinkieNotes"
+					],
+					[
+						136434.782608696,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						136695.652173913,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						136956.521739131,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						137217.391304348,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						137478.260869565,
+						0,
+						130.434782608696,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						137739.130434783,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						137869.565217391,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						138000,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						138130.434782609,
+						2,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						138521.739130435,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						138652.173913044,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						138782.608695652,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						139304.347826087,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						138782.608695652,
+						5,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						139304.347826087,
+						4,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						138782.608695652,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						139304.347826087,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						139043.47826087,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						139173.913043478,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						139043.47826087,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						139173.913043478,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						139043.47826087,
+						6,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						139173.913043478,
+						7,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						139695.652173913,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						139565.217391304,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						139565.217391304,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						139695.652173913,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						139565.217391304,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						139695.652173913,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						137804.347826087,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						138717.391304348,
+						2,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						139826.086956522,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						139956.521739131,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						140217.391304348,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						140086.956521739,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						140478.260869565,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						140608.695652174,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						140869.565217391,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						141000,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						141130.434782609,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						140739.130434783,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						141260.869565218,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						141391.304347826,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						141521.739130435,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						141652.173913044,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						141782.608695652,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						140934.782608696,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						141456.521739131,
+						0,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						141913.043478261,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						142434.782608696,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						142956.521739131,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						143217.391304348,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						143478.260869565,
+						0,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						142695.652173913,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						142826.086956522,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						143739.130434783,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						143869.565217391,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						142173.913043478,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						142304.347826087,
+						1,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						144000,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						144260.869565218,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						144521.739130435,
+						1,
+						0,
+						"PinkieNotes"
+					],
+					[
+						144391.304347826,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						144782.608695652,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						144913.043478261,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						144652.173913044,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						145043.47826087,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						145304.347826087,
+						0,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						145565.217391304,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						145826.086956522,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						146086.956521739,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						147130.434782609,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						147000,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						147391.304347826,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						147260.869565218,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						146217.391304348,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						146869.565217391,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						147521.739130435,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						146739.130434783,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						147652.173913044,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						147913.043478261,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						148043.47826087,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						146347.826086957,
+						2,
+						260.869565217391,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						148173.913043478,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						148434.782608696,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						148173.913043478,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						148434.782608696,
+						0,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						149086.956521739,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						148173.913043478,
+						6,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						148434.782608696,
+						4,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						149086.956521739,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						149217.391304348,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						149478.260869565,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						149739.130434783,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						149217.391304348,
+						3,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						149478.260869565,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						149739.130434783,
+						2,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						149217.391304348,
+						7,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						149478.260869565,
+						5,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						149739.130434783,
+						6,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						150000,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						150130.434782609,
+						3,
+						0,
+						"PinkieNotes"
+					],
+					[
+						150000,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						150130.434782609,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						148695.652173913,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						148956.521739131,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						148695.652173913,
+						1,
+						130.434782608696,
+						"PinkieNotes"
+					],
+					[
+						148956.521739131,
+						2,
+						0,
+						"PinkieNotes"
+					],
+					[
+						149086.956521739,
+						0,
+						0,
+						"PinkieNotes"
+					],
+					[
+						148695.652173913,
+						5,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						148956.521739131,
+						6,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						150000,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						150130.434782609,
+						7,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						151434.782608696,
+						0,
+						0
+					],
+					[
+						151565.217391304,
+						1,
+						0
+					],
+					[
+						151695.652173913,
+						2,
+						0
+					],
+					[
+						151173.913043478,
+						1,
+						0
+					],
+					[
+						151304.347826087,
+						3,
+						0
+					],
+					[
+						150260.869565218,
+						1,
+						130.434782608696
+					],
+					[
+						150521.739130435,
+						3,
+						130.434782608696
+					],
+					[
+						150782.608695652,
+						2,
+						130.434782608696
+					],
+					[
+						151043.47826087,
+						0,
+						0
+					],
+					[
+						151826.086956522,
+						3,
+						260.869565217391
+					],
+					[
+						152217.391304348,
+						2,
+						0
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						153260.869565218,
+						1,
+						0
+					],
+					[
+						153913.043478261,
+						3,
+						130.434782608696
+					],
+					[
+						153652.173913044,
+						1,
+						0
+					],
+					[
+						153782.608695652,
+						0,
+						0
+					],
+					[
+						153391.304347826,
+						2,
+						0
+					],
+					[
+						153521.739130435,
+						2,
+						0
+					],
+					[
+						152347.826086957,
+						1,
+						130.434782608696
+					],
+					[
+						152608.695652174,
+						0,
+						130.434782608696
+					],
+					[
+						152869.565217391,
+						3,
+						130.434782608696
+					],
+					[
+						153130.434782609,
+						0,
+						0
+					],
+					[
+						154173.913043478,
+						3,
+						0
+					],
+					[
+						154304.347826087,
+						3,
+						0
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						154434.782608696,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						154826.086956522,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						154695.652173913,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						154956.521739131,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						155217.391304348,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						155739.130434783,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						156000,
+						2,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						155478.260869565,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						155608.695652174,
+						2,
+						0,
+						"RarityNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						156521.739130435,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						156782.608695652,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						156913.043478261,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						157043.47826087,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						157304.347826087,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						157565.217391305,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						157695.652173913,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						157826.086956522,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						158086.956521739,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						158347.826086957,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						159521.739130435,
+						0,
+						0
+					],
+					[
+						159391.304347826,
+						1,
+						0
+					],
+					[
+						158608.695652174,
+						3,
+						130.434782608696
+					],
+					[
+						159130.434782609,
+						3,
+						130.434782608696
+					],
+					[
+						158869.565217391,
+						1,
+						0
+					],
+					[
+						159000,
+						0,
+						0
+					],
+					[
+						159652.173913044,
+						2,
+						130.434782608696
+					],
+					[
+						159913.043478261,
+						3,
+						0
+					],
+					[
+						160043.47826087,
+						1,
+						0
+					],
+					[
+						160173.913043478,
+						2,
+						130.434782608696
+					],
+					[
+						160434.782608696,
+						2,
+						130.434782608696
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						160695.652173913,
+						0,
+						130.434782608696
+					],
+					[
+						162652.173913044,
+						1,
+						0
+					],
+					[
+						161217.391304348,
+						3,
+						130.434782608696
+					],
+					[
+						161608.695652174,
+						2,
+						0
+					],
+					[
+						161739.130434783,
+						1,
+						130.434782608696
+					],
+					[
+						161478.260869565,
+						0,
+						0
+					],
+					[
+						162000,
+						0,
+						0
+					],
+					[
+						162130.434782609,
+						2,
+						0
+					],
+					[
+						162521.739130435,
+						2,
+						0
+					],
+					[
+						160956.521739131,
+						1,
+						0
+					],
+					[
+						161086.956521739,
+						2,
+						0
+					],
+					[
+						162260.869565218,
+						3,
+						0
+					],
+					[
+						162391.304347826,
+						3,
+						0
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						164086.956521739,
+						4,
+						130.434782608696
+					],
+					[
+						162782.608695652,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						163826.086956522,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						164347.826086957,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						164608.695652174,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						163565.217391305,
+						4,
+						130.434782608696
+					],
+					[
+						162782.608695652,
+						4,
+						652.173913043478
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						164869.565217392,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						165130.434782609,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						165260.869565218,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						165391.304347826,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						165652.173913044,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						165913.043478261,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						166173.913043478,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						166434.782608696,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						166695.652173913,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						166565.217391305,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						166826.086956522,
+						0,
+						0,
+						"RarityNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						166956.521739131,
+						1,
+						521.739130434783,
+						"RarityNotes"
+					],
+					[
+						166956.521739131,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						166956.521739131,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167021.739130435,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167021.739130435,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167086.956521739,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167086.956521739,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167152.173913044,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167152.173913044,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167282.608695652,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167282.608695652,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167217.391304348,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167217.391304348,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167413.043478261,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167413.043478261,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167347.826086957,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167347.826086957,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167478.260869565,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167608.695652174,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167673.913043478,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167673.913043478,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167608.695652174,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167543.47826087,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167543.47826087,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167478.260869565,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167739.130434783,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167804.347826087,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167804.347826087,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167739.130434783,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167869.565217392,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168000,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168065.217391305,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168065.217391305,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167934.782608696,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167934.782608696,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168000,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						167869.565217392,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168130.434782609,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168260.869565218,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168195.652173913,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168195.652173913,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168326.086956522,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168326.086956522,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168260.869565218,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168130.434782609,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168391.304347826,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168391.304347826,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168456.521739131,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168456.521739131,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168521.739130435,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168586.956521739,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168586.956521739,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168717.391304348,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168717.391304348,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168652.173913044,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168652.173913044,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168521.739130435,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168782.608695652,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168847.826086957,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168913.043478261,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168978.260869565,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168978.260869565,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168913.043478261,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168847.826086957,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						168782.608695652,
+						7,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						169043.47826087,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						169304.347826087,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						169565.217391305,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						169826.086956522,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						170086.956521739,
+						0,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						170608.695652174,
+						1,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						169043.47826087,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169173.913043478,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169304.347826087,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169565.217391305,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169565.217391305,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169239.130434783,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169239.130434783,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169304.347826087,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169173.913043478,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169108.695652174,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169108.695652174,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169043.47826087,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169695.652173913,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169695.652173913,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169826.086956522,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169956.521739131,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169956.521739131,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						170086.956521739,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						170086.956521739,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169826.086956522,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						170217.391304348,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						170217.391304348,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169434.782608696,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						169434.782608696,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						170347.826086957,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						170478.260869565,
+						6,
+						0,
+						"PinkieNotes"
+					],
+					[
+						170608.695652174,
+						7,
+						0,
+						"PinkieNotes"
+					],
+					[
+						170739.130434783,
+						5,
+						0,
+						"PinkieNotes"
+					],
+					[
+						170869.565217392,
+						4,
+						0,
+						"PinkieNotes"
+					],
+					[
+						171000,
+						6,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						171130.434782609,
+						2,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						172695.652173913,
+						0,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						171130.434782609,
+						7,
+						0,
+						"PinkieNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						173217.391304348,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						173478.260869565,
+						3,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						174000,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						174260.869565218,
+						2,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						174782.608695652,
+						3,
+						391.304347826087,
+						"RarityNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						175304.347826087,
+						1,
+						521.739130434783,
+						"AppleBloomABNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						177652.173913044,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						177913.043478261,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						178173.913043478,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						178434.782608696,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						178695.652173913,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						178956.521739131,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						179217.391304348,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						177391.304347826,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						177782.608695652,
+						1,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						179478.260869565,
+						7,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						180521.739130435,
+						6,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						179478.260869565,
+						3,
+						913.04347826087,
+						"RarityNotes"
+					],
+					[
+						180521.739130435,
+						2,
+						913.04347826087,
+						"RarityNotes"
+					],
+					[
+						181043.47826087,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						180521.739130435,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						180000,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						179478.260869565,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						182608.695652174,
+						2,
+						913.04347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						182608.695652174,
+						1,
+						913.04347826087,
+						"RarityNotes"
+					],
+					[
+						181565.217391305,
+						4,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						182608.695652174,
+						5,
+						913.04347826087,
+						"ApplejackNotes"
+					],
+					[
+						181565.217391305,
+						3,
+						913.04347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						181565.217391305,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						182086.956521739,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						185478.260869565,
+						2,
+						130.434782608696
+					],
+					[
+						184956.521739131,
+						3,
+						130.434782608696
+					],
+					[
+						183652.173913044,
+						2,
+						652.173913043478
+					],
+					[
+						184434.782608696,
+						2,
+						130.434782608696
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						187043.47826087,
+						0,
+						130.434782608696
+					],
+					[
+						185739.130434783,
+						1,
+						652.173913043478
+					],
+					[
+						186521.739130435,
+						0,
+						130.434782608696
+					],
+					[
+						187304.347826087,
+						3,
+						391.304347826087
+					],
+					[
+						186782.608695652,
+						2,
+						130.434782608696
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						189652.173913044,
+						2,
+						130.434782608696
+					],
+					[
+						189130.434782609,
+						2,
+						130.434782608696
+					],
+					[
+						187826.086956522,
+						2,
+						652.173913043478
+					],
+					[
+						188608.695652174,
+						2,
+						130.434782608696
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						191478.260869565,
+						2,
+						130.434782608696
+					],
+					[
+						189913.043478261,
+						0,
+						652.173913043478
+					],
+					[
+						190956.521739131,
+						3,
+						391.304347826087
+					],
+					[
+						191739.130434783,
+						0,
+						0
+					],
+					[
+						190695.652173913,
+						1,
+						130.434782608696
+					],
+					[
+						189913.043478261,
+						3,
+						652.173913043478
+					],
+					[
+						190695.652173913,
+						2,
+						130.434782608696
+					],
+					[
+						190956.521739131,
+						0,
+						391.304347826087
+					],
+					[
+						191478.260869565,
+						1,
+						130.434782608696
+					],
+					[
+						191739.130434783,
+						1,
+						0
+					],
+					[
+						191869.565217392,
+						3,
+						0
+					],
+					[
+						191869.565217392,
+						2,
+						0
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						192000,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						192260.869565218,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						192782.608695652,
+						5,
+						0
+					],
+					[
+						192782.608695652,
+						6,
+						0
+					],
+					[
+						192782.608695652,
+						7,
+						0
+					],
+					[
+						192782.608695652,
+						4,
+						130.434782608696
+					],
+					[
+						193304.347826087,
+						4,
+						130.434782608696
+					],
+					[
+						193304.347826087,
+						7,
+						0
+					],
+					[
+						193304.347826087,
+						6,
+						0
+					],
+					[
+						193304.347826087,
+						5,
+						0
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						194086.956521739,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						194608.695652174,
+						0,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						195130.434782609,
+						1,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						195652.173913044,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						195913.043478261,
+						2,
+						130.434782608696,
+						"RarityNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						196173.913043479,
+						0,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						197739.130434783,
+						0,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						196695.652173913,
+						3,
+						391.304347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						197217.391304348,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						198260.869565218,
+						3,
+						391.304347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						199304.347826087,
+						3,
+						130.434782608696,
+						"RarityNotes"
+					],
+					[
+						199565.217391305,
+						2,
+						391.304347826087,
+						"RarityNotes"
+					],
+					[
+						200086.956521739,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						200217.391304348,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						200217.391304348,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						200086.956521739,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						199565.217391305,
+						0,
+						391.304347826087,
+						"AppleBloomABNotes"
+					],
+					[
+						199304.347826087,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						200086.956521739,
+						4,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						200217.391304348,
+						5,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						199304.347826087,
+						7,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						199565.217391305,
+						6,
+						391.304347826087,
+						"ApplejackNotes"
+					],
+					[
+						198782.608695652,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						200347.826086957,
+						2,
+						1956.52173913044,
+						"RarityNotes"
+					],
+					[
+						200347.826086957,
+						1,
+						1956.52173913044,
+						"AppleBloomABNotes"
+					],
+					[
+						200347.826086957,
+						6,
+						1956.52173913044,
+						"ApplejackNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						208695.652173913,
+						1,
+						130.434782608696
+					],
+					[
+						209086.956521739,
+						2,
+						130.434782608696
+					],
+					[
+						209478.260869566,
+						3,
+						130.434782608696
+					],
+					[
+						209869.565217392,
+						2,
+						0
+					],
+					[
+						210000,
+						3,
+						0
+					],
+					[
+						210130.434782609,
+						1,
+						0
+					],
+					[
+						210260.869565218,
+						2,
+						130.434782608696
+					],
+					[
+						210521.739130435,
+						0,
+						130.434782608696
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						210782.608695652,
+						1,
+						130.434782608696
+					],
+					[
+						211173.913043478,
+						2,
+						130.434782608696
+					],
+					[
+						211565.217391305,
+						3,
+						130.434782608696
+					],
+					[
+						211956.521739131,
+						2,
+						0
+					],
+					[
+						212086.956521739,
+						3,
+						0
+					],
+					[
+						212217.391304348,
+						1,
+						0
+					],
+					[
+						212347.826086957,
+						2,
+						130.434782608696
+					],
+					[
+						212608.695652174,
+						0,
+						130.434782608696
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						212869.565217391,
+						1,
+						130.434782608696
+					],
+					[
+						213260.869565217,
+						2,
+						130.434782608696
+					],
+					[
+						213652.173913044,
+						3,
+						130.434782608696
+					],
+					[
+						214043.47826087,
+						2,
+						0
+					],
+					[
+						214173.913043478,
+						3,
+						0
+					],
+					[
+						214304.347826087,
+						1,
+						0
+					],
+					[
+						214434.782608696,
+						2,
+						130.434782608696
+					],
+					[
+						214695.652173913,
+						0,
+						130.434782608696
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						214956.52173913,
+						1,
+						130.434782608696
+					],
+					[
+						215347.826086956,
+						2,
+						130.434782608696
+					],
+					[
+						215739.130434783,
+						3,
+						130.434782608696
+					],
+					[
+						216130.434782609,
+						2,
+						0
+					],
+					[
+						216260.869565217,
+						3,
+						0
+					],
+					[
+						216391.304347826,
+						1,
+						0
+					],
+					[
+						216521.739130435,
+						2,
+						130.434782608696
+					],
+					[
+						216782.608695652,
+						0,
+						130.434782608696
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": false
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						217043.47826087,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						217434.782608696,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						217826.086956522,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						218608.695652174,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						218869.565217392,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						219000,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						219065.217391305,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						218934.782608696,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						218217.391304348,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						218347.826086957,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						218478.260869566,
+						3,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						219130.434782609,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						219521.739130435,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						219913.043478261,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						220956.521739131,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						221086.956521739,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						221152.173913044,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						221021.739130435,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						220304.347826087,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						220434.782608696,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						220565.217391305,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						220695.652173913,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						220826.086956522,
+						2,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [
+					[
+						221217.391304348,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						221608.695652174,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						222000,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						222652.173913044,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						223043.47826087,
+						3,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						222391.304347826,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						222521.739130435,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						222782.608695653,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					]
+				],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionNotes": [
+					[
+						223304.347826087,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						223695.652173913,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						223760.869565218,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						223891.304347826,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						223826.086956522,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						224086.956521739,
+						3,
+						260.869565217391,
+						"AppleBloomABNotes"
+					],
+					[
+						224478.260869566,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						224608.695652174,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						224739.130434783,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						224869.565217392,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						225000,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						224934.782608696,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						225130.434782609,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						225065.217391305,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						225326.086956522,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						225260.869565218,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						225195.652173913,
+						0,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						225391.304347826,
+						1,
+						130.434782608696
+					],
+					[
+						226173.913043479,
+						3,
+						130.434782608696
+					],
+					[
+						225782.608695653,
+						2,
+						0
+					],
+					[
+						225913.043478261,
+						0,
+						0
+					],
+					[
+						226043.47826087,
+						1,
+						0
+					],
+					[
+						226565.217391305,
+						2,
+						0
+					],
+					[
+						226695.652173913,
+						1,
+						0
+					],
+					[
+						226826.086956522,
+						3,
+						0
+					],
+					[
+						226956.521739131,
+						2,
+						130.434782608696
+					],
+					[
+						227217.391304348,
+						0,
+						130.434782608696
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						227478.260869565,
+						1,
+						130.434782608696
+					],
+					[
+						228260.869565218,
+						3,
+						130.434782608696
+					],
+					[
+						227869.565217392,
+						2,
+						0
+					],
+					[
+						228000,
+						0,
+						0
+					],
+					[
+						228130.434782609,
+						1,
+						0
+					],
+					[
+						228652.173913044,
+						2,
+						0
+					],
+					[
+						228782.608695652,
+						1,
+						0
+					],
+					[
+						228913.043478261,
+						3,
+						0
+					],
+					[
+						229043.47826087,
+						2,
+						130.434782608696
+					],
+					[
+						229304.347826087,
+						0,
+						130.434782608696
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						229565.217391304,
+						1,
+						130.434782608696
+					],
+					[
+						230347.826086957,
+						3,
+						130.434782608696
+					],
+					[
+						229956.521739131,
+						2,
+						0
+					],
+					[
+						230086.956521739,
+						0,
+						0
+					],
+					[
+						230217.391304348,
+						1,
+						0
+					],
+					[
+						230739.130434783,
+						2,
+						0
+					],
+					[
+						230869.565217391,
+						1,
+						0
+					],
+					[
+						231000,
+						3,
+						0
+					],
+					[
+						231130.434782609,
+						2,
+						130.434782608696
+					],
+					[
+						231391.304347826,
+						0,
+						130.434782608696
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						231652.173913043,
+						1,
+						130.434782608696
+					],
+					[
+						232434.782608696,
+						3,
+						130.434782608696
+					],
+					[
+						232043.47826087,
+						2,
+						0
+					],
+					[
+						232173.913043478,
+						0,
+						0
+					],
+					[
+						232304.347826087,
+						1,
+						0
+					],
+					[
+						232826.086956522,
+						2,
+						0
+					],
+					[
+						232956.52173913,
+						1,
+						0
+					],
+					[
+						233086.956521739,
+						3,
+						0
+					],
+					[
+						233217.391304348,
+						2,
+						130.434782608696
+					],
+					[
+						233478.260869565,
+						0,
+						130.434782608696
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": false,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						233739.130434783,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						234195.652173913,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						234260.869565218,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						234326.086956522,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						234391.304347826,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						234130.434782609,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						234521.739130435,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						234913.043478261,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						235304.347826087,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						235565.217391305,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						235760.869565218,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						235695.652173913,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						235630.434782609,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						235173.913043479,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						235108.695652174,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						234978.260869566,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						235043.47826087,
+						3,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						235826.086956522,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						236217.391304348,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						236478.260869566,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						236413.043478261,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						236347.826086957,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						236282.608695653,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						236608.695652174,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						237000,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237586.956521739,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237391.304347826,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237456.521739131,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237521.739130435,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237195.652173913,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237260.869565218,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237652.173913044,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237782.608695653,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237130.434782609,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						237065.217391305,
+						1,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						237913.043478261,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						238304.347826087,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						238565.217391305,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						238434.782608696,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						238500,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						238369.565217392,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						238695.652173913,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						239086.95652174,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						239478.260869566,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						239739.130434783,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						239934.782608696,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						239869.565217392,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						239804.347826087,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						239282.608695653,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						239347.826086957,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						239152.173913044,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						239217.391304348,
+						3,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						240000,
+						2,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						240391.304347826,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						240586.95652174,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						240521.739130435,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						240456.521739131,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						240782.608695653,
+						0,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						241173.913043479,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						241565.217391305,
+						1,
+						130.434782608696,
+						"AppleBloomABNotes"
+					],
+					[
+						241826.086956522,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						242021.739130435,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						241304.347826087,
+						3,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						241239.130434783,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						241369.565217392,
+						0,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						241434.782608696,
+						2,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						241956.521739131,
+						1,
+						0,
+						"AppleBloomABNotes"
+					],
+					[
+						241891.304347826,
+						2,
+						0,
+						"AppleBloomABNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						242086.95652174,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						242478.260869566,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						242739.130434783,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						242608.695652174,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						242673.913043479,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						242543.47826087,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						242869.565217392,
+						0,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						243260.869565218,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						243652.173913044,
+						1,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						243913.043478261,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						244108.695652174,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						243391.304347826,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						243521.739130435,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						243978.260869566,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						244043.47826087,
+						1,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						244173.913043479,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						244565.217391305,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						244826.086956522,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						244695.652173913,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						244760.869565218,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						244630.434782609,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						244956.521739131,
+						0,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						245347.826086957,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						245934.782608696,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						246000,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						246195.652173913,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						245608.695652174,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						245478.260869566,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						245739.130434783,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						245804.347826087,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						245869.565217392,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						246130.434782609,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						246065.217391305,
+						2,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						246260.869565218,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						246652.173913044,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						246717.391304348,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						246847.826086957,
+						1,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						246782.608695653,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						246913.043478261,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						247043.47826087,
+						0,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						247434.782608696,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						247826.086956522,
+						1,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						247565.217391305,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						247695.652173913,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						248086.95652174,
+						2,
+						130.434782608696,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						248347.826086957,
+						1,
+						260.869565217391,
+						"ApplejackNotes"
+					],
+					[
+						249130.434782609,
+						3,
+						260.869565217391,
+						"ApplejackNotes"
+					],
+					[
+						249521.739130435,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						249652.173913044,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						249913.043478261,
+						1,
+						130.434782608696,
+						"ApplejackNotes"
+					],
+					[
+						249782.608695653,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						250173.913043479,
+						3,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						248739.130434783,
+						2,
+						260.869565217391,
+						"ApplejackNotes"
+					],
+					[
+						250369.565217392,
+						0,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						250239.130434783,
+						2,
+						0,
+						"ApplejackNotes"
+					],
+					[
+						250304.347826087,
+						1,
+						0,
+						"ApplejackNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [
+					[
+						250434.782608696,
+						2,
+						256.410256410256,
+						"RarityNotes"
+					],
+					[
+						250819.397993311,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						250883.500557414,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						250947.603121517,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						251075.808249722,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						251588.628762542,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						251973.244147158,
+						1,
+						256.410256410256,
+						"RarityNotes"
+					],
+					[
+						252229.654403568,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						252293.75696767,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						252357.859531773,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						252421.962095876,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						251011.705685619,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						251716.833890747,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						251845.039018952,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						251204.013377927,
+						0,
+						256.410256410256,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": true,
+				"bpm": 117
+			},
+			{
+				"sectionNotes": [
+					[
+						253062.987736901,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						253005.295429209,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						252947.603121517,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						252889.910813824,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						252486.064659978,
+						2,
+						230.769230769231,
+						"RarityNotes"
+					],
+					[
+						252832.218506132,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						253524.52619844,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						253639.910813824,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						253755.295429209,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						253870.680044593,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						253928.372352286,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						253986.064659978,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						254043.75696767,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						254101.449275363,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						254159.141583055,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						254216.833890747,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						254274.52619844,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						253178.372352286,
+						0,
+						230.769230769231,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": true,
+				"bpm": 130
+			},
+			{
+				"sectionNotes": [
+					[
+						254665.551839465,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						254332.218506132,
+						1,
+						222.222222222222,
+						"RarityNotes"
+					],
+					[
+						254721.107395021,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						254776.662950576,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						254832.218506132,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						255332.218506132,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						255443.329617243,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						255554.440728354,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						255887.774061688,
+						2,
+						222.222222222222,
+						"RarityNotes"
+					],
+					[
+						255665.551839465,
+						1,
+						222.222222222222,
+						"RarityNotes"
+					],
+					[
+						254998.885172799,
+						0,
+						222.222222222222,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": true,
+				"bpm": 135
+			},
+			{
+				"sectionNotes": [
+					[
+						256109.99628391,
+						0,
+						206.896551724138,
+						"RarityNotes"
+					],
+					[
+						256730.685939082,
+						2,
+						206.896551724138,
+						"RarityNotes"
+					],
+					[
+						256937.582490806,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						257041.030766668,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						257144.47904253,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						257247.927318392,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						257351.375594255,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						257558.272145979,
+						0,
+						0,
+						"RarityNotes"
+					],
+					[
+						257609.99628391,
+						2,
+						0,
+						"RarityNotes"
+					],
+					[
+						257661.720421841,
+						1,
+						0,
+						"RarityNotes"
+					],
+					[
+						257713.444559772,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						257403.099732186,
+						3,
+						0,
+						"RarityNotes"
+					],
+					[
+						256472.065249427,
+						3,
+						206.896551724138,
+						"RarityNotes"
+					],
+					[
+						256420.341111496,
+						1,
+						0,
+						"RarityNotes"
+					]
+				],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": true,
+				"bpm": 145
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": true,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"lengthInSteps": 16,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"lengthInSteps": 16,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"sectionBeats": 4,
+				"altAnim": false,
+				"gfSection": false,
+				"bpm": 115,
+				"changeBPM": false,
+				"mustHitSection": true
+			},
+			{
+				"sectionBeats": 4,
+				"sectionNotes": [],
+				"typeOfSection": 0,
+				"gfSection": false,
+				"altAnim": false,
+				"mustHitSection": true,
+				"changeBPM": false,
+				"bpm": 115
+			},
+			{
+				"gfSection": false,
+				"altAnim": false,
+				"typeOfSection": 0,
+				"sectionNotes": [],
+				"bpm": 115,
+				"sectionBeats": 4,
+				"changeBPM": false,
+				"mustHitSection": true
+			}
+		],
+		"events": [],
+		"player2": "rallo",
+		"player3": null,
+		"splashSkin": "noteSplashes",
+		"song": "vip",
+		"needsVoices": false,
+		"arrowSkin": "",
+		"validScore": true,
+		"stage": "plane",
+		"bpm": 115,
+		"speed": 3
+	}
+}

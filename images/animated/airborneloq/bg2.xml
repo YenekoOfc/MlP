@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="bg2.png">
+<SubTexture name="bg2 anim0000" x="0" y="0" width="2968" height="1317" frameX="0" frameY="0" frameWidth="2968" frameHeight="1317" />
+<SubTexture name="bg2 anim0001" x="0" y="1317" width="2968" height="1317" frameX="0" frameY="0" frameWidth="2968" frameHeight="1317" />
+<SubTexture name="bg2 anim0002" x="2968" y="0" width="2968" height="1317" frameX="0" frameY="0" frameWidth="2968" frameHeight="1317" />
+<SubTexture name="bg2 anim0003" x="2968" y="1317" width="2968" height="1317" frameX="0" frameY="0" frameWidth="2968" frameHeight="1317" />
+<SubTexture name="bg2 anim0004" x="0" y="2634" width="2968" height="1317" frameX="0" frameY="0" frameWidth="2968" frameHeight="1317" />
+<SubTexture name="bg2 anim0005" x="2968" y="2634" width="2968" height="1317" frameX="0" frameY="0" frameWidth="2968" frameHeight="1317" />
+<SubTexture name="bg2 anim0006" x="0" y="3951" width="2968" height="1317" frameX="0" frameY="0" frameWidth="2968" frameHeight="1317" />
+<SubTexture name="bg2 anim0007" x="2968" y="3951" width="2968" height="1317" frameX="0" frameY="0" frameWidth="2968" frameHeight="1317" />
+</TextureAtlas>
