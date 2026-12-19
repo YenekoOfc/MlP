@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-218,
+				-72
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Survivor Sweetie Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-242,
+				-1
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Survivor Sweetie Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-230,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Survivor Sweetie Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-313,
+				-1
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Survivor Sweetie Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-203,
+				-2
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Survivor Sweetie Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/Survivor_Sweetie",
+	"position": [
+		50,
+		180
+	],
+	"healthicon": "briandark",
+	"flip_x": true,
+	"healthbar_colors": [
+		29,
+		152,
+		212
+	],
+	"camera_position": [
+		250,
+		100
+	],
+	"sing_duration": 6.1,
+	"scale": 0.8
+}

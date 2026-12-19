@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				2,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "MidDash Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-41,
+				247
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "MidDash Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-48,
+				17
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "MidDash Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				121,
+				3
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "MidDash Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				64,
+				-3
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "MidDash Down",
+			"indices": []
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/ycr/encore/NormalDash",
+	"position": [
+		50,
+		-130
+	],
+	"healthicon": "ooooopixellooooo",
+	"flip_x": false,
+	"healthbar_colors": [
+		158,
+		219,
+		248
+	],
+	"camera_position": [
+		-200,
+		110
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

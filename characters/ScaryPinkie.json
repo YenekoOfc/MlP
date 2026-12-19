@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-39,
+				85
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Peter idle"
+		},
+		{
+			"offsets": [
+				-374,
+				123
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Peter left"
+		},
+		{
+			"offsets": [
+				56,
+				96
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Peter right"
+		},
+		{
+			"offsets": [
+				-103,
+				-19
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Peter down"
+		},
+		{
+			"offsets": [
+				-256,
+				253
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Peter up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Peter",
+	"position": [
+		130,
+		250
+	],
+	"healthicon": "twilightcrazy",
+	"flip_x": true,
+	"healthbar_colors": [
+		188,
+		127,
+		206
+	],
+	"camera_position": [
+		-450,
+		-100
+	],
+	"sing_duration": 6.1,
+	"scale": 0.98
+}

@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				200,
+				-100
+			],
+			"loop": true,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "Survivor Fluttershy Idle"
+		},
+		{
+			"offsets": [
+				105,
+				-201
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Survivor Fluttershy Down"
+		},
+		{
+			"offsets": [
+				276,
+				6
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Survivor Fluttershy Up"
+		},
+		{
+			"offsets": [
+				192,
+				-65
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Survivor Fluttershy Right"
+		},
+		{
+			"offsets": [
+				246,
+				-1
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Survivor Fluttershy Left"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Survivor Fluttershy Laments",
+	"position": [
+		-400,
+		-175
+	],
+	"healthicon": "pibbyrarity",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		255,
+		255
+	],
+	"camera_position": [
+		150,
+		200
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

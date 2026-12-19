@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				1092,
+				580
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Rainbow Factory Idle"
+		},
+		{
+			"offsets": [
+				1037,
+				416
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Rainbow Factory Down"
+		},
+		{
+			"offsets": [
+				1254,
+				543
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Rainbow Factory Left"
+		},
+		{
+			"offsets": [
+				1109,
+				725
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Rainbow Factory Up"
+		},
+		{
+			"offsets": [
+				1135,
+				444
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Rainbow Factory Right"
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/Rainbow Remade",
+	"position": [
+		835,
+		150
+	],
+	"healthicon": "lmaowhythisdoeslooksofunny",
+	"flip_x": false,
+	"healthbar_colors": [
+		32,
+		170,
+		173
+	],
+	"camera_position": [
+		-900,
+		-400
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

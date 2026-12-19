@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-116,
+				-323
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Survivor Spike Down"
+		},
+		{
+			"offsets": [
+				-91,
+				-323
+			],
+			"loop": false,
+			"fps": 10,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Survivor Spike Up"
+		},
+		{
+			"offsets": [
+				-103,
+				-320
+			],
+			"loop": true,
+			"fps": 10,
+			"anim": "idle",
+			"indices": [],
+			"name": "Survivor Spike Idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-139,
+				-323
+			],
+			"anim": "singLEFT",
+			"fps": 10,
+			"name": "Survivor Spike Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-84,
+				-323
+			],
+			"anim": "singRIGHT",
+			"fps": 10,
+			"name": "Survivor Spike Left",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Survivor Spike",
+	"position": [
+		-150,
+		-237
+	],
+	"healthicon": "icon",
+	"flip_x": true,
+	"healthbar_colors": [
+		161,
+		161,
+		141
+	],
+	"camera_position": [
+		60,
+		402
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

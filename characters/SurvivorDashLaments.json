@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				209,
+				-101
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "Survivor Dash Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				216,
+				-101
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "Survivor Dash Up",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				204,
+				-100
+			],
+			"anim": "idle",
+			"fps": 16,
+			"name": "Survivor Dash Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				254,
+				-101
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "Survivor Dash Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				118,
+				-101
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "Survivor Dash Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Survivor Dash Laments",
+	"position": [
+		-630,
+		-835
+	],
+	"healthicon": "icon",
+	"flip_x": true,
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		750,
+		862
+	],
+	"sing_duration": 6.1,
+	"scale": 0.3
+}

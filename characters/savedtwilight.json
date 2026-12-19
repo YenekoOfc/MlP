@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-558,
+				-4
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Survivor Twilight Down"
+		},
+		{
+			"offsets": [
+				-560,
+				-1
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Survivor Twilight Up"
+		},
+		{
+			"offsets": [
+				2256,
+				243
+			],
+			"loop": false,
+			"fps": 17,
+			"anim": "grab",
+			"indices": [],
+			"name": "Survivor Twilight grab"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-556,
+				0
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "Survivor Twilight Idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-482,
+				99
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Survivor Twilight Left"
+		},
+		{
+			"offsets": [
+				-479,
+				57
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Survivor Twilight Right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Survivor Twilight Laments",
+	"position": [
+		40,
+		-50
+	],
+	"healthicon": "reach",
+	"flip_x": false,
+	"healthbar_colors": [
+		187,
+		126,
+		204
+	],
+	"camera_position": [
+		80,
+		-60
+	],
+	"sing_duration": 6.1,
+	"scale": 0.8
+}

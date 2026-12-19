@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Twilight Idle"
+		},
+		{
+			"offsets": [
+				24,
+				43
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Twilight Right"
+		},
+		{
+			"offsets": [
+				-36,
+				68
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Twilight Left"
+		},
+		{
+			"offsets": [
+				20,
+				40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Twilight Down"
+		},
+		{
+			"offsets": [
+				-3,
+				95
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Twilight UP"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/dtd/Worried_TwilightSparkleRM",
+	"position": [
+		30,
+		280
+	],
+	"healthicon": "twily-ohno",
+	"flip_x": true,
+	"healthbar_colors": [
+		209,
+		159,
+		228
+	],
+	"camera_position": [
+		0,
+		-50
+	],
+	"sing_duration": 4,
+	"scale": 1.2
+}

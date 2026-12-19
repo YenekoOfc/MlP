@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-81,
+				147
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "ScootMid Up"
+		},
+		{
+			"offsets": [
+				44,
+				68
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "ScootMid Down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-27,
+				104
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "ScootMid Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				286,
+				118
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "ScootMid Left",
+			"indices": []
+		},
+		{
+			"offsets": [
+				50,
+				40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "ScootMid Idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/NormalScoot",
+	"position": [
+		-200,
+		0
+	],
+	"healthicon": "thedeathiconbruhhh",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		194,
+		101
+	],
+	"camera_position": [
+		500,
+		-270
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

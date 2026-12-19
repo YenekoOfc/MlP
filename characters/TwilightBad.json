@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-600,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "-RainbowDash_Idle"
+		},
+		{
+			"offsets": [
+				-661,
+				-168
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "-RainbowDash_DOWN"
+		},
+		{
+			"offsets": [
+				-480,
+				302
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "-RainbowDash_UP"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-350,
+				-24
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "-RainbowDash_Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-658,
+				188
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "-RainbowDash_Left",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/TwilightNearlyCorrupted",
+	"position": [
+		200,
+		115
+	],
+	"healthicon": "reach",
+	"flip_x": true,
+	"healthbar_colors": [
+		247,
+		183,
+		204
+	],
+	"camera_position": [
+		50,
+		-50
+	],
+	"sing_duration": 6.1,
+	"scale": 1.2
+}

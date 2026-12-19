@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Rainbow Factory Idle"
+		},
+		{
+			"offsets": [
+				339,
+				-8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Rainbow Factory Left"
+		},
+		{
+			"offsets": [
+				-60,
+				-100
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Rainbow Factory Down"
+		},
+		{
+			"offsets": [
+				-7,
+				151
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Rainbow Factory Up"
+		},
+		{
+			"offsets": [
+				253,
+				-59
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Rainbow Factory Right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ycr/encore/Rainbow Factory",
+	"position": [
+		0,
+		-73
+	],
+	"healthicon": "lmaowhythisdoeslooksofunny",
+	"flip_x": false,
+	"healthbar_colors": [
+		32,
+		170,
+		173
+	],
+	"camera_position": [
+		-50,
+		100
+	],
+	"sing_duration": 2.5,
+	"scale": 1
+}

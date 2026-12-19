@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				50,
+				117
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Corrupted Twilight Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				287,
+				130
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Corrupted Twilight Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-90,
+				-15
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Corrupted Twilight Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-122,
+				260
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Corrupted Twilight Up",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-39,
+				85
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Corrupted Twilight Idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/loq/twilightloq",
+	"position": [
+		550,
+		30
+	],
+	"healthicon": "twilightcrazyloq",
+	"flip_x": false,
+	"healthbar_colors": [
+		76,
+		37,
+		149
+	],
+	"camera_position": [
+		-300,
+		-50
+	],
+	"sing_duration": 6.1,
+	"scale": 0.58
+}
