@@ -1,0 +1,32 @@
+{
+	"storyName": "Fluttershaven",
+	"difficulties": "hard",
+	"hideFreeplay": false,
+	"weekBackground": "cottage",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"Mompoms",
+			"fs",
+			[
+				255,
+				255,
+				25
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "dr-fluttershy",
+	"hiddenUntilUnlocked": false
+}

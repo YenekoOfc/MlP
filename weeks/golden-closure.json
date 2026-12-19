@@ -1,0 +1,32 @@
+{
+	"songs": [
+		[
+			"golden closure",
+			"squad",
+			[
+				255,
+				234,
+				0
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "part4",
+	"difficulties": "golden",
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"storyName": "Blessed End",
+	"weekName": "golden",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"hideStoryMode": true,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

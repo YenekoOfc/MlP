@@ -1,0 +1,32 @@
+{
+	"storyName": "I'm sorry. It's all my fault.",
+	"difficulties": "loq, vip, loqvip, bad, loqbad, badvip, loqbadvip, good, bside, zs, ratified, yside",
+	"hideFreeplay": false,
+	"weekBackground": "part4",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"weekBefore": "week7",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"songs": [
+		[
+			"equestria laments",
+			"twilightcrazy",
+			[
+				182,
+				137,
+				200
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "week2",
+	"hiddenUntilUnlocked": false
+}

@@ -1,0 +1,32 @@
+{
+	"storyName": "There there... Everything's going to be okay",
+	"difficulties": "loq, vip, bside, spanish, LX, fern",
+	"hideFreeplay": false,
+	"weekBackground": "part2",
+	"weekBefore": "week10",
+	"freeplayColor": [
+		146,
+		113,
+		253
+	],
+	"startUnlocked": true,
+	"hideStoryMode": false,
+	"songs": [
+		[
+			"small beacon of hope",
+			"clevelandcorruptedFV",
+			[
+				243,
+				182,
+				207
+			]
+		]
+	],
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"hiddenUntilUnlocked": false,
+	"weekName": "week8"
+}
